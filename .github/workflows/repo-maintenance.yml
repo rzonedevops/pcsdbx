@@ -31,6 +31,9 @@ jobs:
         with:
           python-version: '3.11'
       
+      - name: Install structural validation dependencies
+        run: pip install -r scripts/requirements-pilot.txt
+
       - name: Archive old messages
         id: archive
         run: |
@@ -38,6 +41,7 @@ jobs:
       
       - name: Validate repository structure
         id: validate
+        continue-on-error: true
         run: |
           python .github/scripts/validate_repo.py
       

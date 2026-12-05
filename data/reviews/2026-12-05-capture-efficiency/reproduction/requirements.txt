@@ -1,0 +1,3 @@
+# The specified virtualenv already supplies jsonschema==4.26.0.
+# Install this optional URI-format dependency only under ./deps with --target.
+rfc3986-validator==0.1.1

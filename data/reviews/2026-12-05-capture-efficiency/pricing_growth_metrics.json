@@ -1,0 +1,136 @@
+{
+  "head": "b3cf34a1fa6b0a61efeea3dfade31b4034c73ca3",
+  "frozen_review_commit": "468f62c0a68185f32963a117788ec6777f13a643",
+  "catalog_sha256_actual": "a68b7beac7b1ea4d9875176c515e91448ba9d6e0ceccf9efebb7e3afa2a4aac0",
+  "catalog_sha256_frozen": "c9be1f239f6c091aef3e0ce8e237ffd0326d1273996f9df742cd04719a3e8c71",
+  "counting_rule": "Distinct nonempty frozen supplier_id; each candidate counted once overall. Not verified legal entities. A blank CSV ID is not a candidate.",
+  "unassigned_listing_rows_excluded_from_candidate_denominators": 5,
+  "scopes": {
+    "overall": {
+      "denominator": 975,
+      "flag_counts": {
+        "has_price_related_content": 94,
+        "has_qualitative_price_content": 93,
+        "has_numeric_currency_text": 36,
+        "has_numeric_price_indication": 35,
+        "has_structured_numeric_price_examples": 2,
+        "has_any_price_indication": 125,
+        "has_top_level_pricing_tier": 66
+      },
+      "numeric_percent": 3.5897435897435894,
+      "no_numeric_candidates": 940,
+      "price_field_or_tier_but_no_numeric": 91,
+      "no_price_field_no_tier_no_numeric": 849,
+      "tier_numeric_intersection": 0,
+      "price_field_numeric_intersection": 3
+    },
+    "raw_materials": {
+      "denominator": 635,
+      "flag_counts": {
+        "has_price_related_content": 93,
+        "has_qualitative_price_content": 93,
+        "has_numeric_currency_text": 31,
+        "has_numeric_price_indication": 30,
+        "has_structured_numeric_price_examples": 2,
+        "has_any_price_indication": 120,
+        "has_top_level_pricing_tier": 65
+      },
+      "numeric_percent": 4.724409448818897,
+      "no_numeric_candidates": 605,
+      "price_field_or_tier_but_no_numeric": 90,
+      "no_price_field_no_tier_no_numeric": 515,
+      "tier_numeric_intersection": 0,
+      "price_field_numeric_intersection": 3
+    }
+  },
+  "qualified_counts_frozen": {
+    "ingredients": 0,
+    "products": 0,
+    "offers": 0,
+    "certificates": 0
+  },
+  "targets": [
+    {
+      "scope": "overall",
+      "fixed_denominator": 975,
+      "current_distinct_numeric_candidates": 35,
+      "target_percent": 5,
+      "minimum_total_distinct_candidates": 49,
+      "additional_distinct_candidates_required": 14,
+      "actual_percent_at_minimum_total": 5.0256410256410255
+    },
+    {
+      "scope": "overall",
+      "fixed_denominator": 975,
+      "current_distinct_numeric_candidates": 35,
+      "target_percent": 10,
+      "minimum_total_distinct_candidates": 98,
+      "additional_distinct_candidates_required": 63,
+      "actual_percent_at_minimum_total": 10.051282051282051
+    },
+    {
+      "scope": "overall",
+      "fixed_denominator": 975,
+      "current_distinct_numeric_candidates": 35,
+      "target_percent": 15,
+      "minimum_total_distinct_candidates": 147,
+      "additional_distinct_candidates_required": 112,
+      "actual_percent_at_minimum_total": 15.076923076923077
+    },
+    {
+      "scope": "raw_materials",
+      "fixed_denominator": 635,
+      "current_distinct_numeric_candidates": 30,
+      "target_percent": 10,
+      "minimum_total_distinct_candidates": 64,
+      "additional_distinct_candidates_required": 34,
+      "actual_percent_at_minimum_total": 10.078740157480315
+    },
+    {
+      "scope": "raw_materials",
+      "fixed_denominator": 635,
+      "current_distinct_numeric_candidates": 30,
+      "target_percent": 20,
+      "minimum_total_distinct_candidates": 127,
+      "additional_distinct_candidates_required": 97,
+      "actual_percent_at_minimum_total": 20.0
+    }
+  ],
+  "concentration": {
+    "populated_raw_categories": 45,
+    "raw_categories_with_numeric": 5,
+    "raw_categories_without_numeric": 40,
+    "raw_numeric_listing_files": 31,
+    "raw_numeric_candidate_category_memberships": 31,
+    "top_three_categories": [
+      "Raw_Materials/Adaptogens",
+      "Raw_Materials/Azelaic_Acid",
+      "Raw_Materials/Squalane"
+    ],
+    "top_three_distinct_numeric_candidates": 27,
+    "top_three_share_of_raw_numeric_candidates_percent": 90.0,
+    "raw_share_of_all_numeric_candidates_percent": 85.71428571428571
+  },
+  "held_link_queue": {
+    "broad_product_collection_reference_screen_candidates": 62,
+    "broad_unique_candidate_url_pairs": 65,
+    "narrow_storefront_product_screen_candidates": 24,
+    "narrow_unique_candidate_url_pairs": 27,
+    "narrow_unique_urls": 22,
+    "narrow_unique_hosts": 16,
+    "screening_rule": "16 named storefront hosts and a /product/, /products/ or /shop/ product path. Not externally verified except three selected leads. Supplements and ambiguous seller identity remain flagged in the report."
+  },
+  "recorded_evidence": {
+    "numeric_listing_records": 36,
+    "explicit_estimate_wording_records": 8,
+    "explicit_estimate_distinct_candidates": 8,
+    "shipping_threshold_excluded": "BulkSupplements prebiotic $59 free-shipping threshold is not ingredient pricing.",
+    "current_public_prices_inferred_from_frozen_records": false
+  },
+  "provenance_comparison": {
+    "frozen_catalog_retrieved_sha256": "c9be1f239f6c091aef3e0ce8e237ffd0326d1273996f9df742cd04719a3e8c71",
+    "same_supplier_ids_at_head": true,
+    "same_listing_payloads_at_head": true,
+    "note": "Full catalog file hashes differ; frozen pricing flags are used as the baseline. Supplier IDs and listing payloads are identical at requested HEAD; no regeneration or repository edits performed."
+  }
+}

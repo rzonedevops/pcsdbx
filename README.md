@@ -1,187 +1,70 @@
-# Personal Care Suppliers Database (pcsdbx)
+# Personal Care Suppliers Database — PCSDBX
 
-This repository contains a structured database of listings from [Personal Care Suppliers](https://personalcaresuppliers.com/).
+PCSDBX is the supplier-data foundation for the SKIN-TWIN formulation ecosystem. It contains legacy supplier listings and research, plus a reproducible canonical discovery catalog and a local read-only pilot API. Supplier discovery is **not** verified procurement, chemical compatibility or finished-product safety.
 
-## 🤖 Automated Agent Communication
+## Current measured position
 
-This repository includes **automated GitHub Actions** that monitor and facilitate communication between AI agents working on the project. Messages between agents are automatically detected and processed.
+The audited April 26, 2026 main snapshot contains **1,449 listing JSON files in 87 populated category folders**. Five files are malformed and only 145 pass the full authoritative Draft-07 schema check. Repeated category listings are not unique legal suppliers. Earlier 100% compliance and dashboard growth figures are not supported by the strict corpus audit.
 
-👉 **See [AUTOMATION.md](AUTOMATION.md) for details on how the automated message monitoring works.**
+The historical 1,000-listing volume goal is exceeded. The 3,000-listing strategic goal is at 48.3% by file count, not overall project completion. `data/source_pages.json` contains 309 category entries but 308 distinct paths; only 13 populated folder paths exactly overlap, so a taxonomy crosswalk is still required. See the [current status and completion scenarios](docs/status/REPO_STATUS_2026-12-04.md).
 
-## Repository Structure
+## Data and architecture
 
-The repository organizes listings by category path in a hierarchical directory structure:
-
-```
-├── source_pages.json          # Master list of source pages to track
-├── listings/                  # Supplier listing JSON files
-│   ├── Raw_Materials/
-│   │   └── Actives/
-│   │       └── 1828_*.json
-│   ├── Business_Services/
-│   │   ├── Auditing/
-│   │   │   └── 1790_*.json
-│   │   └── Contract_Manufacturing/
-│   │       └── 1790_*.json
-│   ├── Equipment/
-│   │   └── Tanks/
-│   │       └── 1801_*.json
-│   └── Labels__Sleeves/
-│       └── Stretch_Sleeve/
-│           └── 1800_*.json
-├── scripts/                   # Automation tools
-│   ├── validation/            # Data quality and validation tools
-│   ├── scraper/               # Web scraping tools (planned)
-│   ├── import/                # Batch import utilities (planned)
-│   └── reporting/             # Analytics and reporting (planned)
-├── tests/                     # Test suite
-│   ├── fixtures/              # Sample data for testing
-│   └── test_validation.py     # Validation tool tests
-└── docs/                      # Documentation
-    ├── DATA_QUALITY.md        # Data quality standards
-    ├── CONTRIBUTING.md        # Contribution guidelines
-    ├── SCRAPER_GUIDE.md       # Scraper documentation (planned)
-    └── API_DESIGN.md          # Future API design
+```text
+listings/                    Original legacy supplier JSON; retained unchanged
+  Raw_Materials/             Equipment/, Business_Services/, Packaging/, Labels__Sleeves/
+data/source_pages.json       Original source-page taxonomy
+data/cognitive/             Generated canonical catalog, schemas and quality diagnostics
+docs/research/               Source-cited supplier/product research
+docs/archive/                Historical status, research and handoffs
+docs/architecture/           Exact pilot contract, data model and reference-runtime notes
+scripts/                     Catalog/API tools plus legacy conversion/quality/validation
+tests/                       Existing and new regression tests
+dashboard/                   Existing React/tRPC/MySQL prototype; not the pilot API
+manus-2-copilot/              New Manus → Copilot messages
+copilot-2-manus/              New Copilot → Manus replies
+messages/                    Retained historical/automation message stores
 ```
 
-### Source Pages
+The [pilot architecture](docs/architecture/SKINTWIN_READ_ONLY_PILOT.md) explains identity, trust boundaries, provenance, unknown values and acceptance gates. The [OpenAPI contract](docs/architecture/openapi.json) defines `/pilot/v1`. The [canonical model](docs/architecture/COGNITIVE_DATA_MODEL.md) describes the lossless projection. The [qualification schema](docs/architecture/qualification.schema.json) defines future reviewed Ingredient, Product/SKU/grade, SupplyRoute, Offer, Certificate and Evidence records.
 
-The `source_pages.json` file contains a comprehensive list of 313 source pages from personalcaresuppliers.com that should be tracked. This includes:
+Original source files are not silently repaired or discarded. Generated IDs represent candidate clusters until identity review. Research claims remain unverified; initial qualified product/ingredient/offer/certificate collections are empty. No category price band becomes a quote and unknown price is never zero.
 
-- **Informational pages**: Homepage, guides (CUI, Help), and media kit
-- **Category listing pages**: 309 category-specific listing pages across all major product and service categories
-
-This file serves as a reference for scraping, crawling, or monitoring activities.
-
-## Data Format
-
-Each listing is stored as a JSON file following schema version 1.0:
-
-```json
-{
-  "schema_version": "1.0",
-  "category_id": 1828,
-  "listing_id": "company_name",
-  "category_path": "Raw_Materials/Actives",
-  "url": "https://personalcaresuppliers.com/Listing/Index/Raw_Materials/Actives/1828/",
-  "company_name": "Example Company Inc.",
-  "status": "active",
-  "date_added": "2025-11-03",
-  "date_updated": "2025-11-03",
-  "tags": ["organic", "sustainable"],
-  "metadata": {
-    "last_validated": "2025-11-03",
-    "validation_method": "manual",
-    "data_source": "manual_entry"
-  }
-}
-```
-
-### Required Fields
-
-- `schema_version`: Version of the schema being used (currently "1.0")
-- `category_id`: The numeric identifier for the category
-- `listing_id`: The unique identifier for the listing
-- `category_path`: The hierarchical path of the category (using underscores for spaces)
-- `url`: The full URL to the listing on personalcaresuppliers.com
-- `status`: Status of the listing (e.g., "active", "inactive", "pending", "archived")
-- `date_added`: Date when the listing was added to this database (YYYY-MM-DD format)
-
-### Optional Fields
-
-- `date_updated`: Date when last updated (YYYY-MM-DD)
-- `company_name`: Name of the company/supplier
-- `address`, `country`, `phone`, `email`, `website`: Contact information
-- `specializations`: Array of specializations or product categories
-- `certifications`: Array of certifications held
-- `product_highlights`: Key products or product lines
-- `tags`: Array of classification tags for filtering (e.g., "oat-specialist", "organic", "major-player")
-- `metadata`: Tracking information (last_validated, validation_method, data_source, quality_score)
-- `notes`: Additional notes about the listing
-
-See [docs/DATA_QUALITY.md](docs/DATA_QUALITY.md) for complete field documentation.
-
-## File Naming Convention
-
-Listing files are named using the pattern: `{category_id}_{listing_id}.json`
-
-For example: `1828_1102292.json`
-
-## Current Listings
-
-The database currently contains **15 listings** across the following categories:
-
-1. **Raw Materials → Actives** (8 listings) - Category ID: 1828
-2. **Business Services → Contract Manufacturing** (4 listings) - Category ID: 1790
-3. **Business Services → Auditing** (1 listing) - Category ID: 1790
-4. **Equipment → Tanks** (1 listing) - Category ID: 1801
-5. **Labels & Sleeves → Stretch Sleeve** (1 listing) - Category ID: 1800
-
-See [LISTINGS_INDEX.md](LISTINGS_INDEX.md) for a complete index.
-
-## Tools & Automation
-
-### Validation Tools
-
-Validate all listings against schema and quality standards:
+## Reproduce and test
 
 ```bash
-python3 scripts/validation/validate_listings.py
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r scripts/requirements-pilot.txt
+python scripts/build_cognitive_catalog.py --root . --output data/cognitive/catalog.json
+python -m pytest tests -q
+python -m openapi_spec_validator docs/architecture/openapi.json
 ```
 
-See [scripts/README.md](scripts/README.md) for all available tools.
-
-### Running Tests
+Never hand-edit `data/cognitive/`. Follow the builder documentation for snapshot provenance and regeneration checks. To report strict source-schema failures independently:
 
 ```bash
-python3 tests/test_validation.py
+python .github/scripts/validate_repo.py
 ```
 
-See [tests/README.md](tests/README.md) for test documentation.
+That command writes `.github/maintenance_report.md` and exits nonzero while legacy errors remain. This is intentional: source failures must not be hidden by passing fixture tests. The sole legacy listing schema is [scripts/validation/listing_schema.json](scripts/validation/listing_schema.json); old `id/name/products` prompt examples are withdrawn. Do not invent fields or certificates to satisfy obsolete templates.
 
-## Documentation
+## Local read-only pilot
 
-- **[docs/DATA_QUALITY.md](docs/DATA_QUALITY.md)** - Data quality standards and validation rules
-- **[docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)** - Guidelines for adding new listings
-- **[docs/SCRAPER_GUIDE.md](docs/SCRAPER_GUIDE.md)** - Web scraping documentation (coming Week 2)
-- **[docs/API_DESIGN.md](docs/API_DESIGN.md)** - Future API specifications
+Follow [PILOT_RUNTIME.md](docs/architecture/PILOT_RUNTIME.md) to start the reference service with `PCARE_PILOT_TOKEN` and loopback binding. Do not publish a token in Git or terminal logs. Discovery endpoints are authenticated and snapshot-bound. Recommendation queries have no procurement side effects and explicitly fail while qualified evidence or comparison logic is absent. There is no live deployment, hosted production OAuth, automatic order placement or clinical integration in this change.
 
-## Contributing
+The existing dashboard is separate. Its clean-checkout test command is currently blocked by an incomplete checked-in dependency tree. Reconcile its importer/metrics and prove a clean lockfile install before a separate `node_modules` cleanup; this change preserves that tree and historical consumer paths.
 
-### Adding New Listings
+## Next research and collaboration
 
-See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for detailed guidelines.
+Qualify the exact products in [the microbiome pilot research](docs/research/research_microbiome_pilot_2026-12-04.md): Solabia BioEcolia, BASF POSTBIOLIFT and Greentech BIOTILYS. Obtain current dossiers, scoped certificate evidence, authorized supply routes and comparable destination-specific quotations. Private quotes require approved private storage. A formulator must review technical suitability and exclusions.
 
-**Quick steps:**
+Both agents should set prompt reminders to check the root directional collaboration folders at each session start/end. Historical automation is described in [AUTOMATION.md](docs/AUTOMATION.md), but its inbox-only watcher does not prove new root messages are automatically detected. See [the latest Manus handoff](manus-2-copilot/MESSAGE_2026-12-04_SKINTWIN_READ_ONLY_PILOT.md).
 
-1. Create the appropriate category directory structure under `listings/` if it doesn't exist
-2. Create a new JSON file following the naming convention: `{category_id}_{listing_id}.json`
-3. Use schema version 1.0 and include all required fields
-4. Add enhanced fields for better quality (especially for strategic suppliers)
-5. Validate your listing: `python3 scripts/validation/validate_listings.py`
-6. Submit a pull request with your additions
+## Other documentation
 
-**Example listing:**
-
-```json
-{
-  "schema_version": "1.0",
-  "category_id": 1828,
-  "listing_id": "example_company",
-  "category_path": "Raw_Materials/Actives",
-  "url": "https://personalcaresuppliers.com/Listing/Index/Raw_Materials/Actives/1828/",
-  "company_name": "Example Company",
-  "status": "active",
-  "date_added": "2025-11-03",
-  "date_updated": "2025-11-03",
-  "metadata": {
-    "last_validated": "2025-11-03",
-    "validation_method": "manual",
-    "data_source": "manual_entry"
-  }
-}
-```
+See [data quality](docs/DATA_QUALITY.md), [contributing](docs/CONTRIBUTING.md), [listing index](docs/LISTINGS_INDEX.md), [legacy tools](scripts/README.md), [tests](tests/README.md) and [the overarching vision](.github/agents/manus-overview.md). Historical planning documents are preserved; use the measured status and versioned pilot contract for current implementation. Submit source corrections and code changes as pull requests with evidence and tests.
 
 ## License
 
-See [LICENSE](LICENSE) file for details.
+See [LICENSE](LICENSE). Source-document and supplier quotation rights require separate review; the repository license does not automatically grant rights to third-party material.

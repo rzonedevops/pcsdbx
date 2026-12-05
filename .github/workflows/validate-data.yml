@@ -37,6 +37,9 @@ jobs:
         with:
           python-version: '3.11'
       
+      - name: Install structural validation dependencies
+        run: pip install -r scripts/requirements-pilot.txt
+
       - name: Run validation
         id: validate
         run: |
@@ -57,7 +60,7 @@ jobs:
               const report = fs.readFileSync('.github/maintenance_report.md', 'utf8');
               reportBody += report;
             } catch (error) {
-              reportBody += '✅ All validations passed!\n\n';
+              reportBody += 'Validation report unavailable; inspect the workflow logs.\n\n';
               reportBody += `- Total files validated: ${{ steps.validate.outputs.total_files }}\n`;
               reportBody += `- Valid files: ${{ steps.validate.outputs.valid_files }}\n`;
             }
@@ -93,14 +96,14 @@ jobs:
             }
       
       - name: Check validation status
-        if: steps.validate.outputs.issues_found == 'true'
+        if: steps.validate.outcome != 'success' || steps.validate.outputs.issues_found == 'true'
         run: |
           echo "❌ Validation found issues"
           echo "Please review the validation report and fix the issues"
           exit 1
       
       - name: Success summary
-        if: steps.validate.outputs.issues_found != 'true'
+        if: steps.validate.outcome == 'success' && steps.validate.outputs.issues_found != 'true'
         run: |
           echo "✅ All validations passed!"
           echo "Total files: ${{ steps.validate.outputs.total_files }}"

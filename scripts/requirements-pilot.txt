@@ -1,0 +1,4 @@
+jsonschema>=4.23,<5
+rfc3986-validator==0.1.1
+pytest>=8,<10
+openapi-spec-validator>=0.7,<0.8

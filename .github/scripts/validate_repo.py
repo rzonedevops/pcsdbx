@@ -1,249 +1,123 @@
 #!/usr/bin/env python3
-"""Validate repository structure and data quality."""
+"""Structural validation against the authoritative legacy listing schema.
 
+Syntax/schema validity is not supplier, certificate or commercial verification.
+"""
 import json
 import os
 import sys
-import re
-from datetime import datetime
-from pathlib import Path
 from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+from jsonschema import Draft7Validator, FormatChecker
 
-LISTINGS_DIR = "listings"
-REQUIRED_FIELDS = [
-    'id', 'name', 'website', 'category', 'subcategory',
-    'description', 'headquarters', 'products', 'certifications',
-    'geographic_coverage', 'specializations', 'date_added', 'last_updated'
-]
+ROOT = Path(__file__).resolve().parents[2]
+LISTINGS_DIR = ROOT / "listings"
+SCHEMA_PATH = ROOT / "scripts/validation/listing_schema.json"
+REQUIRED_FIELDS = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))["required"]
+FORMAT_CHECKER = FormatChecker()
+MISSING_FORMATS = {"uri", "email"} - set(FORMAT_CHECKER.checkers)
+if MISSING_FORMATS:
+    raise RuntimeError(
+        "Missing required JSON Schema format checkers: "
+        + ", ".join(sorted(MISSING_FORMATS))
+        + "; install scripts/requirements-pilot.txt"
+    )
+
 
 def validate_json_schema(filepath):
-    """Validate JSON file against schema."""
-    errors = []
-    warnings = []
-    
+    errors, warnings = [], []
     try:
-        with open(filepath, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-    except json.JSONDecodeError as e:
-        return [f'Invalid JSON: {e}'], []
-    except Exception as e:
-        return [f'Error reading file: {e}'], []
-    
-    # Check required fields
-    for field in REQUIRED_FIELDS:
-        if field not in data:
-            errors.append(f'Missing required field: {field}')
-        elif not data[field] and field != 'certifications':  # certifications can be empty array
-            errors.append(f'Empty required field: {field}')
-    
-    # Check array minimums
-    if 'products' in data:
-        if not isinstance(data['products'], list):
-            errors.append(f'products must be an array')
-        elif len(data['products']) < 3:
-            errors.append(f'products array must have at least 3 items (has {len(data["products"])})')
-    
-    if 'specializations' in data:
-        if not isinstance(data['specializations'], list):
-            errors.append(f'specializations must be an array')
-        elif len(data['specializations']) < 2:
-            errors.append(f'specializations array must have at least 2 items (has {len(data["specializations"])})')
-    
-    if 'geographic_coverage' in data:
-        if not isinstance(data['geographic_coverage'], list):
-            errors.append(f'geographic_coverage must be an array')
-        elif len(data['geographic_coverage']) < 1:
-            errors.append(f'geographic_coverage array must have at least 1 item')
-    
-    # Check date formats
-    for date_field in ['date_added', 'last_updated']:
-        if date_field in data:
-            if not isinstance(data[date_field], str):
-                errors.append(f'{date_field} must be a string')
-            elif not re.match(r'^\d{4}-\d{2}-\d{2}$', data[date_field]):
-                errors.append(f'{date_field} must be in YYYY-MM-DD format (got: {data[date_field]})')
-    
-    # Check headquarters format
-    if 'headquarters' in data:
-        if not isinstance(data['headquarters'], str):
-            errors.append(f'headquarters must be a string')
-        elif ',' not in data['headquarters']:
-            warnings.append(f'headquarters should be in "City, Country" format')
-    
-    # Check website format
-    if 'website' in data:
-        if not isinstance(data['website'], str):
-            errors.append(f'website must be a string')
-        elif not data['website'].startswith(('http://', 'https://')):
-            warnings.append(f'website should start with http:// or https://')
-    
-    # Check description length
-    if 'description' in data and isinstance(data['description'], str):
-        sentences = data['description'].count('.') + data['description'].count('!') + data['description'].count('?')
-        if sentences > 3:
-            warnings.append(f'description should be 1-2 sentences (appears to have {sentences})')
-    
+        data = json.loads(Path(filepath).read_text(encoding="utf-8"))
+    except (ValueError, OSError) as exc:
+        return [f"Invalid/unreadable JSON: {exc}"], []
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    for error in sorted(Draft7Validator(schema, format_checker=FORMAT_CHECKER).iter_errors(data), key=lambda e: str(list(e.path))):
+        location = ".".join(str(part) for part in error.path) or "$"
+        errors.append(f"{location}: {error.message}")
+    if isinstance(data, dict):
+        if isinstance(data.get("date_added"), str):
+            try:
+                datetime.strptime(data["date_added"], "%Y-%m-%d")
+            except ValueError:
+                errors.append("date_added: not a real YYYY-MM-DD calendar date")
+        if not data.get("company_name"):
+            warnings.append("No company_name; structural validity does not prove identity")
+        if not data.get("website"):
+            warnings.append("No supplier website; provenance requires qualification")
+        try:
+            folder = Path(filepath).resolve().parent.relative_to(LISTINGS_DIR).as_posix()
+            if data.get("category_path") != folder:
+                warnings.append(f"Declared category_path differs from source folder {folder}")
+        except ValueError:
+            pass
     return errors, warnings
 
+
 def validate_repository():
-    """Validate entire repository."""
     report = {
-        'total_files': 0,
-        'valid_files': 0,
-        'files_with_errors': 0,
-        'files_with_warnings': 0,
-        'errors': {},
-        'warnings': {},
-        'duplicate_ids': [],
-        'category_counts': defaultdict(int),
-        'subcategory_counts': defaultdict(lambda: defaultdict(int))
+        "total_files": 0, "valid_files": 0, "files_with_errors": 0,
+        "files_with_warnings": 0, "errors": {}, "warnings": {},
+        "duplicate_ids": [], "category_counts": defaultdict(int),
+        "subcategory_counts": defaultdict(lambda: defaultdict(int))
     }
-    
-    seen_ids = {}
-    listings_path = Path(LISTINGS_DIR)
-    
-    if not listings_path.exists():
-        print(f"Listings directory not found: {LISTINGS_DIR}", file=sys.stderr)
-        return report
-    
-    for filepath in listings_path.rglob('*.json'):
-        report['total_files'] += 1
-        
+    seen = {}
+    for filepath in sorted(LISTINGS_DIR.rglob("*.json")):
+        key = filepath.relative_to(LISTINGS_DIR).as_posix()
+        report["total_files"] += 1
         errors, warnings = validate_json_schema(filepath)
-        
         if errors:
-            report['files_with_errors'] += 1
-            report['errors'][str(filepath.relative_to(listings_path))] = errors
-        
+            report["files_with_errors"] += 1
+            report["errors"][key] = errors
+        else:
+            report["valid_files"] += 1
         if warnings:
-            report['files_with_warnings'] += 1
-            report['warnings'][str(filepath.relative_to(listings_path))] = warnings
-        
-        if not errors:
-            report['valid_files'] += 1
-        
-        # Check for duplicate IDs and collect stats
+            report["files_with_warnings"] += 1
+            report["warnings"][key] = warnings
         try:
-            with open(filepath, 'r', encoding='utf-8') as f:
-                data = json.load(f)
-                
-                if 'id' in data:
-                    if data['id'] in seen_ids:
-                        report['duplicate_ids'].append({
-                            'id': data['id'],
-                            'files': [seen_ids[data['id']], str(filepath.relative_to(listings_path))]
-                        })
-                    seen_ids[data['id']] = str(filepath.relative_to(listings_path))
-                
-                if 'category' in data:
-                    report['category_counts'][data['category']] += 1
-                    
-                    if 'subcategory' in data:
-                        report['subcategory_counts'][data['category']][data['subcategory']] += 1
-        except Exception as e:
-            pass  # Already caught in validation
-    
+            data = json.loads(filepath.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        path, identifier = data.get("category_path"), data.get("listing_id")
+        if isinstance(path, str) and isinstance(identifier, (str, int)):
+            identity = (path, str(identifier))
+            if identity in seen:
+                report["duplicate_ids"].append({"id": list(identity), "files": [seen[identity], key]})
+            seen[identity] = key
+        parts = filepath.parent.relative_to(LISTINGS_DIR).as_posix().split("/")
+        report["category_counts"][parts[0]] += 1
+        report["subcategory_counts"][parts[0]]["/".join(parts[1:])] += 1
     return report
 
+
 def generate_report(report):
-    """Generate markdown report."""
-    lines = []
-    
-    lines.append("# Repository Validation Report")
-    lines.append(f"\n**Date:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S UTC')}\n")
-    
-    lines.append("## Summary\n")
-    lines.append(f"- **Total Files:** {report['total_files']}")
-    lines.append(f"- **Valid Files:** {report['valid_files']}")
-    lines.append(f"- **Files with Errors:** {report['files_with_errors']}")
-    lines.append(f"- **Files with Warnings:** {report['files_with_warnings']}")
-    
-    if report['files_with_errors'] == 0:
-        lines.append("\n✅ **All files passed validation!**\n")
-    else:
-        lines.append(f"\n⚠️ **{report['files_with_errors']} file(s) have errors**\n")
-    
-    # Duplicate IDs
-    if report['duplicate_ids']:
-        lines.append("## ❌ Duplicate IDs\n")
-        for dup in report['duplicate_ids']:
-            lines.append(f"- **ID `{dup['id']}`** found in:")
-            for f in dup['files']:
-                lines.append(f"  - `{f}`")
-        lines.append("")
-    
-    # Errors
-    if report['errors']:
-        lines.append("## ❌ Validation Errors\n")
-        for filepath, errors in sorted(report['errors'].items()):
-            lines.append(f"### `{filepath}`\n")
-            for error in errors:
-                lines.append(f"- {error}")
-            lines.append("")
-    
-    # Warnings
-    if report['warnings']:
-        lines.append("## ⚠️ Warnings\n")
-        for filepath, warnings in sorted(report['warnings'].items()):
-            lines.append(f"### `{filepath}`\n")
-            for warning in warnings:
-                lines.append(f"- {warning}")
-            lines.append("")
-    
-    # Statistics
-    lines.append("## 📊 Statistics\n")
-    lines.append("### Categories\n")
-    for category, count in sorted(report['category_counts'].items()):
-        lines.append(f"- **{category}:** {count} listings")
-    
-    lines.append("\n### Subcategories by Category\n")
-    for category in sorted(report['subcategory_counts'].keys()):
-        lines.append(f"\n**{category}:**")
-        for subcategory, count in sorted(report['subcategory_counts'][category].items()):
-            lines.append(f"- {subcategory}: {count}")
-    
-    return '\n'.join(lines)
+    lines = ["# Repository structural validation", "",
+             f"Observed: {datetime.now(timezone.utc).isoformat()}", "",
+             f"Total JSON source files: {report['total_files']}",
+             f"Schema/calendar-valid: {report['valid_files']}",
+             f"Files with errors: {report['files_with_errors']}",
+             f"Files with warnings: {report['files_with_warnings']}", "",
+             "Legacy failures remain source records and are quarantined in the cognitive catalog. Schema compliance is not factual verification.", ""]
+    for label, group in (("Errors", report["errors"]), ("Warnings", report["warnings"])):
+        lines.extend([f"## {label}", ""])
+        for path, messages in sorted(group.items()):
+            lines.extend([f"### `{path}`", ""] + [f"- {message}" for message in messages] + [""])
+    lines.extend(["## Duplicate category-scoped listing IDs", "", json.dumps(report["duplicate_ids"], indent=2), ""])
+    return "\n".join(lines)
+
 
 def main():
-    """Main entry point."""
-    
-    print("Running repository validation...")
     report = validate_repository()
-    
-    print(f"\nValidation Summary:")
-    print(f"  Total files: {report['total_files']}")
-    print(f"  Valid files: {report['valid_files']}")
-    print(f"  Files with errors: {report['files_with_errors']}")
-    print(f"  Files with warnings: {report['files_with_warnings']}")
-    
-    if report['duplicate_ids']:
-        print(f"  Duplicate IDs: {len(report['duplicate_ids'])}")
-    
-    # Generate full report
-    report_md = generate_report(report)
-    
-    # Save report
-    report_path = Path('.github/maintenance_report.md')
-    with open(report_path, 'w', encoding='utf-8') as f:
-        f.write(report_md)
-    
-    print(f"\nFull report saved to: {report_path}")
-    
-    # Output for GitHub Actions
-    github_output = os.getenv('GITHUB_OUTPUT')
-    if github_output:
-        with open(github_output, 'a') as f:
-            issues_found = 'true' if (report['files_with_errors'] > 0 or report['duplicate_ids']) else 'false'
-            f.write(f"issues_found={issues_found}\n")
-            f.write(f"total_files={report['total_files']}\n")
-            f.write(f"valid_files={report['valid_files']}\n")
-            f.write(f"error_count={report['files_with_errors']}\n")
-    
-    # Exit with error if critical issues found
-    if report['files_with_errors'] > 0 or report['duplicate_ids']:
-        return 1
-    
-    return 0
+    (ROOT / ".github/maintenance_report.md").write_text(generate_report(report), encoding="utf-8")
+    issues = bool(report["files_with_errors"] or report["duplicate_ids"])
+    print(json.dumps({key: report[key] for key in ("total_files", "valid_files", "files_with_errors", "files_with_warnings")}, indent=2))
+    if output := os.getenv("GITHUB_OUTPUT"):
+        with open(output, "a", encoding="utf-8") as stream:
+            stream.write(f"issues_found={str(issues).lower()}\ntotal_files={report['total_files']}\nvalid_files={report['valid_files']}\nerror_count={report['files_with_errors']}\n")
+    return int(issues)
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     sys.exit(main())

@@ -1,0 +1,31 @@
+name: Read-only pilot contract and reproducibility
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install validation dependencies
+        run: pip install -r scripts/requirements-pilot.txt
+      - name: Run existing and pilot regression tests
+        run: python -m pytest tests -q
+      - name: Validate exact OpenAPI contract
+        run: python -m openapi_spec_validator docs/architecture/openapi.json
+      - name: Check committed canonical catalog without writes
+        run: python scripts/build_cognitive_catalog.py --root . --output data/cognitive/catalog.json --check
+      - name: Explain source-quality boundary
+        run: echo 'This gate preserves and quarantines legacy source failures; it does not assert supplier truth, quotes, certification validity or deployment.'

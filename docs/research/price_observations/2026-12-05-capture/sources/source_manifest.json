@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://www.formulatorsampleshop.com/products/fss-ceramide-complex",
+    "retrieved_utc": "2026-12-05T17:16:24.101123+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/fss_ceramide.html",
+    "sha256": "c2381036030885668dafaa6ad82a0966752d7486fa06ae32dc00b42b7257f5b3",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/fss_ceramide.html"
+  },
+  {
+    "url": "https://www.formulatorsampleshop.com/products/fss-ceramide-complex.js",
+    "retrieved_utc": "2026-12-05T17:16:27.090644+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/fss_ceramide.json",
+    "sha256": "e366668186158dd3d58ca1802995ec7920c783a5eb65902c4420ddc35f11713e",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/fss_ceramide.json"
+  },
+  {
+    "url": "https://www.bulknaturalswholesale.com/products/ceramide-complex",
+    "retrieved_utc": "2026-12-05T17:16:24.090636+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/bulk_naturals_ceramide.html",
+    "sha256": "328ce2278daa3ce48f91c9c3e7d2ba02b0fa2d16418f8266bca180c74cf0b35e",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/bulk_naturals_ceramide.html"
+  },
+  {
+    "url": "https://www.bulknaturalswholesale.com/products/ceramide-complex.js",
+    "retrieved_utc": "2026-12-05T17:16:27.145806+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/bulk_naturals_ceramide.json",
+    "sha256": "ba256adbecdeda198ea116c7b2ffe5fee3a055d4bff59cecc04fa2b7fc3037ef",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/bulk_naturals_ceramide.json"
+  },
+  {
+    "url": "https://soapandmore.ca/products/inulin-powder-cosmetic-grade",
+    "retrieved_utc": "2026-12-05T17:16:23.878732+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/soap_more_inulin.html",
+    "sha256": "a08ad2ca8d11921ad01c81263467ff71986df353f9ee666f7a793c2b9f42c574",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/soap_more_inulin.html"
+  },
+  {
+    "url": "https://soapandmore.ca/products/inulin-powder-cosmetic-grade.js",
+    "retrieved_utc": "2026-12-05T17:16:25.438860+00:00",
+    "status": 200,
+    "path": "docs/research/price_observations/2026-12-05-capture/sources/soap_more_inulin.json",
+    "sha256": "442936ade329ef7e03ae1cb4f8f59c09607fea153ef9a211b0bed0f456589545",
+    "original_capture_path": "/home/ubuntu/pcsdbx-pricing-growth/sources/soap_more_inulin.json"
+  }
+]

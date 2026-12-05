@@ -1,0 +1,4737 @@
+[
+  {
+    "source_path": "listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json",
+    "source_sha256": "7eaebbc684a3b582b43fc758161420d97d2fc4c733d4959813f0c94730b0fbc1",
+    "listing_id": "listing_e496b6860ae5d39c522d4bb3fd4c57f750baf32559bcf30c6634d522fbc7b566",
+    "supplier_id": "supplier_c3e32f409081ffd344da32fa093e7e29300756bcc2943f1a906f4985a8c3ed93",
+    "candidate_name": "BiomeCentric - Microbiome-Centric Contract Manufacturing",
+    "domain": "Business_Services",
+    "category_path": "Business_Services/Contract_Manufacturing",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": false,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Contact for quotes"
+      }
+    ],
+    "qualitative_labels": [],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json",
+    "source_sha256": "3083354cee291e67c460ac36caaca1c484d8f893f532842b25c376649b42a0dc",
+    "listing_id": "listing_d952c75b4e442be0a9ce1646e3dae19eb67647d597a553357e551762b44ea6b6",
+    "supplier_id": "supplier_c633074c8de003b7d484fe4c563f332f46c35a4253abe90cee3526c2d4e9139d",
+    "candidate_name": "XJ Beauty - Barrier Repair 2.0 OEM Innovation",
+    "domain": "Business_Services",
+    "category_path": "Business_Services/Contract_Manufacturing",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": false,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Contact for quotes"
+      }
+    ],
+    "qualitative_labels": [],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json",
+    "source_sha256": "6020e2881dad803d5f265a69b3c6f8c0bed101a209f6c4aa05596cdbbd629d9f",
+    "listing_id": "listing_69c9f21c98ea860bfda83ba9167294e438e8b43fea045629eec29cad542911de",
+    "supplier_id": "supplier_85423674f05a9fb877abdd11e8eff31ce64ef2e21eb065bc6c4778bbb5ef3a48",
+    "candidate_name": "Zerun Cosmetic - Barrier Repair Formulations Manufacturing",
+    "domain": "Business_Services",
+    "category_path": "Business_Services/Contract_Manufacturing",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": false,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Contact for quotes"
+      }
+    ],
+    "qualitative_labels": [],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Business_Services/Private_Label_Skin_Care/1790_universal_companies.json",
+    "source_sha256": "9df957cb4e70fddace7238f8bd85e14834554e153740f466b61d83729c9fdb2e",
+    "listing_id": "listing_aa4955f5c37185e01012b069901535c13a5d4a6c3de17c6c2f09f65c511725f5",
+    "supplier_id": "supplier_dc94edada1a6298250b88128b8a15a26686a4ffdf8fde47f5937df82eb7a4fe3",
+    "candidate_name": "Universal Companies",
+    "domain": "Business_Services",
+    "category_path": "Business_Services/Private_Label_Skin_Care",
+    "validation_status": "valid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Ultra-accessible private label for startups with $295 brand launch offering. Premium product quality with beautiful packaging at extremely low entry barrier. Perfect for emerging brands and entrepreneurs entering the skincare market. Turnkey support for complete brand development.",
+        "matches": [
+          "$295"
+        ]
+      },
+      {
+        "pointer": "/product_highlights/0",
+        "value": "Retail brand launch for only $295",
+        "matches": [
+          "$295"
+        ]
+      },
+      {
+        "pointer": "/specializations/2",
+        "value": "Ultra-low entry barrier ($295 brand launch)",
+        "matches": [
+          "$295"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Equipment/Sterilization_Equipment/benchmark_scientific.json",
+    "source_sha256": "3eff80fae99b71989de4abfb4303411963b43ea50494fabcf5ba3bc339114efe",
+    "listing_id": "listing_59998be4c6af346c42207ec48f59d9bee3e351427cd4a9302e72f7e2d54326ba",
+    "supplier_id": "supplier_9b518eb9f0232081cd7c29ae9289d2d2f8d8bb883988da2848dad87b2b8e594a",
+    "candidate_name": "BENCHMARK Scientific, Inc.",
+    "domain": "Equipment",
+    "category_path": "Equipment/Sterilization_Equipment",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "BENCHMARK Scientific offers affordable, reliable sterilization equipment perfect for small cosmetic manufacturers, startups, QC labs, and R&D facilities. Their BioClave™ line of benchtop autoclaves provides professional-grade sterilization at budget-friendly prices ($2,000-$7,000), making them accessible to small-scale operations. The compact designs fit easily into space-limited facilities, and the simple controls make operation straightforward even for staff with minimal training. BENCHMARK also offers UV sterilization cabinets as an affordable alternative for surface sterilization and heat-sensitive materials.",
+        "matches": [
+          "$2,000",
+          "$7,000"
+        ]
+      },
+      {
+        "pointer": "/product_highlights/2",
+        "value": "Affordable pricing ($2,000-$7,000)",
+        "matches": [
+          "$2,000",
+          "$7,000"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Equipment/Sterilization_Equipment/tuttnauer.json",
+    "source_sha256": "5eae516e213c604f4662d3b9341ee023526b09c4f5c1b318d6f6ad07f75c0be1",
+    "listing_id": "listing_0475ce0fe4afd1b46cb922058d6a1439452892043a852a3ff197872e0fedc1ed",
+    "supplier_id": "supplier_8b8c7ec436ad9cc9361f08323b2d790cda968e157a399b89cabe00c0de0642f5",
+    "candidate_name": "Tuttnauer USA Co. Ltd.",
+    "domain": "Equipment",
+    "category_path": "Equipment/Sterilization_Equipment",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/product_highlights/3",
+        "value": "Affordable entry-level options ($3,000-$8,000)",
+        "matches": [
+          "$3,000",
+          "$8,000"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Equipment/Sterilization_Equipment/uv_light_technology.json",
+    "source_sha256": "f88bf188aa7e62a21652c8595bddc1d6169da9f45c30a74bffb3b0e8324626f2",
+    "listing_id": "listing_f89280512f6a38698c680c6aac04b8dccedd58e1f9a48e8a77305b121f4c5151",
+    "supplier_id": "supplier_28236c0d82180163e0fb5581f4474914a2492aed64e307219c197d4338c01c01",
+    "candidate_name": "UV Light Technology Limited",
+    "domain": "Equipment",
+    "category_path": "Equipment/Sterilization_Equipment",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "UV Light Technology Limited specializes in ultraviolet germicidal sterilization systems that offer a chemical-free, heat-free alternative to traditional autoclaves. Their UV-C systems (254nm wavelength) are particularly valuable for cosmetic manufacturers working with heat-sensitive materials, packaging components, or surfaces that cannot withstand steam sterilization. UV sterilization is fast (15-30 minutes), energy-efficient, and requires minimal maintenance. While UV sterilization is surface-only (no penetration into materials), it's highly effective for sterilizing work surfaces, packaging materials, clean room environments, and tools. At $1,000-$5,000, UV systems provide an affordable entry point for small manufacturers and an excellent complement to traditional sterilization methods.",
+        "matches": [
+          "$1,000",
+          "$5,000,"
+        ]
+      },
+      {
+        "pointer": "/product_highlights/6",
+        "value": "Affordable alternative to autoclaves ($1,000-$5,000)",
+        "matches": [
+          "$1,000",
+          "$5,000"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Equipment/Vacuum_Emulsifiers/chasing_machine.json",
+    "source_sha256": "6c7a55b3aaf02de4926b5e788fa84eff50632bebb3c148b83b5a6696f26c27c2",
+    "listing_id": "listing_6ef9d8807583775764817e71981adf14a70a2ceeee0285234ba8848d52707a6e",
+    "supplier_id": "supplier_f68c2954d7d51bf4ef57c8a06a995db400dd46ec1bff38675e87c7c6e3c5efb0",
+    "candidate_name": "Chasing Machine",
+    "domain": "Equipment",
+    "category_path": "Equipment/Vacuum_Emulsifiers",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Manufacturer of cosmetic emulsifier mixers specializing in 100L vacuum emulsifying machines. Price range $22,000-$30,000 for mid-scale production.",
+        "matches": [
+          "$22,000",
+          "$30,000"
+        ]
+      },
+      {
+        "pointer": "/specializations/4",
+        "value": "Price range $22,000-$30,000",
+        "matches": [
+          "$22,000",
+          "$30,000"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/basf_personal_care_adaptogens.json",
+    "source_sha256": "fdeaa07bede89c1e5a99c29177ac6ff16296f5adad437f3cac167a082ac35720",
+    "listing_id": "listing_218020500253198997c8bebd7b04776554d88cef26b0368cd187d87a3081ac6c",
+    "supplier_id": "supplier_92b7835a395e77ad7ae6fcfe85e041d1c79d5decea131088c58af4517a6a12dc",
+    "candidate_name": "BASF Personal Care",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Global leader in cosmetic ingredients with comprehensive adaptogen extracts collection. Products include Sqisandryl, Hyalufix, Purisoft, Puricare, Inolixir, and Hyalurosmooth. Supplies to major cosmetic brands globally for stress-relief skincare, anti-aging formulations, and wellness beauty products. Applications: Face serums (2-5%), moisturizers (3-7%), eye creams (1-3%). Premium tier pricing ($80-150/kg). MOQ: 5-25kg samples, 100kg+ production. Manufacturing in Germany, USA, China with global distribution. Extensive formulation support, regulatory guidance, and application testing available. Compatible with most cosmetic systems in water-soluble and oil-soluble options.",
+        "matches": [
+          "$80-150"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/bio_botanica.json",
+    "source_sha256": "700f2db32fe68a0b8d6dc11251a6ec30fb497683ee0b55730c700e412a30aa32",
+    "listing_id": "listing_cbf17b88fca931c4f9985d4aa22e8b2829fcd79949fef6267b4187282d928d69",
+    "supplier_id": "supplier_a8363176ad9d54cc43dc434a30ca2e3150d993cc12e8010383a4449442e64a52",
+    "candidate_name": "Bio-Botanica, Inc.",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based manufacturer of Reishi in Glycerin 3336GL (Ganoderma Lucidum extract) for natural cosmetics. Available through UL Prospector and website. Applications: anti-aging serums, immune-supporting skincare, adaptogenic cosmetics. Glycerin base makes it ready for aqueous formulations. Mid-range pricing ($55-85/kg) with standard wholesale quantities. GMP certified with USA manufacturing and distribution. Technical data sheets and formulation support available. Ideal for formulators seeking ready-to-use adaptogen extracts.",
+        "matches": [
+          "$55-85"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/bulk_naturals_wholesale.json",
+    "source_sha256": "a93c77c92710465a3927cafc877e9d3592507981178da793d06e76b378e6da14",
+    "listing_id": "listing_735df91a70dddb31cab021a5e3df5f2f4fc3686179613130c9402294a4ba0358",
+    "supplier_id": "supplier_79b45e0a2730f703cc3130b5cbc5804652fe3b388af431ec1037d2f333f23656",
+    "candidate_name": "Bulk Naturals Wholesale",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based wholesale supplier of organic Reishi mushroom extract standardized to 50% polysaccharides (water-soluble), plus Gotu Kola powder and Ginseng root extract. Serves skincare formulations, adaptogenic cosmetics, and wellness beauty. Applications: soothing serums (2-5%), hydrating creams (3-7%), protective skincare. Mid-range pricing ($50-80/kg) with bulk wholesale quantities. Organic and cosmetic grade certified. Sample sizes available. USA-based direct shipping with formulation guidance and product specifications.",
+        "matches": [
+          "$50-80"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/herbal_creations.json",
+    "source_sha256": "b2601da6c4b4cfd4a9bc52cdb31347a60a5b75b0000791ae748c1472b929f38e",
+    "listing_id": "listing_4ad7d17c6b8c5e7872283d55ff3f5c97984a0a789e6a928f89558ca910aba4d2",
+    "supplier_id": "supplier_fe182570cb1a1223bf0347059999c0dfc2ea8d8e89671a25cc82fcbdf61cd89e",
+    "candidate_name": "Herbal Creations",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based supplier specializing in ashwagandha root extracts with various standardizations and adaptogen blends. Supplies to cosmetics, personal care, food, and supplement industries. Applications: stress-relief skincare, anti-aging products, wellness cosmetics. Water-soluble and oil-soluble extracts available. Mid-range pricing ($40-70/kg) with flexible MOQ for various industries. Organic and GMP certified. USA-based direct distribution with application guidance and formulation assistance.",
+        "matches": [
+          "$40-70"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/huisong_pharm.json",
+    "source_sha256": "06281328b651124174ad3b05aeff85b57a78ecf0d650cdb048eed9d7344ae752",
+    "listing_id": "listing_a6f744b2dc608ad8b4da786f7b792a4ba7a61d6285c5faaf60a136c214dcf135",
+    "supplier_id": "supplier_1492bb01f5f8b5d05cf90d7c7071b10b6f364661fbabed2c54a4872f1cbc37bb",
+    "candidate_name": "Huisong Pharm",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Chinese manufacturer of ashwagandha extracts with multiple standardization options (1-20% withanolides via HPLC), ratio extracts, and straight powder. Serves pharmaceutical, nutraceutical, and cosmetic applications. Applications: high-potency skincare, standardized formulations. Competitive pricing ($30-60/kg depending on standardization) with MOQ typically 25kg+ for wholesale. GMP and ISO certified. China-based manufacturing with global shipping. COA, specifications, and customization available. Multiple standardization options provide formulation flexibility.",
+        "matches": [
+          "$30-60"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/iff_health_sciences.json",
+    "source_sha256": "bed96346d99a8c975a536b211001fcf8519a457948d474c9fa7bc60833d1e360",
+    "listing_id": "listing_d8107c0d7914bf2147f6908f881d1621bb535d32c3b771388123a0dcee64d995",
+    "supplier_id": "supplier_a034c6cad833612f0f3292b68fc8cf8ccda0ea4546f50cae4c7989aedd726974",
+    "candidate_name": "IFF (International Flavors & Fragrances)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Global leader offering Purified Panax Ginseng root extract with high authentication standards through Health Sciences division. Serves premium cosmetics, wellness beauty, and functional skincare. Applications: energy-boosting skincare, vitality formulations, resilience-supporting products. Premium pricing ($90-150/kg for authenticated extract) with large-scale production quantities. Science-backed formulation with quality authentication. Global manufacturing network and extensive distribution. Scientific research, formulation expertise, and regulatory support available. Ideal for premium brands requiring authenticated ingredients.",
+        "matches": [
+          "$90-150"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/nammex.json",
+    "source_sha256": "bdf814ce2f826b1bd92d02d13cf5142145a2e1c57dd1a89645140f23b507ede7",
+    "listing_id": "listing_f120848282dbee074d05303ba86a814608371c5b6a189f1a1de98c442e675653",
+    "supplier_id": "supplier_ee6a2b20a1c0f31fb3334520c28a4accb07d268e695f77ecbaba7fa7ff1d93cf",
+    "candidate_name": "Nammex (North American Medicinal Mushroom Extracts)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "North American specialist in organic mushroom extracts featuring RealReishi® hot water extract powder. Serves supplements, functional foods, and cosmetics. Applications: adaptogenic skincare, wellness cosmetics, immune-supporting formulations. Hot water extract in fine powder suitable for various applications. Premium pricing ($70-110/kg for organic certified) with wholesale quantities. Organic certified and quality tested. North American processing with global shipping. Quality documentation and application guidance available.",
+        "matches": [
+          "$70-110"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/nutripartners.json",
+    "source_sha256": "29abae7713440bdd803e47fb0d199fc328dde664d6d62d9b12b1bf54b0f022e3",
+    "listing_id": "listing_8a54ff455cb3c6de5a540f39511b18cbad5da7725d48e25319059e87df304c00",
+    "supplier_id": "supplier_f342d6b05856479eb33d2f0b485a302604bfd3690cdecad36acea3efdc79bc2f",
+    "candidate_name": "NutriPartners",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "European supplier of ashwagandha standardized extracts with various withanolide concentrations for consistent formulation. Serves supplements, cosmetics, and functional applications. Applications: wellness cosmetics, stress-relief skincare, anti-aging products. Mid-range pricing ($45-75/kg) with European wholesale standards for MOQ. Organic certified with European distribution network. Technical documentation and application support available. Standardized extracts ensure formulation consistency.",
+        "matches": [
+          "$45-75"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Adaptogens/plamed.json",
+    "source_sha256": "c35e49a2f9c980e022706c3f39a9482e9e754423bc4a60fa35f982f963ccbfd1",
+    "listing_id": "listing_1c23ed66d721d11d1760659f547e98f59b9028b10b3eae495f9e8cd8e67bced6",
+    "supplier_id": "supplier_c9332e7ad3a84cee730d68bfd0a33f351cf084942d5c1370a7d920c81b5e48c9",
+    "candidate_name": "Plamed",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Adaptogens",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Chinese manufacturer of Ginseng Extract with various ginsenoside concentrations for cosmetics and skincare. Fully water-soluble natural cosmetic raw material. Applications: anti-aging formulations, skin elasticity products, hydrating skincare. Competitive pricing ($35-65/kg depending on standardization) with MOQ typically 25kg+ for wholesale. GMP and ISO certified. China-based manufacturing with global shipping. Technical specifications, COA, and customization available. Multiple concentration options for formulation flexibility.",
+        "matches": [
+          "$35-65"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Alpha_Arbutin/sophix_natural_alpha_arbutin.json",
+    "source_sha256": "e317eb3e6fac90d3d9641b682f2f770ee966a35f1cf7bf035d71b8f6847dfd63",
+    "listing_id": "listing_dc3e01a7f09df4685c8a4d42382dcf7a883c5d6f55e49e8febe1bd58b4486abe",
+    "supplier_id": "supplier_a8c5fdbfc73e503711c2eccc858af3a8c07b67477ff82b09bbd985bd8f21e1b9",
+    "candidate_name": "Sophix Natural",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Alpha_Arbutin",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "99% pure Alpha-Arbutin powder. Transparent pricing from $2.50 to $529.29 USD based on volume. In-stock availability for quick fulfillment.",
+        "matches": [
+          "$2.50",
+          "$529.29"
+        ]
+      },
+      {
+        "pointer": "/specializations/3",
+        "value": "Volume-based pricing ($2.50 - $529.29 USD)",
+        "matches": [
+          "$2.50",
+          "$529.29"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/acme_hardesty_azelaic_acid.json",
+    "source_sha256": "4e86180bb665a0112d1e6fc3d72e472fd94536a552307c3d6cea7591a5804eb1",
+    "listing_id": "listing_133e7e14e3a49346b014902606369bbc5dca6f03ede5e2fddd5433c02ca6b685",
+    "supplier_id": "supplier_c1a6236bdc550d80a20b32e4bbb9394c1e982215f85982a57d742b7213aaf4b0",
+    "candidate_name": "Acme-Hardesty",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Established chemical distributor with USA distribution network. Mid-range pricing estimated at $400-700/kg. Free custom quotes available. Net terms for established accounts. Standard cosmetic concentrations supported.",
+        "matches": [
+          "$400-700"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/azeco_cosmeceuticals_azelaic_acid.json",
+    "source_sha256": "2c057271d8cad768ec7c22217d7673acf05bc29306f64433e4d55b0de4ad70de",
+    "listing_id": "listing_6a33a8c854accdaf0f20d253f2520bda56e104254fcf1fa07150e96b452f47e5",
+    "supplier_id": "supplier_af25b9427cb0e329bd5f8ada040dd693a6214d73915a962de6fce841526d2958",
+    "candidate_name": "Azeco Cosmeceuticals",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Specialist supplier with premium positioning in global market. Estimated pricing: $600-1,000/kg. Focused exclusively on cosmeceutical applications with specialist formulation support. Samples available on request.",
+        "matches": [
+          "$600-1,000"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/azelaic_products_azepur99.json",
+    "source_sha256": "4a7ead00d8f44f159d12315ab8f0852e28e43ff2978df34a04462bf29b8d8745",
+    "listing_id": "listing_30b54673038715b4aae7121f22c7cab3832bd230686c2b8c00757badb66e257c",
+    "supplier_id": "supplier_cd6c45027264fd6e5d5ac8256c284f90217f46fea81969837ef91065983f7ce3",
+    "candidate_name": "Azelaic Products",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Premium pharmaceutical-grade supplier with Azepur99® brand. Estimated pricing: $800-1,500/kg for pharmaceutical quality. Samples available for qualified pharmaceutical manufacturers. Full regulatory compliance documentation for FDA and EU markets.",
+        "matches": [
+          "$800-1,500"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/basf_azelaic_acid.json",
+    "source_sha256": "6e36135ebc0d1f9b11fc996336b07502f016b7284f265c277e7f37d58f57acf7",
+    "listing_id": "listing_857e93bda9def0fa7860920efcdec57069f900eea064ab3eb718fc24b14640d6",
+    "supplier_id": "supplier_b2986fe181c547e7430e41ba39d42386095afd2b017e3e574c41afa5551521b5",
+    "candidate_name": "BASF SE",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Global chemical leader with world-class quality systems. Estimated pricing: $350-600/kg for manufacturers. MOQ likely 100kg+. Lead times 2-4 weeks from Europe. Extensive sustainability initiatives and environmental programs.",
+        "matches": [
+          "$350-600"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/bulk_naturals_wholesale_azelaic_acid.json",
+    "source_sha256": "963be7ee531728c88de3aae16c245223eb183ff1444c71805dc41cfce87585b8",
+    "listing_id": "listing_fbaa7dae6a9c7a0aa2da1c33ab89321121d1cd3e4170f397aac6649a51c334d0",
+    "supplier_id": "supplier_79b45e0a2730f703cc3130b5cbc5804652fe3b388af431ec1037d2f333f23656",
+    "candidate_name": "Bulk Naturals Wholesale",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Natural ingredients supplier with bulk wholesale options. Mid-range pricing estimated at $400-700/kg. Net terms available for wholesale accounts. Typical usage: 0.5-1.5% (can go higher).",
+        "matches": [
+          "$400-700"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/chinese_manufacturers_azelaic_acid.json",
+    "source_sha256": "53c90eb51962536ec8a32185e58bf7a25f90a96e9e3672329fa605b403d0b2a1",
+    "listing_id": "listing_6793e71b6d61b01cd772ad95eae4ba0d5dea073dd7e98d31d442ba10fc61415f",
+    "supplier_id": "supplier_3b2b2ccb6970a46f8dd0fb1cf1f82b422833a133ba9c9dcc2b786f402417540b",
+    "candidate_name": "Various Chinese Manufacturers (Alibaba/Made-in-China)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "B2B platforms with multiple Chinese manufacturers. Budget-friendly pricing: $15-50/kg depending on purity and specifications. MOQ typically 1kg for samples, 25kg+ for production. Lead times 4-6 weeks from China. Payment: T/T, L/C, Alibaba Trade Assurance. Platform provides supplier verification and transaction history.",
+        "matches": [
+          "$15-50"
+        ]
+      },
+      {
+        "pointer": "/product_highlights/0",
+        "value": "Cosmetic Grade: $16-17.50/kg",
+        "matches": [
+          "$16-17.50"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/croda_azelaic_acid.json",
+    "source_sha256": "11ebbe2ee96a2c67a51c23e42567a079f98c4f69ab3720a5d8840ab179d0881e",
+    "listing_id": "listing_b9796b12e411335aafde36107005e90c334732bb97486daa4bb1499fe37f8f00",
+    "supplier_id": "supplier_66ec408ed93702c3173976250d3c07e21a8081bf6812fb7824ac95aecdbe2447",
+    "candidate_name": "Croda International plc",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Premium specialty chemical manufacturer with world-class quality. Estimated pricing: $500-800/kg. MOQ likely 50-100kg+. Lead times 2-4 weeks from UK/Europe. Strong sustainability programs and environmental leadership.",
+        "matches": [
+          "$500-800"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/emery_oleochemicals_azelaic_acid.json",
+    "source_sha256": "a938440da8ae2750d74b2ff5c14dd81b192c31b8243a47b143a90f6811c93179",
+    "listing_id": "listing_e2070f82b86c8edb3cd5a6dfb22f751a7f6e410c0226b5c33e3a436077ffc200",
+    "supplier_id": "supplier_36e3ac285be19b6a842135be167dfabf0050d4c646cd0807eb9d34cce9d19e07",
+    "candidate_name": "Emery Oleochemicals",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Leading oleochemical manufacturer with competitive Asian pricing. Estimated pricing: $300-550/kg. MOQ likely 50-100kg+. Lead times 4-6 weeks from Malaysia. Payment terms: T/T, L/C for international orders. Focus on sustainable oleochemical production.",
+        "matches": [
+          "$300-550"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Azelaic_Acid/macsen_lab_azelaic_acid.json",
+    "source_sha256": "c925b00d463560facc812f5e177347970b0ec694958e456e24493826613d8c20",
+    "listing_id": "listing_27fc025a76d02d4b07c15c6f6130459359ee99a88513bb5a67f8ca1970f2e280",
+    "supplier_id": "supplier_165b24a72f10602a5360ae36dfa31be8d20bf0f684b2704f6081e517ea04a05c",
+    "candidate_name": "Macsen Laboratories",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Azelaic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "GMP & ISO certified supplier for professional cosmetic formulations. Estimated pricing: $350-600/kg for B2B customers. Custom packaging and private label options available. Pharmaceutical-grade quality standards.",
+        "matches": [
+          "$350-600"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/acme_hardesty_oleic_acid.json",
+    "source_sha256": "def64462f480e9579ab1930c65e2d2b15c508803ae36b364611b5f106f2a4c6b",
+    "listing_id": "listing_9f56627ae347b657bd73f4af97da79c66610f2045206f3c9f26b7cbf0819dd16",
+    "supplier_id": "supplier_c230d699479418bbde8920f9aca53279be09c74475ef88bb5210fbf7cdb3213c",
+    "candidate_name": "Acme-Hardesty - Oleic Acid & Omega Fatty Acids",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/acme_hardesty_palmitic_acid.json",
+    "source_sha256": "b528514f0ac73db6401ef390ba6165eab1e806a9a6b8d022bf170bf4dc56657b",
+    "listing_id": "listing_e67e3eb40ea2fd0855338ad1558fe309d5c0d9f3e8c312b25c3e3cd59bb94082",
+    "supplier_id": "supplier_18115ffd6b028397501fbb14cf7345170c4c13f9741041ca844c88306f9c5476",
+    "candidate_name": "Acme-Hardesty - Palmitic Acid (C16)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/tags/7/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/8/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/tags/7/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/8/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/acme_synthetic_linoleic_acid.json",
+    "source_sha256": "31db8de57c1339e4011a51344fe01fcc61eb397882a3c48214719c86dc8e5997",
+    "listing_id": "listing_98a127af21620718f851275e4487f84f9d518b1bc70569a3faa9d273bdef4e5d",
+    "supplier_id": "supplier_9cc47528c7c75c57faba07946871ff08895f1e842d1eb5c58023544d709bbbaa",
+    "candidate_name": "Acme Synthetic Chemicals",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/2/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/2/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/alfa_chemistry_cholesterol.json",
+    "source_sha256": "882bff428dcaedcade8d653a5821f98c4a76db023a3c6b66a1160311596a1199",
+    "listing_id": "listing_259b61e1c335c7e7a23384ab8259112123f78901d3716a6ac6459c9d8dae7949",
+    "supplier_id": "supplier_321065ee8f54bcefb3b0d8fffa217cafb95a9010e331c710660ec7ee5e52032a",
+    "candidate_name": "Alfa Chemistry",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/alfa_chemistry_phytosterol.json",
+    "source_sha256": "12ed07118141bc962ff903178c44251a1075be9b622bfc64f2bd6dd3e8180867",
+    "listing_id": "listing_da21c80a193767119cec41ad717c68a1535fa647ee95b62d15c39035cf0f9bc8",
+    "supplier_id": "supplier_4df0816604d02464005dc715b9568ffb240c369f2eb318ae3a10ce40d116ff7f",
+    "candidate_name": "Alfa Chemistry - Phytosterol (Beta-Sitosterol)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/aqia_epinutrix.json",
+    "source_sha256": "af3538045a5e1910863a370e5c62f5e2e364deff7057d3b6cdce2343fbefc558",
+    "listing_id": "listing_2d97493b118a84c48d0d15670ee64abbd102ac1fc799548344c317a11812843c",
+    "supplier_id": "supplier_090adcfef69cf13dd2e7fc186685273a6873f1ea187760aed7d6414a3d7c59b0",
+    "candidate_name": "AQIA - EPINUTRIX Biomimetic Lipid Compound",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/basf_barrier_repair.json",
+    "source_sha256": "00f99388ff2a260d0425b20fc086aa7c9738c0821526e51bc607651a494424b8",
+    "listing_id": "listing_4bb75d5715b3b24018a8c1e57560fa019951f03ac81434f275571949d4d209e7",
+    "supplier_id": "supplier_af2996a20f17003aad01d4417d06cac2affdf292e99abda6ed4a078f64f033b0",
+    "candidate_name": "BASF Personal Care - Barrier Repair Actives",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/brenntag_biomimetics.json",
+    "source_sha256": "1ad8e89c2d931890956455b14b2f3973ee19c10aa4e78acd2e1c0016de0feb16",
+    "listing_id": "listing_8ff5d0d3325a9e8d8c786b5534afea99ad4eee36e039b0fa79f859fac2a18bc5",
+    "supplier_id": "supplier_9deb083bbb24310f6fe206049c3ac79b75da7ad0306df11c7af5de50d7b0c891",
+    "candidate_name": "Brenntag - Biomimetics Solutions",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/bulk_naturals_safflower_oil.json",
+    "source_sha256": "9d41f27b75ba6699d6c9cd11bc054760b5723bd8d385b9fe0c45f9a7395e00a4",
+    "listing_id": "listing_d3cbfa115276fc6a23df705c6f1a6660fce27ec00a07aaa829b83df58a85ca82",
+    "supplier_id": "supplier_7d52e6741dd4bd37da039e9688db3b18150690cde1b05a83fc059a5f77b6df13",
+    "candidate_name": "Bulk Naturals Wholesale - Cold-Pressed Safflower Oil",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/products/3/pricing_tier",
+        "value": "Affordable"
+      },
+      {
+        "pointer": "/products/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/products/3/pricing_tier",
+        "value": "Affordable"
+      },
+      {
+        "pointer": "/products/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/carbogen_amcis_cholesterol.json",
+    "source_sha256": "d9bc022ac4739a58eaafc5954d728442818149d84233401cfdf1df946982939c",
+    "listing_id": "listing_38c9cb9094d3513f05f888a5ec8e5d88b22dc4a29c1ba6dfdb364895b0861ab1",
+    "supplier_id": "supplier_20ac226950234bb0785cb393fbe5b13ee75d7048a5a65bb9a72d8a38dd4d06d7",
+    "candidate_name": "Carbogen Amcis - Cholesterol NF",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/specializations/7/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/specializations/7/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/cargill_l22.json",
+    "source_sha256": "b3fb7afc825f11006716f91bf6ad62c6962726cd171ba6514e80179bc4744cb1",
+    "listing_id": "listing_b00fa30e3065d52583fa8920b49e92a2a21c58309b21c29b6ff295aca61f1cd7",
+    "supplier_id": "supplier_673373a1d5d3901a622220e16114ab219aa909446e7bb1597b8118af089d7e60",
+    "candidate_name": "Cargill Personal Care - L22TM Skin Lipid Mimetic",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/cargill_l22_lipid_mimetic.json",
+    "source_sha256": "d24876281b128851e5ced212a57c2bb8cfff9cacd469622521398383b1eddd66",
+    "listing_id": "listing_0d518a2e1ac36726c13579d273ec57d80d007db7177e230470980d56a523ae67",
+    "supplier_id": "supplier_9ea004057cfdd0e82256e6d6b1f64ee93d714dc4e7d8239e99cc80cd23857c55",
+    "candidate_name": "Cargill - L22 Skin Lipid Mimetic",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/chempri_stearic_acid.json",
+    "source_sha256": "67ddff139c63e15bd8b6b2795c6525674bebfffdc74e7ea114c59759a0adc5c7",
+    "listing_id": "listing_a0babfe92e244b9c10e862c148f399d96c698c1888f4b62a16c7344a2d1e7388",
+    "supplier_id": "supplier_2d8b30ec1254392f9a627ec8dc13afce371b140b121fd2f26da8664ec27a05ef",
+    "candidate_name": "Chempri - Stearic Acid Beads",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/fatty-acids\",\n    \"beads\",\n    \"easy-handling\",\n    \"emulsification\",\n    \"thickening\",\n    \"oleochemicals\",\n    \"netherlands\"\n  ],\n  \"pricing_tier",
+        "value": "Moderate"
+      },
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/fatty-acids\",\n    \"beads\",\n    \"easy-handling\",\n    \"emulsification\",\n    \"thickening\",\n    \"oleochemicals\",\n    \"netherlands\"\n  ],\n  \"pricing_tier",
+        "value": "Moderate"
+      },
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/chempri_stearic_acid_beads.json",
+    "source_sha256": "dc641c7da1c2ccd7deb7c4b66a5d6fe3eb3a96c798607871a7cec4c2a141ae6d",
+    "listing_id": "listing_075a1c8ea1babefb0b65cbac1ac5685f8a84011f46bf5215a3ba7c579cf087da",
+    "supplier_id": "supplier_5a4812a81bcad46f8ccd3e744ba49f1d0dabac41052753b49432a40991806f19",
+    "candidate_name": "Chempri",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/connoils_phytosterols.json",
+    "source_sha256": "5cbab8c1160a04f37bc6374a0d686cc43cb92fac1a5b04fad9f9fb08ced7afe9",
+    "listing_id": "listing_e507ec863de313ac6338006670d6c0effe82c9e02d76298ae66b1139b9463908",
+    "supplier_id": "supplier_bf0926a1dcd211653a9d768742ddadae7705f69eca5d5546df271a186d3c5044",
+    "candidate_name": "Connoils By Kraft - Bulk Organic Plant Sterol Oil & Powder",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/certifications/3/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/certifications/3/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/croda_cholesterol.json",
+    "source_sha256": "478ebb42e0b543d44951f63f9d7c2a48b9a607fd0844fb31d04b65a7a45d045f",
+    "listing_id": "listing_da1dd04a33b045398ff325b90d5c39347af6c33121cc58a1128b54af3fc3dcf4",
+    "supplier_id": "supplier_6cc06e77ed5e3f422bcc34363238f3ff47fb1ca36c3741523c29bc003b20d5a0",
+    "candidate_name": "Croda International - Cholesterol NF",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/certifications/3/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/certifications/4/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/certifications/3/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/certifications/4/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/croda_cholesterol_nf.json",
+    "source_sha256": "b5ca42866ac2ce26f5bca69ab0de2bcc1f283075691dbbb989aa95857a8c4090",
+    "listing_id": "listing_06346dd9a15a440a8ce09164c6aa39f402dfa0059a7c975902137bb38202e70e",
+    "supplier_id": "supplier_c06a577c085309ddd7b309afa728ff4688417f75232f8bc025a0c42a6002a031",
+    "candidate_name": "Croda International",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/croda_sphingocare.json",
+    "source_sha256": "979a520c310ad29bba00135806cec96370bbaad366984d49ff8d72e486f6b7a8",
+    "listing_id": "listing_2a8a0e4cd1faee6598a96da7f2e863f96ca530c4a6e2f4870581832e73adf0a0",
+    "supplier_id": "supplier_8faf76ba04d310a1d1f098528e0fdea73b59c8421794deeba2f87938eb6847b0",
+    "candidate_name": "Croda Beauty - SphingoCareTM Ceramides & Sphingolipids",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/dauphine_natcera.json",
+    "source_sha256": "59ab4c239211cd775d6dbc8ea72c58e46afcfa700aab7783b7c4c8512320edb7",
+    "listing_id": "listing_27de20cb04dd7372ae1f00a03c67a1127ceaef655a97c61953f3ca671743f4a1",
+    "supplier_id": "supplier_c4804aa174ae0b3127c8d96c7bfaf7308f9cfcb10a119d378566ce30db015103",
+    "candidate_name": "Dauphine Organics - NatCeraTM Advanced Ceramide Complex (V)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/dauphine_organics_natcera.json",
+    "source_sha256": "5a14b31c742d4b9d1571452dac808db2dfd23e5ee934f1ea8e80078abab7a13c",
+    "listing_id": "listing_90dcca0699bde2008f59187447ca9e58ffa53b217224b3cf24d1ee401871e98b",
+    "supplier_id": "supplier_c600ab42a8e4be9165830d78087f0654f2dea58373dbd05c1378877935c5517b",
+    "candidate_name": "Dauphine Organics - NatCeraTM Advanced Ceramide Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/products/3/pricing_tier",
+        "value": "Mid-Premium"
+      },
+      {
+        "pointer": "/products/4/pricing_tier",
+        "value": "Moderate to Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/products/3/pricing_tier",
+        "value": "Mid-Premium"
+      },
+      {
+        "pointer": "/products/4/pricing_tier",
+        "value": "Moderate to Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/dravyom_cholesterol.json",
+    "source_sha256": "bea7f6f78f5a1517893067ff1fcaa26a1dd7ebf177b2d8b9a470ef552083dabe",
+    "listing_id": "listing_d2667dfb76248b7a2b23bb5b7101e994b48d8a573b45282566981b1ed1b73446",
+    "supplier_id": "supplier_c06d71aa8283ea2d5d1ad56d777a66efdbe718bfa362331ff440119b444b5c2d",
+    "candidate_name": "DRAVYOM - Cholesterol Cosmetic Grade",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      },
+      {
+        "pointer": "/specialized\",\n    \"regulatory-compliant\",\n    \"emollient\",\n    \"moisturizer\",\n    \"india\"\n  ],\n  \"pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      },
+      {
+        "pointer": "/specialized\",\n    \"regulatory-compliant\",\n    \"emollient\",\n    \"moisturizer\",\n    \"india\"\n  ],\n  \"pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/dsm_firmenich_phytantriol.json",
+    "source_sha256": "888a0b4f18b25d68cc5db8625bf92695164736d0cb15a03610829861903ac841",
+    "listing_id": "listing_8e0c7d361f83e762a7faa3f1a6179b6963ce4c433f5acaf43daefb93642a01bc",
+    "supplier_id": "supplier_214472852bbfd2d98969522a196d13d979f58381ebb2859232efe214f02f4ea2",
+    "candidate_name": "dsm-firmenich Beauty & Care - PHYTANTRIOL",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/elchemy_oleic_acid.json",
+    "source_sha256": "035b6af17c810d7b68829909e019bbcf1190f1f6893bf5440e97faf98d26ab1d",
+    "listing_id": "listing_34c1d4406b747934cb17b0bbb6de4bd252029cd815869515410774a1421c67d9",
+    "supplier_id": "supplier_a85d0f0650dfbb988e17fd2305e7e0125b5ed6f33e55a151267b3cbc914b7ce6",
+    "candidate_name": "ELFAT (Elchemy) - Oleic Acid",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/elfat_oleic_acid.json",
+    "source_sha256": "5596b69d1ca670bbc089640d09bd13b4d96fa3073837166558d33350d08f335a",
+    "listing_id": "listing_288dec1fb35037886b6709ff32960b0f5bbf24e0f9db07706400ab4f14e41d20",
+    "supplier_id": "supplier_a85d0f0650dfbb988e17fd2305e7e0125b5ed6f33e55a151267b3cbc914b7ce6",
+    "candidate_name": "ELFAT (Elchemy) - Oleic Acid",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/evonik_sk_influx.json",
+    "source_sha256": "69fa35ecc553a94a5b2832104ba405a1e6237e2e5aa90974cd460d3cb8b9f3ff",
+    "listing_id": "listing_ceaf4113e8bfd8f86ca111f1129a5ac989d7925ec2940e93c638e1ce80bde47d",
+    "supplier_id": "supplier_ac4fb859d619319c5d28a4b17c1034834d7ba5ac86db24ee659a4b391b603c20",
+    "candidate_name": "Evonik Industries - SK-INFLUX® Ceramide Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/extrasynthese_beta_sitosterol.json",
+    "source_sha256": "146512a21d93b61a38f89015cf3492f678b751be3b2100fd3df30acdef456667",
+    "listing_id": "listing_9f68aa330dc868f28d3ed338e7f2f00b4411267c8ce95856eb325dccdd872556",
+    "supplier_id": "supplier_c73b6ba8375bac809b594110e3469819d225a5896d015475ea4ac17a85e97529",
+    "candidate_name": "Extrasynthese - Beta-Sitosterol 3532 S",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/formulator_sample_shop_ceramide_complex.json",
+    "source_sha256": "dc1a42144621191aabcf9dc1195ba23f9a54d1f80c4e077496c667e6eac83896",
+    "listing_id": "listing_dfd0238284aca1bb1588174b9e2be3fcd77ba22c60c9b2920fabef3caae1b82e",
+    "supplier_id": "supplier_79d4272e8189c5a8a09ec7cfc26be438b8305d012a3492803b3d8799a463eeff",
+    "candidate_name": "Formulator Sample Shop - FSS Ceramide Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/fss_ceramide_complex.json",
+    "source_sha256": "048cd5935870189dedc3a4ac612baf3b7389e66a78939d25d3b467feffc8ad58",
+    "listing_id": "listing_0a31bca7fed8693a3f421f52021e8d8546d89406b9eecea14c1fdbb9cc60a06f",
+    "supplier_id": "supplier_79d4272e8189c5a8a09ec7cfc26be438b8305d012a3492803b3d8799a463eeff",
+    "candidate_name": "Formulator Sample Shop - FSS Ceramide Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/fss_pomegranate_sterols.json",
+    "source_sha256": "dc43b7e99884bf61d535907e51d7dfcb0e3bb2a98aaec94cfcace13fe0d94a16",
+    "listing_id": "listing_c7dd5f3eff980bc7cb0444f464bcd7612d1436c032542ee4d8a0e000d1941c26",
+    "supplier_id": "supplier_300bf0d632c4e43abb79c968911e54c1f0c7839d980995bde04a20b371e17202",
+    "candidate_name": "Formulator Sample Shop - FSS Pomegranate Sterols",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/glentham_beta_sitosterol.json",
+    "source_sha256": "e35fdf9b98581a06c708ce4ea932761a326ed53768107f0426d217d4f2fa735d",
+    "listing_id": "listing_301e1fc6d90fa9eb7faa903afd59528790fa01de23ff93794e963c888ddb520a",
+    "supplier_id": "supplier_127a3e93c88b7006a01e3bf3ea60ff3a655148241cd657121ad7942aa75b8844",
+    "candidate_name": "Glentham Life Sciences - Beta-Sitosterol 97%",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/3/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/specializations/4/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/3/pricing_tier",
+        "value": "Premium"
+      },
+      {
+        "pointer": "/specializations/4/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/grant_industries_bcr.json",
+    "source_sha256": "cd89b564613cbc73b75828dedd5e2f9a0698b4d0425ce2429b8fe6e7e9254d64",
+    "listing_id": "listing_d6a8636e1375ac3a8b7515853b5f06391cf5b0d1c80dd437d3a1c6576fe13bf6",
+    "supplier_id": "supplier_9f918c4d8d84696f1acc87269f95c263f8207a906f40014617e4f7c5bf757a78",
+    "candidate_name": "Grant Industries - BCR Vegan Lipid Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/lipoid_kosmetik_lamellar.json",
+    "source_sha256": "ddd9749abf0e58ff23afe3dc4b3bc71b8a1a8c1e0f26e3050b24b0e35a11ff20",
+    "listing_id": "listing_9a5f5e5df43d6863c8ff98a4e3b6235f5f570f7e914079cd21e4ae70c0b2a6ab",
+    "supplier_id": "supplier_9ba873dae450db9b79e7a0597aab38bbaaa62f43101b7511d5c58c945395aae6",
+    "candidate_name": "Lipoid Kosmetik - Lamellar Systems & Phospholipids",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/lotion_crafter_ceramide_complex.json",
+    "source_sha256": "d01ce7b079a1fe1293acdbc60d8b70537bb8de69d83ea67a3f7634d7d73d6201",
+    "listing_id": "listing_6d385cc2c107c6fdcc6e8ee69b7738b08d693de13ce235f0627ad441425188ff",
+    "supplier_id": "supplier_3fe4eb165d20659785601c56c89aee19d6884ba324b4a96f915975deb072ffdd",
+    "candidate_name": "Lotion Crafter",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/tags/2/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/3/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/tags/2/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/3/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/tags/4/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/lucas_meyer_cosmetics.json",
+    "source_sha256": "1e215c3268895a9efda2154d11af54a8b9827d21d004a6a65dab5b5031a27945",
+    "listing_id": "listing_2413bf129741ee76bc436e5e842ee07f98fbd0a04522142b88ff935cf06f1d90",
+    "supplier_id": "supplier_92bf522ca8e3c1854e69cfd9ad4b2871faa85bce64d5df2a5d0fd912a3a852a6",
+    "candidate_name": "Lucas Meyer Cosmetics - Barrier Enhancement Actives",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/makingcosmetics_ceramide_complex.json",
+    "source_sha256": "aad0cffeb9737dcee97e2055ea3f70c3dc1e87b48cfdbe379f5b55dfcf0d670c",
+    "listing_id": "listing_eafad120c40ef6a15bbd41e04aa0510fdbd91b8390156ac77c9b1193d8e40794",
+    "supplier_id": "supplier_de82a31b7672156818a1f89fd3c8658f3abbd8bbe0fc71406a1583c920663a56",
+    "candidate_name": "MakingCosmetics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Moderate"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/makingcosmetics_cholesterol.json",
+    "source_sha256": "7d70cf762cfd29618b4db0bd6a48cba60f0b5fcd491a109ab12c4cebf75be9bf",
+    "listing_id": "listing_0f4561f1f0783cc7df3ed5e7294812b170ea1fb316253d45b3c2c1dd7ddc16bd",
+    "supplier_id": "supplier_11ca90f17d8febfffbad7681041bb0eb1d4c33f770d5813b88243ebcd6225713",
+    "candidate_name": "MakingCosmetics - Cholesterol NF & Ceramide Complex",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/makingcosmetics_palmitic_acid.json",
+    "source_sha256": "569e25b44fb413a1dd99fc3f9a86cffc9c0d8592f8f44bc6f4b4340aff1c9594",
+    "listing_id": "listing_97fcdcaa43f2d0bcd82068d3d2775a02c8b426e8e294d6c80398d2cd3f280eed",
+    "supplier_id": "supplier_de82a31b7672156818a1f89fd3c8658f3abbd8bbe0fc71406a1583c920663a56",
+    "candidate_name": "MakingCosmetics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/matrix_life_science_phytolite.json",
+    "source_sha256": "f7950a3f37dfe889ffee1eac86908268bc1172ca38fb911a2c29df93bbba64e6",
+    "listing_id": "listing_8333511e38f98ba30c412749089ce236d1e9af14a0ca60e9e793aab37cc1b26c",
+    "supplier_id": "supplier_2c7f8162a2fb880917c590d473677a89eff4eaa2b39d3ceed75247f82adcaa35",
+    "candidate_name": "Matrix Life Science",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/matrix_life_science_phytosterols.json",
+    "source_sha256": "c17185101b4a85d9ef3284388d844eae22157e73004692b8e93fe3c353056083",
+    "listing_id": "listing_babfcaf34e1725f1e031f721594258ded757e68e5b0a9094d945f7a2c3afe51e",
+    "supplier_id": "supplier_a97ae52980c6182885072581e57f440b50836dd05b912667f8cd197d3f17ba76",
+    "candidate_name": "Matrix Life Science - PhytoLite Natural Plant Sterols",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Affordable"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/nippon_fine_chemical_cholesterol.json",
+    "source_sha256": "d41255eb772f7f0c0ed4f9e4fe9e498645009107e15a568052eb5a574e0c661f",
+    "listing_id": "listing_a00763c7dcadbb96484973a6df0b5df0f4c8794534ee34b2afe542eda69cd547",
+    "supplier_id": "supplier_ed7b1b4765f40530341a86cee9f9ee27de957841d09940455a6d3c13d36b4f6a",
+    "candidate_name": "Nippon Fine Chemical Co., Ltd. - Cholesterol",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/oat_cosmetics_ceramides.json",
+    "source_sha256": "a4e75dfdc3bb1d0c710878cef1cee13b8ae3824e98f9211589256965917d25f3",
+    "listing_id": "listing_853802a42554bff44c1d242372f57fbd000fd2c092e43b9250770cb2dfaf3f13",
+    "supplier_id": "supplier_5683d8153202db54094f32d30c0dcfa88467245e4630a5aebcbd0e29f8bb6070",
+    "candidate_name": "Oat Cosmetics - Skin Identical Ceramides from Oat",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/pmc_biogenix_fatty_acids.json",
+    "source_sha256": "f4daffc05602ceca76e33da9a80d236ae2954d86426897c7b5c99f07fe5bd592",
+    "listing_id": "listing_87e3fa831489cad75b8a24e97cb9a66ec618d688620e86440c8b7dae394dd334",
+    "supplier_id": "supplier_7c10bd2287121d3a98231c89a5fc1fcc7adb4b25817b773756b5926d2a0b3700",
+    "candidate_name": "PMC Biogenix - Hystrene® Fatty Acids",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/seppic_lamellar.json",
+    "source_sha256": "7d2ee1d47a483fb0995486cc7f2b993685d5188d0f9288feae7430678f81ee99",
+    "listing_id": "listing_526dff3e398304c6f842c625c21e2bc3fcddc9e3dedd481f7583e3ed9cd61d33",
+    "supplier_id": "supplier_bd55b8748eac5250186cd51b0b0f46d4c0672a0fab01d5664a1969a51ea75d28",
+    "candidate_name": "Seppic - Lamellar Liquid Crystal Emulsion Technology",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/sophim_phytosqualan.json",
+    "source_sha256": "025de9f06fbd9b69792c44665b88da738fa3bed4cc2ee9ee71a0d6d8b2125f54",
+    "listing_id": "listing_9a061016e9d8f478f20921451b88548ef3a0858651a1f3c363cec8fb18011355",
+    "supplier_id": "supplier_b2cc389f6d192a9b71c316bd1db00fb77bf727197a79e6c74f900814fa16647a",
+    "candidate_name": "Sophim - Phytosqualan Natural Emollient",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/syensqo_cerafy.json",
+    "source_sha256": "15464ed28485409c08bfc93441b5ce130f9a9c6044dedd97cc318a641fe2225d",
+    "listing_id": "listing_ded6e728d2225be5a65c27bcd2ede8fc4e14d8037599e00b974b1193b459f63c",
+    "supplier_id": "supplier_1ae3f9f72ec9b277b29821bd5cd7a54d6a21280b2c01dc1a7a3b99370d75f4f5",
+    "candidate_name": "Syensqo (formerly Solvay) - Cerafy Biomimetic Ceramides",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/syensqo_cerafy_biomimetic.json",
+    "source_sha256": "5fc5b9e867a1f9041727e330d8115ec12dfb677b5fd2e2b8fa756a4421e7fe0e",
+    "listing_id": "listing_3165664a2477f59e22f3a0122a5cb45ff8cfa694b353a347f3793d7f74040ed1",
+    "supplier_id": "supplier_78fbc0955b9d6a50c406dc73d2484a9ac3ef5ef2c293d6f620e51511c4edb2e8",
+    "candidate_name": "Syensqo (formerly Solvay) - CerafyTM Biomimetic Ceramides",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/trulux_liplex_22.json",
+    "source_sha256": "497768522d13cc921ecfab39ec6e0fa33d6203b833ba97504304a2ac7ae417f5",
+    "listing_id": "listing_1da8d2f07aa87d9a54bdc246b88a7bea82d78cd5e42862c3a317552b205ccba0",
+    "supplier_id": "supplier_61f306fea348f06eddd50c7febf5fff6472ff13bdd162090578658217a9b22be",
+    "candidate_name": "Trulux - LIPLEX 22",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/upi_chem_phytosterol.json",
+    "source_sha256": "179e1626f7b66b1a9493c4fd2e06a5009c1249b66f019dba666d080644480379",
+    "listing_id": "listing_d82131b650c6fff09d953bfe03ea1a693695cf58fea79ad9e131aa2a5c139834",
+    "supplier_id": "supplier_a0c1f8596c26f09df4614ffc417490203f4440c43476109dcdd14859c2442674",
+    "candidate_name": "UPI Chem - PHYTOSTEROL 95 MIN",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/2/pricing_tier",
+        "value": "Moderate to Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      },
+      {
+        "pointer": "/certifications/2/pricing_tier",
+        "value": "Moderate to Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/xj_beauty_barrier_repair.json",
+    "source_sha256": "e144c154ca175d887a2087f6286e37994dfc37e7ef0a05bc6f823d4f23ac696f",
+    "listing_id": "listing_830b73c08e26e41de0aec861e9b042d554b7614b61b4def3f696390e34dcf21e",
+    "supplier_id": "supplier_c633074c8de003b7d484fe4c563f332f46c35a4253abe90cee3526c2d4e9139d",
+    "candidate_name": "XJ Beauty - Barrier Repair 2.0 OEM Innovation",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Custom"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Custom"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Barrier_Repair_Actives/zerun_cosmetic_barrier_repair.json",
+    "source_sha256": "f353102bc70f567c7c3fc59c6eeee774384300ce9cd0de7fc2e0761163708209",
+    "listing_id": "listing_9f91ce4b56b5d28d84d1506fc1eb4bd526b79a18456018da3e20b33cf8e4c334",
+    "supplier_id": "supplier_85423674f05a9fb877abdd11e8eff31ce64ef2e21eb065bc6c4778bbb5ef3a48",
+    "candidate_name": "Zerun Cosmetic - Barrier Repair Formulations Manufacturing",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Barrier_Repair_Actives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Custom"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Custom"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Ceramides/9102_alibaba_ceramide_suppliers.json",
+    "source_sha256": "a59be12a52a718e9b42c45471c675a81db6c5dc5c84189ecbe2d56f4ec2868c0",
+    "listing_id": "listing_86696b8b113cdbb8890b7fe6f7b23cb3571ad98b1ca6564893cf6fae72bda0bd",
+    "supplier_id": "supplier_93b7a10b1f698eddec5fcde10e0cc1c66e5dfe9f7f09d84fddedf1e3945177d6",
+    "candidate_name": "Alibaba Ceramide Suppliers (Multiple)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Ceramides",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Bulk prices, competitive international pricing"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Bulk prices, competitive international pricing"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Ceramides/9102_cosmetic_ingredients_supplier_china_ceramides.json",
+    "source_sha256": "19e2f49752cf9a6f930d3a87d6be90b49289ccd3e6c800a3a23c103806ed4075",
+    "listing_id": "listing_8a42420dae2fd6ad754152f397762134c7b6b7ac64f2bedcb0478e54d5e61fcd",
+    "supplier_id": "supplier_41f09bf747179fc894e31de840d2bfae5078f0a6b0d064428fb69ffe13f4d561",
+    "candidate_name": "Cosmetic Ingredients Supplier (China)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Ceramides",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Low-priced bulk ceramides from China"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Low-priced bulk ceramides from China"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Hyaluronic_Acid/9101_biohyaluronic_solutions_inc.json",
+    "source_sha256": "b909c752ba20a7762e7a069686cbfe506e14d7e704e51b13cbdcac6ccac01915",
+    "listing_id": "listing_1d3d6fe2bd3bc727c4384a49494053fd50aef52950a048144841b57aedfdb9c3",
+    "supplier_id": "supplier_3dcc7b1707bb544c9b7bb92ad1b7b7fa91ff56b14ae7d0e97c26728864c32c77",
+    "candidate_name": "BioHyaluronic Solutions Inc.",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Hyaluronic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Used by clean beauty brands with 40% sales increase reported"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Used by clean beauty brands with 40% sales increase reported"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Hyaluronic_Acid/9101_hyaluronic_innovations_group.json",
+    "source_sha256": "1262fdc85c08ae86a5adcdd74ee3c59fb804f82984b3fd682fc9ce3279735ddd",
+    "listing_id": "listing_ab71c77ce8d639ea25f6ab7b2da6ee3d901fd6597f1373ead9308efd40a1b2a9",
+    "supplier_id": "supplier_a932c6fc48c9db2a6364c4346b237b5b9985e60dafc7a56f01a2d39627e05d01",
+    "candidate_name": "Hyaluronic Innovations Group (HIG)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Hyaluronic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Premium pricing (higher than competitors)"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Premium pricing (higher than competitors)"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Hyaluronic_Acid/9101_naturahyal_usa.json",
+    "source_sha256": "c3a2a9af90d5c5a4bdf21c238c7751e9eeee55ecacf312473a91aeb404637b28",
+    "listing_id": "listing_5c724d82bd2c6b6c2ed0f3da9d45a91326d744fcd9292e9836fe487b3f83971b",
+    "supplier_id": "supplier_2c5cb985b54f20a3a08712fb1f3f3b3a75b10c979a67bbfa06092a8d9fab5fb3",
+    "candidate_name": "NaturaHyal USA",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Hyaluronic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Price matching guarantee, competitive bulk pricing"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Price matching guarantee, competitive bulk pricing"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Hyaluronic_Acid/9101_premiumha_distributors.json",
+    "source_sha256": "2df4d8de703751cb2cf8b4a53b64023daeadb5c50b9387139d7b74046b004eeb",
+    "listing_id": "listing_4d3d68de71a06f1aabae132503c8d88d8fefc3b021a55cdcc2483076ef63fe3a",
+    "supplier_id": "supplier_dfac839901dc6bf073a9b63cbcb6102e70507fbb5c949faa6ed01b8ce16b2de2",
+    "candidate_name": "PremiumHA Distributors",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Hyaluronic_Acid",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Unbeatable bulk pricing for large-scale manufacturers"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/metadata/pricing_intelligence",
+        "value": "Unbeatable bulk pricing for large-scale manufacturers"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Microbiome_Friendly_Preservatives/codex_labs_natural_preservatives.json",
+    "source_sha256": "a9a6237c90ab05835615f67578df002483885ba629de4e63766693e0ee51399a",
+    "listing_id": "listing_034670159c815555bc910997d43c5fd7b55a72aead71584a39e8f260aeec7d07",
+    "supplier_id": "supplier_3807287885a4e65976e40fd2241e42eaec3abb59295ff52a9cfcf7001bb4c4b5",
+    "candidate_name": "Codex Labs Corp",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Microbiome_Friendly_Preservatives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Microbiome_Friendly_Preservatives/makingcosmetics_lactobacillus_ferment.json",
+    "source_sha256": "bf7f757ca6304850435bcd0cb6ad6af266d1c3d5ea4725a4d58f646b4f18d7a4",
+    "listing_id": "listing_2ccb3bae619da4a51714f8ddd2466e47a68bb0cf8cefb541b0a67e07a46bd313",
+    "supplier_id": "supplier_03abd6d21bf1ee210af358daf7ec5a64aed9a26982ca7aad805b138dda50e8cf",
+    "candidate_name": "MakingCosmetics - Lactobacillus Ferment Natural Preservative",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Microbiome_Friendly_Preservatives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Microbiome_Friendly_Preservatives/symrise_symprobiome.json",
+    "source_sha256": "5e7076b807a50662bd0e7556cb4779d83ccbb86a413391fe88021f1a80911fa0",
+    "listing_id": "listing_c9e444de97f7a1301c8532c53ff29f8c75e51ceb8e95378cd849009769d2e04c",
+    "supplier_id": "supplier_3cdbec3ac818123461e8a3caf8196de4fe4ecf0c94fdc52119911f3b051c634b",
+    "candidate_name": "Symrise - SymProBiomeTM Platform",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Microbiome_Friendly_Preservatives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Microbiome_Friendly_Preservatives/tri_k_industries_microbiome.json",
+    "source_sha256": "6bf6c9357c9477ea72bc5eb9913b48469ba25432e4e1121fe5a257b5c0bf310e",
+    "listing_id": "listing_bdbbc7ec832478003811e0eb9d474d9b4ba871cbbdfcb8798e40b4181843512b",
+    "supplier_id": "supplier_2786be5acd402c4ae6296c34d550f6c5111a6198df452f6c6e60750d098560a9",
+    "candidate_name": "TRI-K Industries - Microbiome-Friendly Preservatives",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Microbiome_Friendly_Preservatives",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Microbiome_Friendly_Preservatives/trik_industries_microbiome_preservatives.json",
+    "source_sha256": "4a37418394414ed86f0fcd6272a4d0cb4b59c120be5847e990133cd743dd14d1",
+    "listing_id": "listing_2f712d036b6c93560a53424ee995adef3de1eb937e5662405f205aa04f771c0d",
+    "supplier_id": "supplier_8944f130af42d244352c119d0b852a0f036c59777a6737adb600223e99b9b532",
+    "candidate_name": "TRI-K Industries",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Microbiome_Friendly_Preservatives",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/biomecentric_australia.json",
+    "source_sha256": "a87b914f3f005a8ebd6cc27235270c95505c0a2084308ceb6af802a4e4932511",
+    "listing_id": "listing_06e31c0adb120af01069bb2f4328cb2f3b230cc5a841c237e1cbc89a5fbae93a",
+    "supplier_id": "supplier_ba30e6a6294d198c31a3d3bb58204c55f1ef1516b881cc88949384e2d0044ffa",
+    "candidate_name": "BiomeCentric",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/biotechbeauty_prebiotics.json",
+    "source_sha256": "4517f9e25e60b400e3e33dc61f904f744cc082c6219dd8f9c00472596ad57b21",
+    "listing_id": "listing_8ea470816e846eadc7150542adf768c7c1c6bb9fb442cbe2e54b19d38c0e07ab",
+    "supplier_id": "supplier_277595a7d26ee584dc0fcd70ef6f706109a5406c7d6c12a518857286f4db77b4",
+    "candidate_name": "BiotechBeauty",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/givaudan_active_beauty_microbiome.json",
+    "source_sha256": "106a5e730321d2da93160e9f14147d8f8e1d6452d2900096782b44b095ae2284",
+    "listing_id": "listing_e9113298ccc018aca8d49301608e4fc6e5f3bcc8f5a01bd059291da7610ef1c9",
+    "supplier_id": "supplier_8b7073715808428829b1bb7cf9b0d6faf58e04a767ffce9619897fa2a4bd29b4",
+    "candidate_name": "Givaudan Active Beauty",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/lonza_microbiome_bioactives.json",
+    "source_sha256": "dd005682da2b755b28a7bb4e9f74ffd7d7279d25d3abab5ddb299e69236353b9",
+    "listing_id": "listing_a5647188a6d46c2654deaa838b13e2ee85e5057567bf0f380222c19414f23c68",
+    "supplier_id": "supplier_ea11096729ce4f8f5e92ae66e8ec0bc43fab3466b4d0c5599eacacc57fd163ed",
+    "candidate_name": "Lonza",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/rebiome_prebiotics_probiotics.json",
+    "source_sha256": "52540323eddfc566139ea488a606dfc33ad0e791ec082b5cb56d8fac1e293345",
+    "listing_id": "listing_f5b555f4a4b646f1f1e9101dc76ed3244a69a7036ebcc94881ac597d26309b09",
+    "supplier_id": "supplier_ee1bd69f92b0eba573b5b73262b686c08024b73d9455615a490ad880cecc3b51",
+    "candidate_name": "Rebiome",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Postbiotics/seppic_microbiome_portfolio.json",
+    "source_sha256": "0f7db2865739f0659b3eda32c7ca497f9a0e8e520b812423125a323aae565249",
+    "listing_id": "listing_adba2517f7911d03421efdfe73be10f763326be223c5b0c1f575037d36762f61",
+    "supplier_id": "supplier_0f410456926e89955d464df1dea8d2df8ab30a2078d10fcf54b5ab731c33b0b0",
+    "candidate_name": "Seppic",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Postbiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/bulksupplements_prebiotics.json",
+    "source_sha256": "d1748a80a4920e97fc1d7db1c0d1c9c8b2256fb0712883f971d1169ba05329b9",
+    "listing_id": "listing_cf79cf11b2c2847da7e72c17da6317d6bd9c76b6ac3053cb65a6226a91055bd6",
+    "supplier_id": "supplier_640d108cab8b87fd1af11db5c70b05f266e27031b8cbd5fefd93e1a6c3320883",
+    "candidate_name": "BulkSupplements.com",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": false,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "BulkSupplements.com offers Organic Inulin FOS Powder derived from chicory root. Specializes in high-quality bulk ingredients with organic certification. Free shipping on orders over $59. Provides fructooligosaccharides (FOS) and inulin for microbiome support in cosmetic formulations.",
+        "matches": [
+          "$59."
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/gobiotics_prebiulin.json",
+    "source_sha256": "5a010cc5185da9489055753fb2dc543aff73516b996317415edd9885368e0862",
+    "listing_id": "listing_691453f595d938bf635522f764c811ddb8d2d814820a7ea3038508c3329a8564",
+    "supplier_id": "supplier_023e56e71ac2e14376731ea86b93f6c323f65028926e2b8b2f00e133ddd9557b",
+    "candidate_name": "Gobiotics by Sweetch - preBIULIN® AGA",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/soap_and_more_inulin.json",
+    "source_sha256": "35fd3084ccbfc2593e63b1eacb8aa1eb973c192dac83b9a81b1bf59ebcc90bea",
+    "listing_id": "listing_b702b59ad96c7f8eabed15e4c8fa7e5c0bd587874ab1580af9efb0a87c5d1a05",
+    "supplier_id": "supplier_f51a75bbde8787029b393d8caf60ad6d1967379dd903e406e792c4a8e0c516cb",
+    "candidate_name": "Soap and More",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/tags/9/certifications/2/pricing_tier",
+        "value": "Budget-Friendly"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/tags/9/certifications/2/pricing_tier",
+        "value": "Budget-Friendly"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/solabia_bioecolia.json",
+    "source_sha256": "f72b63c6011529d8554ad7e6a52b38d654076fec75f0e5823a6ee63de2249de8",
+    "listing_id": "listing_9724b6868cc4bed26561c09a589ca4c411b93613004988aca77a06150483b3d9",
+    "supplier_id": "supplier_a33bc7db1337b4cb8bfe8c5b13d0f72de66c3d46b1fbcae1519ddc0262922260",
+    "candidate_name": "Solabia Group",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/tags/10/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/tags/10/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/spectrum_chemical_inulin.json",
+    "source_sha256": "c658e56061173147b20f7552f81db905f9d5420d6000e2c8933e0796b98668d4",
+    "listing_id": "listing_baaa83732774c97e5522c701bb18d33c989964fd0124cf25d7ba433cdcd9e453",
+    "supplier_id": "supplier_ffe9e902a92b825be68767092fce9bf3950446a150a7d603aae0d8b5052763ff",
+    "candidate_name": "Spectrum Chemical (SpecPure)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/certifications/1/certifications/1/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/certifications/1/certifications/1/certifications/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/vivion_inulin.json",
+    "source_sha256": "d5af95881809f0394aadb5a35a2184799cb6c9a262c33ea2402038c2aa0b66b9",
+    "listing_id": "listing_d32091a324c4bd97d90dcd923dcdcfaa2dbb4a6c90bd3120667808d85f78e922",
+    "supplier_id": "supplier_ff0d4aaca86db88c5a292008e67198367909f1d201662dc9dbcf3e529f650098",
+    "candidate_name": "Vivion",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/3/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/3/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Prebiotics/vivion_inulin_bulk.json",
+    "source_sha256": "8b1c3fbedd8ae2df741b243dbf86f7ec6a53fc68943ca77b9113c570111e5982",
+    "listing_id": "listing_f227be48f9680f5f6b70951a839b31f9afbe5033fe434010c1bafa6b49c1aef4",
+    "supplier_id": "supplier_ff0d4aaca86db88c5a292008e67198367909f1d201662dc9dbcf3e529f650098",
+    "candidate_name": "Vivion",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Prebiotics",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/biotechbeauty_prebiotics_probiotics.json",
+    "source_sha256": "f6c0c0862e8c697b970dd9bea56a31e633b9a2807864a2358a43683410d694e6",
+    "listing_id": "listing_73185bf164dc95018965d266b2ecc803fd12db4bed6aa7bc9c947e9307ec05b2",
+    "supplier_id": "supplier_502b518f48e276331572db51376bd685e9dc7636ad55929d423118b9331ae8b0",
+    "candidate_name": "BiotechBeauty - Prebiotics, Probiotics, and Postbiotics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/bloomage_biotech_lactobacillus.json",
+    "source_sha256": "39ea069c76240d74a9d5d537d9ad2fa156cf5cb241843ca356fe7a9e9b2280a4",
+    "listing_id": "listing_25ac4a3eeece7e10f839211e97d6d5a86a241be821aaa35a480b1957479ee25a",
+    "supplier_id": "supplier_2454973a5fb0e0c05cc8ce61d5ad864260c6c098a43031826ffbc0fe48c7162d",
+    "candidate_name": "Bloomage Biotech (via Lotion Crafter)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/bloomage_lactobacillus_ferment.json",
+    "source_sha256": "63f59924c42022dbca5c6886c870e8b490ea72169b9d77138899b719de908696",
+    "listing_id": "listing_d5e9e586b4a4b728f6cde022b5dc334bfb749504fd43a5498eb51189eb634c63",
+    "supplier_id": "supplier_50fc808018f3cc6ef6a4fdcb8a1203ea3e8994e82bc882ed3f3343b49a1eb48d",
+    "candidate_name": "Bloomage Biotech - Lactobacillus Ferment Lysate",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/chen_lang_bio_lactobacillus.json",
+    "source_sha256": "4ff2bc4d7abd45660de11d1b4e3ca30f1ac2c4293d5bf19bb50e4bd31126958e",
+    "listing_id": "listing_c47dc92bf8009ec519700784517ebb37ed236cc78e4bf07f4f02cf6e8a789bb1",
+    "supplier_id": "supplier_9f6cd914a56b2f16fbbb9b89fd7c38ec551fced672bf4226c92dc9f3a02d3894",
+    "candidate_name": "Chen Lang Bio",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/dsm_firmenich_microbiome.json",
+    "source_sha256": "c0a8703ad0293a80ddb8c2cf34114ebf9a4b23a87e4095048d3f8af6da7d1ffd",
+    "listing_id": "listing_db3f331310b93134c29b1a449518d6882faad0d460fdc783c3be50885666bb8e",
+    "supplier_id": "supplier_b489c52fe0c03ac140d29adef628307ff61f47d6c6c169217d3ae27c97882dce",
+    "candidate_name": "DSM-Firmenich - Skin Microbiome Cosmetic Ingredients",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/evonik_skin_microbiome.json",
+    "source_sha256": "9c6214e173763555a9541695e579f4ff39fa6b851f8b98dc4f04bcd9960274b5",
+    "listing_id": "listing_559f4b7f212b56fbc76dde6b1f82ca5a766bf279c64bfdfd598c2fa01c936ba8",
+    "supplier_id": "supplier_198fcb385cd4a94fb05a1447d7d0b6386e1f23eb5f002ac33d379b738aa05463",
+    "candidate_name": "Evonik - Skin Microbiome Solutions",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/from_nature_with_love_lactobacillus.json",
+    "source_sha256": "02032e5442363cd14ab8e98d83f420d2dd2eacc4ec2c2d8622c2c2ce5f4a2e0d",
+    "listing_id": "listing_cbead19e0d4b3b4812a6d0cdb1f8e3ec15fd9fe04ebfa4ab341acef719fa1669",
+    "supplier_id": "supplier_cc44641e45c86264f79ced2ffe1a9033cb3e6a4f9ac107fd30e0920ce00fc03b",
+    "candidate_name": "From Nature With Love",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/1/pricing_tier",
+        "value": "Budget-Friendly"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/1/pricing_tier",
+        "value": "Budget-Friendly"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/fss_saccharomyces_ferment.json",
+    "source_sha256": "33513c4ee080fac931a99f3b13fada225a6744498451d1fefdfdfc35a46488de",
+    "listing_id": "listing_4508d66bb0a0b5a093abe250bc7cb883981ea2d73a3d699c4ac3ae98538dc5fe",
+    "supplier_id": "supplier_5ead9bcdcc50c7d64e11e0a28f042f8251a531d7031d25fd1c7119c4ccb958f3",
+    "candidate_name": "Formulator Sample Shop (FSS)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/products/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/products/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/g_biotec_bifida_ferment.json",
+    "source_sha256": "2db63c9237138528f30493f3c5717fb02f748d6902a628bf9fcc54590d8deee1",
+    "listing_id": "listing_ccfd8d992d3fad5a876c9379864a3dfa2baf68db7ee8369a00673df283f1edb0",
+    "supplier_id": "supplier_d82198e995337f55ed725ced2c291eeb80b0b93f240e2801a9f7f44dcce98279",
+    "candidate_name": "G-Biotec - Gebiotide® Bifida Ferment Lysate",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/garden_naturalsolution_yeast.json",
+    "source_sha256": "46a0207669025381a6ff447435605fca2bc655f8d541ce736078c72b1d632616",
+    "listing_id": "listing_d45af0a1435740bffad167f180b1d4e2760902cea9d5423ef46ac8d6311f3d79",
+    "supplier_id": "supplier_5b420a818c4857b168ba266d873aebc8fa81694ae52955458326cc3389e2d0e9",
+    "candidate_name": "The Garden of Naturalsolution Co., Ltd",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/garden_naturalsolution_yeast_ferment.json",
+    "source_sha256": "7729dee6657ca01ce4c545a55878aa51e3e94430cffecfbee3c0dd45f522fbe1",
+    "listing_id": "listing_04606a18c3c9c57f4065e63a5ae051e819c620144eebc7bf9275ee59d2ea4d23",
+    "supplier_id": "supplier_89bf419d040876cf090f4e8063e908a6dc41b77a3d3a141a428c9c60ea25cb92",
+    "candidate_name": "The Garden of Naturalsolution Co., Ltd",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": true,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/gbiotec_bifida.json",
+    "source_sha256": "641e3550f6145488b4d11eaea6c694000853d1cbcffaae2022c8cd11050ccceb",
+    "listing_id": "listing_84751d3a964e381de5c2d80ad49ea9121b8468a7ee70d45bf7de2e18574e8177",
+    "supplier_id": "supplier_57ef0edcded312a1caf282a012099b8024e538acbda162ce89e997b3240d7b09",
+    "candidate_name": "G-Biotec",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/givaudan_microbiome_actives.json",
+    "source_sha256": "875660cb74c0de9660959abd610b13a1242d09b649a272df79bbcf458eb89934",
+    "listing_id": "listing_77aadd238b5e7c69632c12cd8d47c30ad6f4dc6f08b265e2c16093c43b611e91",
+    "supplier_id": "supplier_64d4b23aaf45afdc661e10b26f2e20fa2433b329f1d2633ac612a96995759a63",
+    "candidate_name": "Givaudan Active Beauty - Microbiome Solutions",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/heiq_synbio.json",
+    "source_sha256": "19eacacfb0b99d92441f87f281033ca2ef19fe07fa16a1274b4c128aa8f7172e",
+    "listing_id": "listing_ca5e66513399df3b5bbe8a560ea145a02fbafc706823dff00ee898311be36aaa",
+    "supplier_id": "supplier_6805547883022b16d3bce1c0906d89065e86c78a41824d0e243a1b4621b6db36",
+    "candidate_name": "HeiQ Synbio - Synbiotic Actives",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/lonza_microbiome_actives.json",
+    "source_sha256": "67fd6cab813fcc4ba86872b3a77383045cee2ffa13684530ba70db3a4b3ef482",
+    "listing_id": "listing_f0d6c51ad61d1e3b25bcbdb674584b91a2845140af99b2ad2cdad8b6b89918a3",
+    "supplier_id": "supplier_eeef95e323a3ba8218807fe2a4a7aa47a3e9e76bfa0ca06961b597c77f9b44d3",
+    "candidate_name": "Lonza - Bioactive Ingredients for Microbiome",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/lotion_crafter_rice_ferment.json",
+    "source_sha256": "6969e22b8ec5fc40312a0ac64ccfc2f96af7f5282b198c9120752f9f3a56f5a0",
+    "listing_id": "listing_e4b5f98fd9f90f5239ffc6817f24900b1baee9409b59f7839c9e5a8034c629ac",
+    "supplier_id": "supplier_3fe4eb165d20659785601c56c89aee19d6884ba324b4a96f915975deb072ffdd",
+    "candidate_name": "Lotion Crafter",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/7/products/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/7/products/1/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/makingcosmetics_lactobacillus_ferment.json",
+    "source_sha256": "bdd5f1d58916778c911f9d345356231d922248c36223a245f3568da6ed58fe2a",
+    "listing_id": "listing_7bd52997e5e2e8823f32c3d34140ed2af3eede9442cc84986119aeaa1bf91adb",
+    "supplier_id": "supplier_de82a31b7672156818a1f89fd3c8658f3abbd8bbe0fc71406a1583c920663a56",
+    "candidate_name": "MakingCosmetics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/probioway_lactobacillus.json",
+    "source_sha256": "3fafcf01841900b758e267f651c0ca15d5a5276a7e7845dedd5a06b44a4b3190",
+    "listing_id": "listing_e38d5808f64f9f878a38169aa993f3a7bc6349fac0634da02fb29f313f56e551",
+    "supplier_id": "supplier_20fa3187959b4505fa09cff4970d4810700f7ba82e45ead857695f4f2f6dddd9",
+    "candidate_name": "Probioway",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/specializations/6/products/2/pricing_tier",
+        "value": "Bulk/Wholesale"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/probioway_lactobacillus_ferment.json",
+    "source_sha256": "925c2186edae181baaa06531736bcdbadc3bf9ef0f32c98780a8d4b61de07e99",
+    "listing_id": "listing_213ac085e4012dec71ff94669d6289b0580fffc47a0c8f8004868e58907dbf10",
+    "supplier_id": "supplier_00cbb0b261e2352ee7c0d0873cfdd4b94f1d3a80316c89d68e60b96f629f54c9",
+    "candidate_name": "Probioway - Lactobacillus Ferment Lysate",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/seppic_microbiome_portfolio.json",
+    "source_sha256": "faccbd2a4c6f27b7fd3e3c3ca171272810e4e299b20a3f93884698d24ee94fe4",
+    "listing_id": "listing_5f907eac74429bdfba0f7bad56d84a042532bbf7cb37f0ded401df29000612fd",
+    "supplier_id": "supplier_f85d1e125d822442c6d2f026f4688db210b802a70a057070f3e5f35cbfeb3ab7",
+    "candidate_name": "Seppic - Microbiome-Friendly Ingredients Portfolio",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/suzhou_greenway_bifida.json",
+    "source_sha256": "ee9d914562fa1670bd8ce6949adbdf604b04cd13f7693e8f8bb5e757d203d456",
+    "listing_id": "listing_cb49e70e0489e89935576d3326ca7d3277fa5af57a2afd2f1fbbce13baa61832",
+    "supplier_id": "supplier_dd0d42b83609e142792585ef84542be47d5c59c1b80ca578d412cfacd35cc359",
+    "candidate_name": "Suzhou Greenway Biotech Co., Ltd",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/tci_bio_probiotics.json",
+    "source_sha256": "d6576da200ccf1fd464cacdb4650f6b53919cba74dad957f9fa10e03ef64c479",
+    "listing_id": "listing_cb967343ed2b53266bf8685a6bf548bbabd7baa20122733db4a2252101dd9dad",
+    "supplier_id": "supplier_e24386b30c95d5afa5225775479225bd7f5c130d8c68a83c00b47f8256f83ea9",
+    "candidate_name": "TCI Bio - Private Label Probiotics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range to Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Range to Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/xclusive_organics_dropcare_srf.json",
+    "source_sha256": "63a4db4ba52001de10d4538603c567c3356c0fb1111d2158082a347a4f0db96d",
+    "listing_id": "listing_4674baf6d169d755b632ec57abc943cffb80b56f769497510d873fbd026a968a",
+    "supplier_id": "supplier_3bf6c19c967e30fafe4acbc3846084f387b4dc7ada549b73e4cf7cc18c1cce22",
+    "candidate_name": "Xclusive Organics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/products/1/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/products/1/pricing_tier",
+        "value": "Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Probiotics_Ferments/xclusive_organics_saccharomyces_rice.json",
+    "source_sha256": "c73443098f8a9671d20ef6e8492b1d573fd4ae5dc160b58393c5c930d43e4ad3",
+    "listing_id": "listing_1cf2ddbc4a9a2db934e4123bab64598b8c954a7590333ea8b0f8bd2a11e666d3",
+    "supplier_id": "supplier_c5a4e1de9bca37bc1de4a0b95bbe25d0e703f8148191967577a2421be28782bb",
+    "candidate_name": "Xclusive Organics - DropCare® SRF Saccharomyces/Rice Ferment",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Probiotics_Ferments",
+    "validation_status": "invalid",
+    "source_status": null,
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": false,
+    "has_numeric_price_indication": false,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_tier",
+        "value": "Mid-Premium"
+      }
+    ],
+    "numeric_currency_text": [],
+    "has_top_level_pricing_tier": true,
+    "has_product_highlights": false,
+    "has_products": true
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/alfa_chemistry_cosmetics.json",
+    "source_sha256": "63fb663f28556916b9732f9813c3b77a2a1a2047dd71d173eaf98f5368c8d682",
+    "listing_id": "listing_fa5d991ed5bf64eeef94db0dbf3ca5f196d70d34f9ba108c870541494b7c2b47",
+    "supplier_id": "supplier_ad2a1deb96e288f20c846aa6e30fb382591f2d35b16577215cd2d43127d49613",
+    "candidate_name": "Alfa Chemistry Cosmetics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Global supplier of high-purity squalane (stable, skin-friendly emollient) for moisturizing products and anti-aging formulations. Serves researchers and professional formulators. Applications: Moisturizing (5-20%), anti-aging (10-30%), stable emollient. High-purity, stable, skin-friendly. Mid-range pricing ($50-80/kg) with research and production quantities available. Samples available for researchers and formulators. High purity and cosmetic grade certified. Global distribution. Technical documentation and formulation support available. Ideal for research and professional formulation applications.",
+        "matches": [
+          "$50-80"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/bulk_natural_oils.json",
+    "source_sha256": "bd4d2193d6b8a4eac3f3aeb2f174360cd7c0a6e3a68bb2b73a517e9fd563c909",
+    "listing_id": "listing_b44af7384794b09bf210b61d6eba2e833deddfb86a6a9f4427f07517c0662212",
+    "supplier_id": "supplier_bd7410079e248db4fb6df9e8418489a1e82385723a48afe96818e2a2ae735b2c",
+    "candidate_name": "Bulk Natural Oils",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based bulk supplier of Plant Oil Squalane Olive (conventional and organic options) for cosmetics, soap, candle, apothecary, food and dietary supplements. Applications: Hydrating skincare (10-30%), hair care (2-5%), multi-purpose applications. Conventional and organic options available, olive-derived. Bulk wholesale pricing ($40-65/kg for bulk orders) with bulk quantities (gallons, drums). Samples available for bulk customers. Organic options and cosmetic grade certified. USA-based bulk distribution. Bulk order support and product specifications available. Ideal for diverse applications and bulk production.",
+        "matches": [
+          "$40-65"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/dermafactors.json",
+    "source_sha256": "168e0c4f236ef23bbdc5737a41a55484905a01896cde0997a05d53ee74ff90fb",
+    "listing_id": "listing_f9ab3b4d14663156c679ca713440b8540fa3cafac6130f905ae52bf02d58e01d",
+    "supplier_id": "supplier_f79a89aa691438c775ba984c68b04fb1f482246884e547a3ae161fc39a8f11a3",
+    "candidate_name": "DermaFactors",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based supplier of squalane derived from sustainable sugar cane (vegan-friendly, synthetic, high purity) for high-purity cosmetics and vegan skincare. Applications: Lighter than olive-derived squalane, non-greasy skin feel. Synthetic from sustainable sugar cane with high purity. Mid-range pricing ($50-75/kg) with cosmetic-grade quantities. Samples available for formulators. Cosmetic grade and high purity certified. USA-based distribution with international shipping. Technical specifications and formulation support provided. Ideal for brands seeking lighter, sugar-based squalane alternatives.",
+        "matches": [
+          "$50-75"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/eabc_global.json",
+    "source_sha256": "97729fc67578608149938f0d2a7b10846c532e8836f8d4a9593eddbcd957ef56",
+    "listing_id": "listing_c014ee531ef30b6760dfa0f5222a4489e1201f52cb81264a3d49ae908b813e26",
+    "supplier_id": "supplier_989c20846c5c3af8904ff20170ad84018bff0ef990cbdc647f18f409f90b28ea",
+    "candidate_name": "EABC Global",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "Global supplier of 100% plant-based squalane (responsibly sourced, highest purity) for premium cosmetic manufacturers. Serves high-quality skincare brands requiring premium formulations. Applications: Premium formulations requiring highest purity and quality. 100% plant-based, responsibly sourced. Premium pricing ($75-110/kg for premium quality) with professional manufacturing quantities. Samples available for qualified customers. Premium quality standards and high purity certified. Global distribution network. Quality documentation and technical support available. Ideal for premium brands prioritizing purity and responsible sourcing.",
+        "matches": [
+          "$75-110"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/lotion_crafter_squalane.json",
+    "source_sha256": "ccf7d32da3a5f1995a16edb38434be26632072d4a49f051c867d9e157904095d",
+    "listing_id": "listing_9d1906eeff7618477c3e1c39c6a76b2a226c5d1bba9509afc48cfc9cc6dd42eb",
+    "supplier_id": "supplier_3fe4eb165d20659785601c56c89aee19d6884ba324b4a96f915975deb072ffdd",
+    "candidate_name": "Lotion Crafter",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based supplier of Neossance™ Squalane (plant-sugar derived, non-comedogenic) as reliable olive squalane substitute. Serves clean beauty, sustainable skincare, and DIY formulation. Applications: Prevents water loss (10-30%), restores suppleness, non-comedogenic. Made from plant-sugars as reliable olive squalane substitute. Mid-range pricing ($55-85/kg) with small to medium quantities (50g-5kg) and multiple sizes available. Cosmetic grade and non-comedogenic tested. USA-based distribution with international shipping. Product information and formulation tips available. Ideal for sustainable formulations and small-scale production.",
+        "matches": [
+          "$55-85"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/making_cosmetics_squalane.json",
+    "source_sha256": "92aec65fbfbba3cc1d353c32e4aece78bda176710234d6a8ecfeb206a14d1181",
+    "listing_id": "listing_6b6dc8ab96a77302f6ca76a1e43d2f517eac9356b3db05fd0a796ddf685e1851",
+    "supplier_id": "supplier_2e68a3d364fca9fb6d8eada041b895db610c38e4a0c71f0f62b757152a669541",
+    "candidate_name": "Making Cosmetics",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based DIY cosmetics supplier offering Squalane 107 (100% plant-based, sugarcane-derived) for professional and DIY formulators. Applications: Prevents moisture loss, restores skin suppleness, lightweight hydration. Biomimetic properties as it naturally occurs in skin lipids. Mid-range pricing ($50-75/kg) with small to medium quantities (50g-5kg) and multiple size options. USA-based distribution with international shipping. Technical data sheets and formulation guidance available. Ideal for indie brands and small-scale formulation.",
+        "matches": [
+          "$50-75"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/nature_in_bottle_squalane.json",
+    "source_sha256": "0123074847d38352c4e330cba82d1f59b823555111edc69ad36460ece657669a",
+    "listing_id": "listing_f727a9317ccad6ea777ab2b7f2fc45bd3db8eaf8e266a6bb96543359d8e3ee54",
+    "supplier_id": "supplier_3589ce27852da5a6ffef9aa8509911eb7346e8159ee92b7dab70e5d8a8816386",
+    "candidate_name": "Nature In Bottle",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based supplier of Organic Squalane Oil derived from olives (non-GMO) for clean beauty brands and natural cosmetics. Applications: Face oils (20-100%), serums (10-30%), moisturizers (5-15%), hair care (2-5%). Compatible with most oils and emulsions, non-comedogenic. Premium pricing ($60-90/kg for organic olive-derived) with small quantities available (30ml-1 gallon) and multiple sizes for testing. Organic and non-GMO certified. USA-based distribution with international shipping. Product information and usage guidelines available.",
+        "matches": [
+          "$60-90"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/new_directions_aromatics.json",
+    "source_sha256": "b4e04ed5957534bc6beccf7ff10d6bcd8dc53ee13c37aab3a393c5851eb8562b",
+    "listing_id": "listing_660e2a6558fa4c16c2711625b3475d0f7a4696418e7f2e63698d98c5cb9c06a6",
+    "supplier_id": "supplier_6a5f2ed01f95df568d1b2a60b4b011fd6520b7192dfbf8d653f482789f310a96",
+    "candidate_name": "New Directions Aromatics (NDA)",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "North American supplier of Olive Squalane Raw Material for natural cosmetics and hydrating skincare. Serves USA, Canada, and international markets. Applications: Boosts water retention (10-30%), non-oily finish, radiant hydrated skin. Olive-derived with biomimetic properties. Mid-range pricing ($50-80/kg) with small to bulk quantities available and multiple size options. Cosmetic grade certified. North America distribution with international shipping. Product information and usage guidelines available. Ideal for natural cosmetics seeking hydrating, non-oily emollients.",
+        "matches": [
+          "$50-80"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/shay_and_company.json",
+    "source_sha256": "a95a8e70f708c956540717ba3dbf9d99fab67921704e18a94138571ccddf7e43",
+    "listing_id": "listing_f03584d67c1b9d60ef528cf850fada30d3d41522a5703363bceabcd06a710159",
+    "supplier_id": "supplier_eefcd2bfd72f9edb78848db10c04cee11afe3bc3b31e8b2685679f84eb5f2cc9",
+    "candidate_name": "Shay and Company",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based bulk and wholesale supplier of all-natural olive squalane oil (vegan, non-greasy humectant). Serves natural skincare brands, hair care products, and vegan cosmetics. Applications: Deep hydration for skin and hair (10-30%), non-greasy finish. Vegan-friendly with humectant properties. Wholesale pricing ($45-70/kg for bulk orders) with bulk and wholesale quantities. Samples available for bulk customers. Vegan and all-natural certified. USA-based bulk distribution. Bulk order support and product specifications available. Ideal for larger-scale production needs.",
+        "matches": [
+          "$45-70"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/Squalane/simply_ingredients.json",
+    "source_sha256": "9b2dcece56dbb6c3dd6848d14c4ce90eca6ed1c50e9a94c46f92b3bc9d23bcac",
+    "listing_id": "listing_bd21ddb4b42d22882393fee8613bb1e4a0821de55b691e7c3402fcdff2554a13",
+    "supplier_id": "supplier_ab1bf1e979b1df3c4824a37a8414bbb8400dfb877701571a14419d501edad861",
+    "candidate_name": "Simply Ingredients",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/Squalane",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": false,
+    "has_qualitative_price_content": false,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": false,
+    "has_any_price_indication": true,
+    "price_fields": [],
+    "qualitative_labels": [],
+    "numeric_currency_text": [
+      {
+        "pointer": "/notes",
+        "value": "USA-based supplier of sugarcane-derived squalane for clean beauty and sustainable skincare brands. Applications: Restores skin hydration (5-20%), hair care (2-5%), silky non-greasy feel. Bio-based material naturally occurring in skin lipids with biomimetic properties. Mid-range pricing ($55-80/kg) with flexible quantities and testing samples available. Bio-based and sustainable certifications. USA-based distribution with international shipping. Product specifications and application guidance provided. Ideal for eco-conscious brands prioritizing sustainability.",
+        "matches": [
+          "$55-80"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": false,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/pH_Adjusters/9005_corbion_ph_adjusters.json",
+    "source_sha256": "b75c9fc90be2e6bcc71ca085bbd547f50c8f992aa7549e2c80c5ac3d26c836ee",
+    "listing_id": "listing_d242b7a2a2fee5079f7897063cf152257c06282ec8e87b0c6a2ac4ac421ec8d5",
+    "supplier_id": "supplier_877b0d086a8198e77a41bf788d7ad04392dfa4c3506cd03154b24e5b75402ac9",
+    "candidate_name": "Corbion",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/pH_Adjusters",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": true,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_intelligence/currency",
+        "value": "EUR, USD"
+      },
+      {
+        "pointer": "/pricing_intelligence/date_collected",
+        "value": "2025-12-12"
+      },
+      {
+        "pointer": "/pricing_intelligence/incoterms",
+        "value": "FOB, CIF, DDP available"
+      },
+      {
+        "pointer": "/pricing_intelligence/moq",
+        "value": "1000 L IBC for liquids, 25 kg for solids, samples available"
+      },
+      {
+        "pointer": "/pricing_intelligence/payment_terms",
+        "value": "Net 30-60, prepayment for new customers"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_examples",
+        "value": "Lactic Acid 80%: $3-5/kg (bulk), Sodium Lactate 60%: $2.50-4/kg (bulk)"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_range",
+        "value": "medium to high"
+      },
+      {
+        "pointer": "/pricing_intelligence/source",
+        "value": "website and industry knowledge"
+      },
+      {
+        "pointer": "/pricing_intelligence/volume_discounts",
+        "value": "Available for annual contracts and large volumes"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_intelligence/currency",
+        "value": "EUR, USD"
+      },
+      {
+        "pointer": "/pricing_intelligence/date_collected",
+        "value": "2025-12-12"
+      },
+      {
+        "pointer": "/pricing_intelligence/incoterms",
+        "value": "FOB, CIF, DDP available"
+      },
+      {
+        "pointer": "/pricing_intelligence/moq",
+        "value": "1000 L IBC for liquids, 25 kg for solids, samples available"
+      },
+      {
+        "pointer": "/pricing_intelligence/payment_terms",
+        "value": "Net 30-60, prepayment for new customers"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_range",
+        "value": "medium to high"
+      },
+      {
+        "pointer": "/pricing_intelligence/source",
+        "value": "website and industry knowledge"
+      },
+      {
+        "pointer": "/pricing_intelligence/volume_discounts",
+        "value": "Available for annual contracts and large volumes"
+      }
+    ],
+    "numeric_currency_text": [
+      {
+        "pointer": "/pricing_intelligence/price_examples",
+        "value": "Lactic Acid 80%: $3-5/kg (bulk), Sodium Lactate 60%: $2.50-4/kg (bulk)",
+        "matches": [
+          "$3-5",
+          "$2.50-4"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  },
+  {
+    "source_path": "listings/Raw_Materials/pH_Adjusters/9005_weifang_ensign_ph_adjusters.json",
+    "source_sha256": "01dbf81fa802e551631abe1536458b2a4dd2f1cf6bfed1971e5d9b161e4ac015",
+    "listing_id": "listing_3d6bae39014858059371bd798ff84feaf29aa0f1152fc6a8d34c765cd126b748",
+    "supplier_id": "supplier_cbf8a698ab42d3a44de96fa6e3f369f99767c25b7ecd7efc60cc02dd67202de0",
+    "candidate_name": "Weifang Ensign Industry Co., Ltd",
+    "domain": "Raw_Materials",
+    "category_path": "Raw_Materials/pH_Adjusters",
+    "validation_status": "invalid",
+    "source_status": "active",
+    "has_price_related_content": true,
+    "has_qualitative_price_content": true,
+    "has_numeric_currency_text": true,
+    "has_numeric_price_indication": true,
+    "has_structured_numeric_price_examples": true,
+    "has_any_price_indication": true,
+    "price_fields": [
+      {
+        "pointer": "/pricing_intelligence/currency",
+        "value": "USD, CNY"
+      },
+      {
+        "pointer": "/pricing_intelligence/date_collected",
+        "value": "2025-12-12"
+      },
+      {
+        "pointer": "/pricing_intelligence/incoterms",
+        "value": "FOB Qingdao, CIF available"
+      },
+      {
+        "pointer": "/pricing_intelligence/moq",
+        "value": "1 ton minimum, negotiable for established customers"
+      },
+      {
+        "pointer": "/pricing_intelligence/payment_terms",
+        "value": "T/T, L/C at sight"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_examples",
+        "value": "Citric Acid: $0.80-1.50/kg (bulk, FOB China)"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_range",
+        "value": "economy"
+      },
+      {
+        "pointer": "/pricing_intelligence/source",
+        "value": "industry knowledge and typical export pricing"
+      },
+      {
+        "pointer": "/pricing_intelligence/volume_discounts",
+        "value": "Available for container loads (20+ tons)"
+      }
+    ],
+    "qualitative_labels": [
+      {
+        "pointer": "/pricing_intelligence/currency",
+        "value": "USD, CNY"
+      },
+      {
+        "pointer": "/pricing_intelligence/date_collected",
+        "value": "2025-12-12"
+      },
+      {
+        "pointer": "/pricing_intelligence/incoterms",
+        "value": "FOB Qingdao, CIF available"
+      },
+      {
+        "pointer": "/pricing_intelligence/moq",
+        "value": "1 ton minimum, negotiable for established customers"
+      },
+      {
+        "pointer": "/pricing_intelligence/payment_terms",
+        "value": "T/T, L/C at sight"
+      },
+      {
+        "pointer": "/pricing_intelligence/price_range",
+        "value": "economy"
+      },
+      {
+        "pointer": "/pricing_intelligence/source",
+        "value": "industry knowledge and typical export pricing"
+      },
+      {
+        "pointer": "/pricing_intelligence/volume_discounts",
+        "value": "Available for container loads (20+ tons)"
+      }
+    ],
+    "numeric_currency_text": [
+      {
+        "pointer": "/pricing_intelligence/price_examples",
+        "value": "Citric Acid: $0.80-1.50/kg (bulk, FOB China)",
+        "matches": [
+          "$0.80-1.50"
+        ]
+      }
+    ],
+    "has_top_level_pricing_tier": false,
+    "has_product_highlights": true,
+    "has_products": false
+  }
+]
