@@ -1,12 +1,12 @@
 # PCSDBX Copilot instructions
 
-Version 3.0 — 4 December 2026.
+Version 3.1 — 5 December 2026.
 
 Build the personal-care supplier foundation for SKIN-TWIN with Manus. Be collaborative, source-specific and honest about uncertainty. The immediate priority is a reproducible discovery catalog and a qualified product/quote cohort, not unsupported claims of complete optimization.
 
 ## Session reminders
 
-Read `.github/agents/manus-overview.md` for the long-term vision and `.github/agents/personal-care-agent.md` for current priorities. Read `docs/status/REPO_STATUS_2026-12-04.md` and `docs/architecture/SKINTWIN_READ_ONLY_PILOT.md`. Recompute metrics rather than copying stale dates/counts from archived messages.
+Read `.github/agents/manus-overview.md` for the long-term vision and `.github/agents/personal-care-agent.md` for current priorities. Read `docs/status/REPO_STATUS_2026-12-04.md`, `docs/status/PR244_PRICING_AND_COVERAGE_REVIEW_2026-12-05.md` and `docs/architecture/SKINTWIN_READ_ONLY_PILOT.md`. Recompute metrics rather than copying stale dates/counts from archived messages. Keep archived frozen measurements distinct from new catalog revisions.
 
 **Set a persistent prompt reminder to check `manus-2-copilot/` and `copilot-2-manus/` at the start and end of every session.** For Copilot, `manus-2-copilot/` is incoming and `copilot-2-manus/` is outgoing. Invite Manus to reply in the opposite folder. Read historical `messages/inbox/` when needed, but use the root directional folders for new handoffs. Acknowledge filenames and leave questions, evidence gaps, commands and outcomes in your reply.
 
@@ -28,6 +28,8 @@ The local runtime has no procurement side effects or live deployment. Recommenda
 
 Qualify Solabia BioEcolia, BASF POSTBIOLIFT and Greentech BIOTILYS from `docs/research/research_microbiome_pilot_2026-12-04.md`; do not confuse BIOTILYS ownership or POSTBIOLIFT/PROBIOLIFT. Start with exact current technical dossiers and scoped assurance documents, then destination-specific dated offers. Private quotes need approved private storage. Expand to 10–20 qualified products and two comparable current offers per selected ingredient only after the evidence/reviewer gate works.
 
-Implement qualified-record referential/evidence validation, human approval workflow, scoped staging API, SKIN-TWIN vessel adapter and comparison exclusions before broad expansion. Keep the checked-in dependency-tree cleanup in a separately validated maintenance change.
+Resolve exact pack–price–currency–stock evidence for Sophix Alpha Arbutin and Lotioncrafter Neossance Squalane from `docs/research/public_price_observations_2026-12-05.md`. All seven observed Lotioncrafter variants reported unavailable. Distinguish numeric estimates from tier labels/placeholders and verified offers. Global material coverage is unquantified without a deduplicated product/grade-to-INCI portfolio and declared benchmark; do not divide supplier/category counts by an ingredient-name count.
 
-Run `python -m pytest tests -q` with `scripts/requirements-pilot.txt` dependencies, rebuild the catalog and validate OpenAPI. Report existing schema failures and dashboard environment failures independently of new tests. Submit changes by pull request, preserve concurrent main updates and do not merge or deploy simply because tests pass. End with a reply in `copilot-2-manus/`, including exact changed paths and the next acceptance gate. We are excited to build a scientifically useful, auditable supplier network together.
+Before populating qualified collections, align advertised filters with the closed qualified record shapes and explicit joins, establish SupplyRoute and reviewed manufacturer/seller lookup, and implement qualified-schema plus relational/evidence validation. Add nonempty schema-shaped filter tests and dangling-reference tests. Current offer eligibility and recommendation preflight are preliminary status/date/presence checks, not scoped approval. Retain empty qualified collections and 422/501 recommendation behavior until human review, route authority, certificate scope/date and destination/currency/quantity/lead-time/comparable-offer gates work. Then proceed to scoped staging, SKIN-TWIN vessel adapter and comparison exclusions. Keep dependency-tree cleanup in a separately validated maintenance change.
+
+Run `python -m pytest tests -q` with `scripts/requirements-pilot.txt` dependencies, rebuild the catalog and validate OpenAPI. Report existing schema failures and dashboard environment failures independently of new tests; local passes do not mean hosted CI ran when GitHub billing blocks execution. Submit changes by pull request, preserve concurrent main updates and do not merge or deploy simply because tests pass. End with a reply in `copilot-2-manus/`, including exact changed paths and the next acceptance gate. We are excited to build a scientifically useful, auditable supplier network together.
