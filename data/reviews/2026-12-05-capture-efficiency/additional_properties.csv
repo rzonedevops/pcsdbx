@@ -1,0 +1,108 @@
+field,files,actual_type_counts,examples
+/products,82,"{""array"": 82}","[{""actual"": [""Microbiome-centric formulations"", ""Custom microbiome products"", ""Health & beauty manufacturing""], ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": [""Barrier Repair 2.0 formulations"", ""Biotech barrier solutions"", ""Advanced barrier repair products""], ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": [""Custom barrier repair formulations"", ""Biomimetic lipid products"", ""Calming and rebuilding formulations""], ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/geographic_coverage,72,"{""string"": 72}","[{""actual"": ""Australia, Global"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""Global"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Global"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/lead_time,72,"{""string"": 72}","[{""actual"": ""8-12 weeks (development + production)"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""8-12 weeks (development + production)"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""8-12 weeks (development + production)"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/moq,72,"{""string"": 72}","[{""actual"": ""OEM quantities"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""OEM quantities"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""OEM quantities"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/pricing_tier,72,"{""string"": 72}","[{""actual"": ""Contact for quotes"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""Contact for quotes"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Contact for quotes"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/category,70,"{""string"": 70}","[{""actual"": ""Business_Services"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""Business_Services"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Business_Services"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/contact,70,"{""object"": 70}","[{""actual"": {""email"": ""Available via website"", ""location"": ""Australia""}, ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": {""blog_page"": ""https://www.xj-beauty.com/blog/barrier-repair-oem-innovation"", ""email"": ""Available via website""}, ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": {""email"": ""Available via website"", ""service_page"": ""https://zeruncosmetic.com/custom-barrier-repair-formulations/""}, ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/id,70,"{""string"": 70}","[{""actual"": ""biomecentric_microbiome_manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""xj_beauty_barrier_oem"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""zerun_cosmetic_barrier_oem"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/name,70,"{""string"": 70}","[{""actual"": ""BiomeCentric - Microbiome-Centric Contract Manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""XJ Beauty - Barrier Repair 2.0 OEM Innovation"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Zerun Cosmetic - Barrier Repair Formulations Manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/subcategory,70,"{""string"": 70}","[{""actual"": ""Contract_Manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""Contract_Manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Contract_Manufacturing"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/source,60,"{""string"": 60}","[{""actual"": ""https://www.biomecentric.com.au/"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""https://www.xj-beauty.com/blog/barrier-repair-oem-innovation"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""https://zeruncosmetic.com/custom-barrier-repair-formulations/"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/validation_status,60,"{""string"": 60}","[{""actual"": ""Validated"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json""}, {""actual"": ""Validated"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json""}, {""actual"": ""Validated"", ""source_path"": ""listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json""}]"
+/formulation_support,16,"{""object"": 16}","[{""actual"": {""documentation_provided"": [""TDS"", ""specifications""], ""samples_available"": true, ""technical_support"": true}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json""}, {""actual"": {""documentation_provided"": [""TDS"", ""COA"", ""Kosher certificates""], ""samples_available"": true, ""technical_support"": true}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_essential_depot_humectants.json""}, {""actual"": {""documentation_provided"": [""TDS"", ""product specifications""], ""formulation_guidance"": true, ""samples_available"": true, ""technical_support"": true}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_making_cosmetics_humectants.json""}]"
+/ingredient_types,16,"{""array"": 16}","[{""actual"": [""Vegetable Glycerin (bulk quantities)"", ""Propylene Glycol (bulk quantities)"", ""Various humectants for soap and cosmetics""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json""}, {""actual"": [""Vegetable Glycerin (USP grade, Kosher)"", ""Propylene Glycol (USP grade, Kosher)"", ""High purity humectants for moisturizing""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_essential_depot_humectants.json""}, {""actual"": [""Butylene Glycol 797 (alternate solvent)"", ""Propylene Glycol"", ""Vegetable Glycerin"", ""Sorbitol"", ""Various humectants for skin moisture retention""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_making_cosmetics_humectants.json""}]"
+/product_categories,16,"{""array"": 16}","[{""actual"": [""soap"", ""serums"", ""creams"", ""lotions"", ""cleansers"", ""body care""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json""}, {""actual"": [""serums"", ""creams"", ""lotions"", ""cleansers"", ""masks"", ""medicines"", ""food products""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_essential_depot_humectants.json""}, {""actual"": [""serums"", ""creams"", ""lotions"", ""cleansers"", ""masks"", ""toners""], ""source_path"": ""listings/Raw_Materials/Humectants/9004_making_cosmetics_humectants.json""}]"
+/region,16,"{""string"": 16}","[{""actual"": ""Hangzhou"", ""source_path"": ""listings/Raw_Materials/Adaptogens/9103_huisong_pharmaceuticals_rhodiola.json""}, {""actual"": ""USA/Canada"", ""source_path"": ""listings/Raw_Materials/Adaptogens/9103_new_directions_aromatics_ashwagandha.json""}, {""actual"": ""Asia"", ""source_path"": ""listings/Raw_Materials/Ceramides/9102_alibaba_ceramide_suppliers.json""}]"
+/strategic_intelligence,14,"{""object"": 14}","[{""actual"": {""competitive_advantages"": [""100,000+ lbs inventory"", ""manufacturer direct pricing"", ""fast fulfillment""], ""market_positioning"": ""economy to mid-range"", ""target_customers"": [""soap makers"", ""cosmetic manufacturers"", ""bulk buyers"", ""wholesale distributors""], ""unique_selling_propositions"": [""massive inventory"", ""high volume capacity"", ""competitive bulk pricing""]}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json""}, {""actual"": {""competitive_advantages"": [""strong supplier network"", ""quality assurance"", ""various specifications""], ""innovation_focus"": [""quality consistency"", ""supply chain reliability""], ""market_positioning"": ""mid-range to premium"", ""target_customers"": [""distributors"", ""manufacturers"", ""pharmaceutical companies"", ""cosmetic brands""], ""unique_selling_propositions"": [""reliable quality"", ""consistent supply"", ""distributor focus""]}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_vivion_humectants.json""}, {""actual"": {""competitive_advantages"": [""agricultural expertise"", ""fermentation technology"", ""global scale"", ""renewable sources""], ""innovation_focus"": [""bio-based ingredients"", ""sustainability"", ""clean label"", ""circular economy""], ""market_positioning"": ""premium"", ""target_customers"": [""natural cosmetics brands"", ""clean beauty"", ""organic certified products"", ""sustainable brands""], ""unique_selling_propositions"": [""bio-based from agriculture"", ""non-GMO"", ""clean label"", ""sustainable sourcing""]}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_adm_ph_adjusters.json""}]"
+/supply_chain,14,"{""object"": 14}","[{""actual"": {""inventory_availability"": ""Over 100,000 lbs in stock"", ""lead_time"": ""Fast shipping"", ""minimum_order"": ""Flexible MOQ"", ""shipping_capabilities"": [""domestic US"", ""international""], ""warehouse_locations"": [""Cottonwood, Arizona""]}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json""}, {""actual"": {""inventory_availability"": ""Consistent stock"", ""lead_time"": ""Reliable delivery"", ""minimum_order"": ""Bulk quantities"", ""shipping_capabilities"": [""domestic US"", ""international""], ""warehouse_locations"": [""Cranbury, New Jersey""]}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_vivion_humectants.json""}, {""actual"": {""inventory_availability"": ""Consistent production from agricultural sources"", ""lead_time"": ""2-4 weeks standard"", ""minimum_order"": ""Varies by product, bulk quantities typical"", ""shipping_capabilities"": [""North America"", ""Europe"", ""Asia"", ""global""], ""warehouse_locations"": [""USA"", ""Europe"", ""Asia-Pacific""]}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_adm_ph_adjusters.json""}]"
+/certifications_intelligence,11,"{""object"": 11}","[{""actual"": {""applications"": [""food grade"", ""cosmetic grade"", ""pharmaceutical grade""], ""compliance"": [""FDA compliant"", ""suitable for cosmetic and food use""], ""quality_standards"": [""USP grade"", ""Kosher certified""]}, ""source_path"": ""listings/Raw_Materials/Humectants/9004_essential_depot_humectants.json""}, {""actual"": {""applications"": [""cosmetic grade"", ""food grade"", ""natural cosmetics""], ""compliance"": [""EU regulations"", ""FDA compliant"", ""clean beauty standards""], ""quality_standards"": [""ISO 9001"", ""ISO 14001""], ""specialty_certs"": [""Kosher"", ""Halal"", ""Non-GMO"", ""Organic options""], ""sustainability"": [""Bio-based sourcing"", ""Renewable raw materials"", ""Carbon footprint reduction""]}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_adm_ph_adjusters.json""}, {""actual"": {""applications"": [""research grade"", ""analytical grade"", ""pharmaceutical grade""], ""compliance"": [""USP where applicable"", ""research standards""], ""purity_levels"": [""ACS grade"", ""reagent grade"", ""high purity""], ""quality_standards"": [""ISO 9001"", ""ISO 13485"", ""GMP""]}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_alfa_aesar_ph_adjusters.json""}]"
+/product_page,11,"{""string"": 11}","[{""actual"": ""https://www.ulprospector.com/en/na/PersonalCare/Detail/75/15855/Sodium-Ascorbyl-Phosphate"", ""source_path"": ""listings/Raw_Materials/Vitamin_C/basf_vitamin_c.json""}, {""actual"": ""https://www.ulprospector.com/en/na/PersonalCare/Detail/4826/647073/Et-VC"", ""source_path"": ""listings/Raw_Materials/Vitamin_C/corum_inc_vitamin_c.json""}, {""actual"": ""https://www.ulprospector.com/en/na/PersonalCare/Detail/117398/6073277/Magnesium-Ascorbyl-Phosphate"", ""source_path"": ""listings/Raw_Materials/Vitamin_C/cosroma_vitamin_c.json""}]"
+/data_source,4,"{""string"": 4}","[{""actual"": ""research_ceramides_2025-11-11.md"", ""source_path"": ""listings/Raw_Materials/Ceramides/ceramides_cobiosa.json""}, {""actual"": ""research_ceramides_2025-11-11.md"", ""source_path"": ""listings/Raw_Materials/Ceramides/ceramides_doosan.json""}, {""actual"": ""research_ceramides_2025-11-11.md"", ""source_path"": ""listings/Raw_Materials/Ceramides/ceramides_sytheon.json""}]"
+/fax,3,"{""string"": 3}","[{""actual"": ""+41 61-815-85-90"", ""source_path"": ""listings/Raw_Materials/Alpha_Arbutin/dsm_nutritional_alpha_arbutin.json""}, {""actual"": ""+45 5667 1001"", ""source_path"": ""listings/Raw_Materials/Peptides/novo_nordisk_pharmatech.json""}, {""actual"": ""+45 5667 1001"", ""source_path"": ""listings/Raw_Materials/Peptides/peptides_novo_nordisk_pharmatech.json""}]"
+/contact_name,2,"{""string"": 2}","[{""actual"": ""Vanessa Leon"", ""source_path"": ""listings/Raw_Materials/Peptides/novo_nordisk_pharmatech.json""}, {""actual"": ""Vanessa Leon"", ""source_path"": ""listings/Raw_Materials/Peptides/peptides_novo_nordisk_pharmatech.json""}]"
+/pricing_intelligence,2,"{""object"": 2}","[{""actual"": {""currency"": ""EUR, USD"", ""date_collected"": ""2025-12-12"", ""incoterms"": ""FOB, CIF, DDP available"", ""moq"": ""1000 L IBC for liquids, 25 kg for solids, samples available"", ""payment_terms"": ""Net 30-60, prepayment for new customers"", ""price_examples"": ""Lactic Acid 80%: $3-5/kg (bulk), Sodium Lactate 60%: $2.50-4/kg (bulk)"", ""price_range"": ""medium to high"", ""source"": ""website and industry knowledge"", ""volume_discounts"": ""Available for annual contracts and large volumes""}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_corbion_ph_adjusters.json""}, {""actual"": {""currency"": ""USD, CNY"", ""date_collected"": ""2025-12-12"", ""incoterms"": ""FOB Qingdao, CIF available"", ""moq"": ""1 ton minimum, negotiable for established customers"", ""payment_terms"": ""T/T, L/C at sight"", ""price_examples"": ""Citric Acid: $0.80-1.50/kg (bulk, FOB China)"", ""price_range"": ""economy"", ""source"": ""industry knowledge and typical export pricing"", ""volume_discounts"": ""Available for container loads (20+ tons)""}, ""source_path"": ""listings/Raw_Materials/pH_Adjusters/9005_weifang_ensign_ph_adjusters.json""}]"
+"/Bio-fermented actives"",
+    ""Recombinant proteins"",
+    ""Sustainable biotech ingredients"",
+    ""Fermentation-derived cosmetic actives"",
+    ""Bio-based specialty chemicals""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""ISO 14001"", ""RSPO"", ""Ecocert"", ""COSMOS""], ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/evonik_personal_care_biotech.json""}]"
+"/Lipid-based delivery systems"",
+    ""Antimicrobial preservation actives"",
+    ""Biotechnology-based manufacturing"",
+    ""Natural lipids for skin barrier""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""ISO 14001"", ""GMP"", ""Ecocert""], ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/lonza_personal_care_biotech.json""}]"
+"/Recombinant proteins for cosmetics"",
+    ""Sustainable biotechnology ingredients"",
+    ""Fermentation-derived specialty chemicals"",
+    ""Bio-based alternatives to petrochemical ingredients""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""ISO 14001"", ""RSPO"", ""Ecocert"", ""COSMOS""], ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/evonik_biotech_ingredients.json""}]"
+"/Skin surface lipid profile"",
+    ""Acne-prone skin solutions"",
+    ""Sensitive skin formulations""
+  ],
+  ""products",1,"{""array"": 1}","[{""actual"": [""LIPLEX 22 (Patented noncomedogenic botanical lipid complex)""], ""source_path"": ""listings/Raw_Materials/Barrier_Repair_Actives/trulux_liplex_22.json""}]"
+"/Specialty fermentation actives with consistent quality"",
+    ""Antimicrobial preservation systems"",
+    ""Lipid-based delivery systems for enhanced penetration",1,"{""string"": 1}","[{""actual"": ""Fermentation-derived cosmetic ingredients"", ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/lonza_personal_care_biotech.json""}]"
+"/Sustainable hair care actives"",
+    ""Emollients for hair care"",
+    ""Specialty esters and lipids""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""ISO 14001"", ""RSPO"", ""Ecocert"", ""COSMOS"", ""Halal"", ""Kosher""], ""source_path"": ""listings/Raw_Materials/Hair_Care_Actives/croda_international_hair.json""}]"
+"/Synthetic biology for beauty ingredients"",
+    ""Precision fermentation-derived actives"",
+    ""Novel bioactive molecule development"",
+    ""Next-generation sustainable beauty ingredients"",
+    ""Proprietary active ingredient development for beauty brands""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""Vegan"", ""Ecocert""], ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/arcaea_synthetic_biology.json""}]"
+/contact_person,1,"{""string"": 1}","[{""actual"": ""Anne-Marie Kervran (Area Sales Manager USA/Canada)"", ""source_path"": ""listings/Equipment/Homogenizers_and_Mixers/vmi_mixing.json""}]"
+"/custom-formulations"",
+    ""usa-based"",
+    ""contract-manufacturing"",
+    ""skincare"",
+    ""supplements""
+  ],
+  ""metadata",1,"{""object"": 1}","[{""actual"": {""data_source"": ""research_microbiome_modulators_december_2025.md"", ""last_validated"": ""2025-12-21"", ""validation_method"": ""manual""}, ""source_path"": ""listings/Raw_Materials/Probiotics_Ferments/tci_bio_probiotics.json""}]"
+"/fatty-acids"",
+    ""beads"",
+    ""easy-handling"",
+    ""emulsification"",
+    ""thickening"",
+    ""oleochemicals"",
+    ""netherlands""
+  ],
+  ""pricing_tier",1,"{""string"": 1}","[{""actual"": ""Moderate"", ""source_path"": ""listings/Raw_Materials/Barrier_Repair_Actives/chempri_stearic_acid.json""}]"
+"/life-sciences"",
+    ""lipex-brand"",
+    ""barrier-repair"",
+    ""specialty-chemicals""
+  ],
+    ""Fermentation-derived ingredients"",
+    ""Lipid-based delivery systems"",
+    ""Antimicrobial actives"",
+    ""Biotech manufacturing"",
+    ""GMP-compliant cosmetic ingredients""
+  ],
+  ""certifications",1,"{""array"": 1}","[{""actual"": [""ISO 9001"", ""ISO 14001"", ""GMP"", ""Ecocert""], ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/lonza_personal_care_biotech.json""}]"
+"/next-generation"",
+    ""vegan"",
+    ""innovation-pioneer"",
+    ""biotech-beauty"",
+    ""designer-molecules"",
+    ""beauty-brands-partner""
+  ],
+  ""company_name",1,"{""string"": 1}","[{""actual"": ""Arcaea (formerly Bloomsbury Genetic Therapies beauty division)"", ""source_path"": ""listings/Raw_Materials/Biotech_Ingredients/arcaea_synthetic_biology.json""}]"
+"/specialized"",
+    ""regulatory-compliant"",
+    ""emollient"",
+    ""moisturizer"",
+    ""india""
+  ],
+  ""pricing_tier",1,"{""string"": 1}","[{""actual"": ""Moderate"", ""source_path"": ""listings/Raw_Materials/Barrier_Repair_Actives/dravyom_cholesterol.json""}]"

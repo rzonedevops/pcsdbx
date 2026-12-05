@@ -1,0 +1,50 @@
+{
+  "packet_version": "draft-1.0",
+  "record_kind": "public_price_observation_draft",
+  "packet_id": "REPLACE_WITH_STABLE_OBSERVATION_ID",
+  "task_id": "REPLACE_WITH_WORK_ITEM_ID",
+  "record_status": "draft",
+  "supplier_candidate_id": null,
+  "seller_name_as_displayed": null,
+  "manufacturer_name_as_displayed": null,
+  "product_name": null,
+  "inci_as_displayed": null,
+  "sku_or_variant": null,
+  "grade_as_displayed": null,
+  "source": {
+    "url": "https://example.invalid/replace-with-exact-product-source",
+    "observed_at": null,
+    "excerpt": null,
+    "locator": null,
+    "evidence_file": null,
+    "evidence_sha256": null
+  },
+  "price": {
+    "kind": null,
+    "amount_decimal": null,
+    "range_min_decimal": null,
+    "range_max_decimal": null,
+    "currency_code": null,
+    "currency_text_as_displayed": null,
+    "basis_as_displayed": null,
+    "pack_quantity_decimal": null,
+    "pack_unit": null,
+    "tier_quantity_decimal": null,
+    "customer_or_discount_context": null,
+    "tax_context": null,
+    "shipping_context": null
+  },
+  "availability": "unknown",
+  "availability_evidence": null,
+  "destination": null,
+  "quote_valid_from": null,
+  "quote_valid_until": null,
+  "missing_field_reasons": [],
+  "next_action": null,
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "template_notice": "Draft template only, not an ingestion schema or qualified Offer. Replace sentinels and link source evidence; never count this example as pricing. Unknowns stay null."
+}

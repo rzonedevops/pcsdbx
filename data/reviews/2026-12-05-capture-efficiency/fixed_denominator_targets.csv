@@ -1,0 +1,6 @@
+scope,fixed_denominator,current_distinct_numeric_candidates,target_percent,minimum_total_distinct_candidates,additional_distinct_candidates_required,actual_percent_at_minimum_total
+overall,975,35,5,49,14,5.0256410256410255
+overall,975,35,10,98,63,10.051282051282051
+overall,975,35,15,147,112,15.076923076923077
+raw_materials,635,30,10,64,34,10.078740157480315
+raw_materials,635,30,20,127,97,20.0

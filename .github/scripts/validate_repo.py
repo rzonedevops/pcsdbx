@@ -15,6 +15,14 @@ ROOT = Path(__file__).resolve().parents[2]
 LISTINGS_DIR = ROOT / "listings"
 SCHEMA_PATH = ROOT / "scripts/validation/listing_schema.json"
 REQUIRED_FIELDS = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))["required"]
+FORMAT_CHECKER = FormatChecker()
+MISSING_FORMATS = {"uri", "email"} - set(FORMAT_CHECKER.checkers)
+if MISSING_FORMATS:
+    raise RuntimeError(
+        "Missing required JSON Schema format checkers: "
+        + ", ".join(sorted(MISSING_FORMATS))
+        + "; install scripts/requirements-pilot.txt"
+    )
 
 
 def validate_json_schema(filepath):
@@ -24,7 +32,7 @@ def validate_json_schema(filepath):
     except (ValueError, OSError) as exc:
         return [f"Invalid/unreadable JSON: {exc}"], []
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-    for error in sorted(Draft7Validator(schema, format_checker=FormatChecker()).iter_errors(data), key=lambda e: str(list(e.path))):
+    for error in sorted(Draft7Validator(schema, format_checker=FORMAT_CHECKER).iter_errors(data), key=lambda e: str(list(e.path))):
         location = ".".join(str(part) for part in error.path) or "$"
         errors.append(f"{location}: {error.message}")
     if isinstance(data, dict):

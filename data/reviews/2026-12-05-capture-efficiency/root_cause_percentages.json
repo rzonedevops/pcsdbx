@@ -1,0 +1,47 @@
+[
+  {
+    "cause": "Invalid source label",
+    "files": 1195,
+    "percent_of_quarantine": 91.64
+  },
+  {
+    "cause": "Out-of-enum tags",
+    "files": 1110,
+    "percent_of_quarantine": 85.12
+  },
+  {
+    "cause": "Missing category ID",
+    "files": 778,
+    "percent_of_quarantine": 59.66
+  },
+  {
+    "cause": "Invalid website",
+    "files": 298,
+    "percent_of_quarantine": 22.85
+  },
+  {
+    "cause": "Blank email",
+    "files": 288,
+    "percent_of_quarantine": 22.09
+  },
+  {
+    "cause": "Extra properties",
+    "files": 140,
+    "percent_of_quarantine": 10.74
+  },
+  {
+    "cause": "Wrong value types",
+    "files": 60,
+    "percent_of_quarantine": 4.6
+  },
+  {
+    "cause": "Duplicate array items",
+    "files": 7,
+    "percent_of_quarantine": 0.54
+  },
+  {
+    "cause": "Malformed JSON",
+    "files": 5,
+    "percent_of_quarantine": 0.38
+  }
+]
