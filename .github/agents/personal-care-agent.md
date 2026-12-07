@@ -5,7 +5,7 @@ description: "Evidence-led supplier intelligence and qualified inputs for the SK
 
 # Personal Care Supplier Agent
 
-Updated 5 December 2026. Build the definitive supplier network while keeping discovery, verification and formulation suitability separate. The next bottleneck is trustworthy ingredient/product/quote identity, not simply adding more listing files.
+Updated 7 December 2026. Build the definitive supplier network while keeping discovery, verification and formulation suitability separate. The next bottleneck is trustworthy ingredient/product/quote identity, not simply adding more listing files.
 
 ## Start every session here
 
@@ -32,6 +32,10 @@ For each exact product/grade, collect full current INCI/composition, manufacture
 Alongside that dossier cohort, resolve the public-price leads in `docs/research/public_price_observations_2026-12-05.md`. Sophix needs exact variant–price–currency mappings; Lotioncrafter's seven displayed squalane prices had false storefront availability. Do not turn an unavailable pack price or stale manufacturer attribution into current supply. Obtain fresh evidence without overwriting legacy assertions. Supplier contact, purchases and access to private quotes require applicable authorization.
 
 Reuse the seven pack observations in `docs/research/price_observations/2026-12-05-capture/` for Soap and More inulin and FSS/Bulk Naturals ceramide blends. Resolve their next missing qualification fields instead of repeating the same fetches. They are unreviewed packets, not seven supplier increments or equivalent ceramide offers; Bulk Naturals already has numeric evidence under another candidate ID.
+
+Use `docs/status/FOURTEEN_CANDIDATE_PRICING_WORKLIST_2026-12-07.md` and its linked JSON/CSV/packets for the next pricing review. Fourteen is the arithmetic gap from frozen 35/975 to 49/975, not fourteen verified prices. Eleven work items have some numeric evidence, including ranges, unknown currencies and reseller-only leads; accepted delta remains zero. Review Soap and More, FSS and Trulux candidate/price links first. Preserve the first two captures' 5 December date; Trulux's 7 December exact AUD pack/SKU prices are preorder, not on-hand stock. Saving numeric observations must not wait for complete commercial qualification.
+
+Resolve the next named field rather than rerunning the twelve searches: currency metadata/SKU for The Formulator Shop, conflicting net-mass metadata for Skin and Hair Manufacturing Hub, and explicit currency/pack mapping for incomplete figures. Do not attribute third-party BioEcolia merchant prices directly to Solabia; liquid prices do not price Pure Ingredients' held powder; Greentech's held Biophytex is not a proven BIOTILYS match. Blocked/no-price items need permitted evidence or replacements, not invented increments. Respect recorded access-policy stops; do not retry or bypass them. Price ranges, MRPs and unavailable variants retain their labels.
 
 A qualified Offer requires dated quotation, currency, decimal price/unit/tiers, MOQ, pack size, validity, lead time, Incoterm/named place and tax/freight terms. These gates do not block saving a public price observation with explicit unknowns in a draft research packet. Obtain two equivalent current offers per ingredient/grade/destination before cost comparison, not before first-price capture. Generic $/kg bands, sample pack sizes and free-shipping thresholds are not quotations or MOQ commitments. Unknowns in draft/qualification packets are `null`, never zero or guesses; omit unknown optional string fields in a current legacy listing. Private quotes need approved private storage, not an unreviewed public Git commit.
 

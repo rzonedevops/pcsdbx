@@ -1,0 +1,27 @@
+{
+  "robots": {
+    "url": "https://theformulatorshop.com/robots.txt",
+    "observed_at_utc": "2026-12-07T04:54:51Z",
+    "timestamp_precision": "Approximate tool-return time; request began after 04:54:48.715956 UTC",
+    "status": 200,
+    "relevant_lines": [
+      "User-agent: *",
+      "Disallow: /wp-content/uploads/wc-logs/",
+      "Disallow: /wp-content/uploads/woocommerce_transient_files/",
+      "Disallow: /wp-content/uploads/woocommerce_uploads/",
+      "Disallow: /*?add-to-cart=",
+      "Disallow: /*?*add-to-cart=",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+    ]
+  },
+  "terms": {
+    "url": "https://theformulatorshop.com/terms-conditions/",
+    "observed_at_utc": "2026-12-07T04:55:16Z",
+    "timestamp_precision": "Approximate fetch tool-return time",
+    "relevant_short_excerpt": "Section 12: (i) to spam, phish, pharm, pretext, spider, crawl, or scrape",
+    "identity_summary": "Overview identifies the operator as The Formulator Shop and uses Formulator Shop as a name variant.",
+    "other_restriction_summary": "Section 21 restricts reproduction and republication of website content.",
+    "response": "Stopped all further merchant HTTP requests after reading these restrictions; no bypass, feed request, interaction, login or purchase. Retained only a minimal factual data excerpt rather than full product-page HTML."
+  }
+}

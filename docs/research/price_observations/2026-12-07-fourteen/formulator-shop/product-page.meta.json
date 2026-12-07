@@ -1,0 +1,30 @@
+{
+  "url": "https://theformulatorshop.com/product/tranexamic-acid/",
+  "final_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+  "observed_at_utc": "2026-12-07T04:55:03.241958+00:00",
+  "completed_at_utc": "2026-12-07T04:55:06.203438+00:00",
+  "status": 200,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 04:55:05 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "vary": "Accept-Encoding",
+    "Cache-Control": "public, s-maxage=3600",
+    "Server": "cloudflare",
+    "x-powered-by": "PHP/8.5.13",
+    "link": "<https://theformulatorshop.com/wp-json/>; rel=\"https://api.w.org/\", <https://theformulatorshop.com/wp-json/wp/v2/product/2064>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://theformulatorshop.com/?p=2064>; rel=shortlink",
+    "x-stackcache-cacheable": "yes",
+    "x-cache-enabled": "true",
+    "x-provided-by": "StackCDN",
+    "x-origin-cache-status": "MISS",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "x-cdn-cache-status": "MISS",
+    "x-via": "GRU1",
+    "cf-cache-status": "DYNAMIC",
+    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=r%2FOlxv1SKSoHfIlK3VTVWarSPWdBIW6A5V3s4LBWJCjya8gUkMWgHUTVX8K0%2BtZ%2Bbm23THCIAl80%2BCu1M1SmPnjK40yr3xyTvdSHThBQl7MDZA66fN4cMfM%2FTD0skjRHwqAdb1Ps8iI%3D\"}]}",
+    "CF-RAY": "a660ef9c09256ead-GRU",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  }
+}

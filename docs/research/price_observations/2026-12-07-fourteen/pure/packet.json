@@ -1,0 +1,62 @@
+{
+  "slug": "pure",
+  "name": "Pure Ingredients",
+  "candidate_id": "supplier_d5718726d795a0b83ea3eddf6d8a7a7cd22fc0b6c3a47b73752bb7f8b1450a0b",
+  "target_product": "Bifida ferment filtrate powder",
+  "category": "Raw_Materials/Postbiotics",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Postbiotics/pure_ingredients_postbiotics.json",
+  "baseline_numeric": false,
+  "public_price_status": "product_scope_blocked",
+  "observed_at_utc": "2026-12-07T04:54:56Z",
+  "price_observations": [],
+  "source_urls": [
+    "https://pureingredients.us/product/bifida-ferment-filtrate-powder/",
+    "https://pureingredients.us/",
+    "https://pureingredients.us/terms-of-service/",
+    "https://pureingredients.us/robots.txt"
+  ],
+  "identity_notes": "Held Pure Ingredients powder listing is preserved. The exact URL currently returns Bifida Ferment Filtrate Liquid / clear-to-amber liquid or concentrated ferment preparation, parent SKU PI-RM-0030, for cosmetic formulation. Pure Ingredients and terms operator Pure Ingredients US are merchant-name variants, not separate increments. Neither matches a frozen numeric-priced candidate name among the 35 true rows. No legal-supplier identity verification was performed.",
+  "next_missing_field": "Confirmation of a purchasable powder grade/SKU matching the held attribution; then an exact price tied to its pack/variant, explicit currency, and stock state.",
+  "counting_caution": "No qualifying increment claimed. Frozen has_numeric_price_indication remains false for this ID and the 35/975 baseline is unchanged. The current liquid-grade dollar range is unallocated to packs and cannot be assigned to the held powder. Four pack options or merchant aliases are not four suppliers; fourteen is an arithmetic target, not a preverified cohort.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/pure/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/pure/packet.json",
+  "source_excerpt_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/pure/source_excerpt.md",
+  "rejected_unallocated_display": {
+    "observed_at_utc": "2026-12-07T04:54:56Z",
+    "source_url": "https://pureingredients.us/product/bifida-ferment-filtrate-powder/",
+    "displayed_product": "Bifida Ferment Filtrate – Skin Barrier Support & Soothing Ferment Active",
+    "displayed_form": "Bifida Ferment Filtrate Liquid; clear to amber liquid or concentrated ferment preparation depending on grade",
+    "displayed_range": "$44.95–$184.95",
+    "currency": null,
+    "currency_support": "Dollar symbol only; no explicit currency evidence observed. US domain, merchant name and shipping geography are not a currency declaration.",
+    "listed_pack_options": ["10 g", "20 g", "50 g", "100 g"],
+    "parent_sku": "PI-RM-0030",
+    "variant_sku": null,
+    "stock_state": "Not stated in returned product text; delivery estimate is not stock evidence",
+    "rejection_reason": "Held powder versus current liquid-grade conflict; range not mapped to exact packs; explicit currency absent. Not accepted as verified price_observations."
+  },
+  "access": {
+    "searches_used": 1,
+    "merchant_content_pages_opened": 3,
+    "robots_observed_at_utc": "2026-12-07T04:54:47Z",
+    "homepage_observed_at_utc": "2026-12-07T04:54:53Z",
+    "terms_observed_at_utc": "2026-12-07T04:55:03Z",
+    "blocker": "Terms prohibit unauthorized data collection and restrict service copying. Further automated HTML/feed/variant collection stopped after terms observation. No bypass attempted.",
+    "transactional_actions": "None. No shared browser, login, contact, submitted form, cart action or purchase. Generic cart-success text in returned HTML was not an action by this investigation."
+  },
+  "frozen_inputs": {
+    "candidates": "/home/ubuntu/pcsdbx-current/data/reviews/2026-12-05-capture-efficiency/candidate_pricing_overlap.csv",
+    "dossier": "/home/ubuntu/pcsdbx-current/docs/research/research_microbiome_pilot_2026-12-04.md",
+    "held_listing_last_validated": "2025-12-10",
+    "selected_frozen_pricing_flags": {
+      "has_price_related_content": false,
+      "has_qualitative_price_content": false,
+      "has_numeric_currency_text": false,
+      "has_numeric_price_indication": false,
+      "has_structured_numeric_price_examples": false,
+      "has_any_price_indication": false,
+      "has_top_level_pricing_tier": false
+    },
+    "alias_comparison": "Reviewed all 35 frozen has_numeric_price_indication=True candidate names. No matching Pure Ingredients / Pure Ingredients US name; Simply Ingredients was not treated as an alias. Name comparison alone is not proof of legal distinctness."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "retrieval": {
+    "robots_url": "https://sempreviva-cosmetics.com/robots.txt",
+    "robots_observed_at_utc": "2026-12-07T04:55:22.855439+00:00",
+    "robots_status": 200,
+    "allowed_by_robots": true,
+    "url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+    "observed_at_utc": "2026-12-07T04:55:25.852416+00:00",
+    "status": 200,
+    "final_url": "https://sempreviva-cosmetics.com/product/bioecolia/"
+  },
+  "jsonld": [
+    {
+      "@context": "https://schema.org/",
+      "@graph": [
+        {
+          "@context": "https://schema.org/",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "name": "Home",
+                "@id": "https://sempreviva-cosmetics.com/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "name": "eSales",
+                "@id": "https://sempreviva-cosmetics.com/product-category/esales-en/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "name": "Ingredients",
+                "@id": "https://sempreviva-cosmetics.com/product-category/esales-en/ingredients-en/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "name": "Bioecolia",
+                "@id": "https://sempreviva-cosmetics.com/product/bioecolia/"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "Product",
+          "@id": "https://sempreviva-cosmetics.com/product/bioecolia/#product",
+          "name": "Bioecolia",
+          "url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+          "description": "Bioecolia® is a renowned prebiotic that preserves our body ecosystem by maintaining the microbiota balance. It strengthens the microbiological barrier of the skin and reinforces our body natural defenses\r\n\r\nAPPLICATIONS: Care products for all healthy skin types, especially for sensitive or even atopic-prone skin, baby and young children care, acne-prone skin care, toiletries / hygiene and hair care products.",
+          "image": "https://sempreviva-cosmetics.com/wp-content/uploads/2021/10/bioecolia1_72.jpg",
+          "sku": 15975,
+          "offers": [
+            {
+              "@type": "AggregateOffer",
+              "lowPrice": "6.00",
+              "highPrice": "21.00",
+              "offerCount": 3,
+              "priceValidUntil": "2027-12-31",
+              "availability": "https://schema.org/InStock",
+              "url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+              "seller": {
+                "@type": "Organization",
+                "name": "",
+                "url": "https://sempreviva-cosmetics.com"
+              },
+              "priceCurrency": "EUR"
+            }
+          ],
+          "brand": [
+            {
+              "@type": "Brand",
+              "name": "Solabia"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "attributes": {
+        "attribute_pa_net-weight": "10g-en"
+      },
+      "display_price": 6,
+      "sku": "svc-cosm319010",
+      "variation_id": 19132,
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "backorders_allowed": false,
+      "price_html": "<span class=\"price\"><span class=\"woocs_price_code\" data-currency=\"\" data-redraw-id=\"6b163c3cc7a52\"  data-product-id=\"19132\" data-price-currency=\"EUR\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&euro;</span>&nbsp;6,00</bdi></span></span></span>"
+    },
+    {
+      "attributes": {
+        "attribute_pa_net-weight": "40g-en"
+      },
+      "display_price": 21,
+      "sku": "svc-cosm319040",
+      "variation_id": 47067,
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "backorders_allowed": false,
+      "price_html": "<span class=\"price\"><span class=\"woocs_price_code\" data-currency=\"\" data-redraw-id=\"6b163c3cc9389\"  data-product-id=\"47067\" data-price-currency=\"EUR\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&euro;</span>&nbsp;21,00</bdi></span></span></span>"
+    },
+    {
+      "attributes": {
+        "attribute_pa_net-weight": "20g-en"
+      },
+      "display_price": 11,
+      "sku": "svc-cosm319020",
+      "variation_id": 18489,
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "backorders_allowed": false,
+      "price_html": "<span class=\"price\"><span class=\"woocs_price_code\" data-currency=\"\" data-redraw-id=\"6b163c3cca8dc\"  data-product-id=\"18489\" data-price-currency=\"EUR\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&euro;</span>&nbsp;11,00</bdi></span></span></span>"
+    }
+  ],
+  "ui_conflict": "Initial unselected page shows SKU N/A and Join Waitlist; embedded variant data supplies SKUs and is_in_stock true. Generic waitlist prompt is not treated as proof of variant stock-out."
+}

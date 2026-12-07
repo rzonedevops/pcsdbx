@@ -1,0 +1,27 @@
+{
+  "requested_url": "https://www.wholesalesuppliesplus.com/products/ginseng-extract-water-soluble.aspx",
+  "final_url": "https://www.wholesalesuppliesplus.com/products/ginseng-extract-water-soluble.aspx",
+  "request_started_at_utc": "2026-12-07T04:54:53.096526+00:00",
+  "observed_at_utc": "2026-12-07T04:54:54.630635+00:00",
+  "status": 429,
+  "redirects": [],
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 04:54:54 GMT",
+    "Content-Type": "text/plain",
+    "Content-Length": "18",
+    "Connection": "keep-alive",
+    "retry-after": "60",
+    "X-Download-Options": "noopen",
+    "X-XSS-Protection": "1; mode=block",
+    "X-Content-Type-Options": "nosniff",
+    "x-dc": "gcp-us-east1",
+    "x-request-id": "10109d32-3f27-44f6-bed2-cfe8a9c3a479-1796619294",
+    "Server": "cloudflare",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5TgzUv8%2FSGWb928fSdOde4BENCOQi3wKYPB4C%2FsCzGQhCYcwVrEzvRK6NGdi1CXfYMmDM1Bvhht5gbyucAxjiT6EA7K%2FxRK5x1VqHR3yMEox8o5yvHI34T8WD8iK1IeMyKsAVEgcexOPTrae6KWJ\"}]}",
+    "CF-RAY": "a660ef5dc87ff28c-GRU"
+  }
+}

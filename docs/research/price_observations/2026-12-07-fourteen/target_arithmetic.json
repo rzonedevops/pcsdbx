@@ -1,0 +1,9 @@
+{
+  "baseline_numeric_candidates": 35,
+  "fixed_denominator": 975,
+  "minimum_for_5_percent": 49,
+  "additional_required": 14,
+  "percent_at_49": 5.0256410256410255,
+  "percent_at_48": 4.923076923076923,
+  "scope": "Frozen candidate-ID screen, not deduplicated legal entities; new sidecars do not automatically change the metric."
+}

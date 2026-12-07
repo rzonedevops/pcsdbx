@@ -1,0 +1,86 @@
+{
+  "slug": "formulator-shop",
+  "name": "The Formulator Shop",
+  "candidate_id": "supplier_84407bfd132832fe5226e835a611840173230118c100dc611aef31c173b073a2",
+  "target_product": "Tranexamic acid",
+  "category": "Raw_Materials/Tranexamic_Acid",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Tranexamic_Acid/formulator_shop_tranexamic_acid.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:55:03.241958+00:00",
+  "price_observations": [
+    {
+      "amount": "7.74",
+      "currency": "USD",
+      "pack": "30g",
+      "sku_variant": "size=30g; variation_id=2548; merchant SKU empty",
+      "availability": "In stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "11.61",
+      "currency": "USD",
+      "pack": "50g",
+      "sku_variant": "size=50g; variation_id=2549; merchant SKU empty",
+      "availability": "In stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "21.07",
+      "currency": "USD",
+      "pack": "100g",
+      "sku_variant": "size=100g; variation_id=2550; merchant SKU empty",
+      "availability": "In stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "49.45",
+      "currency": "USD",
+      "pack": "250g",
+      "sku_variant": "size=250g; variation_id=11385; merchant SKU empty",
+      "availability": "In stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "90.30",
+      "currency": "USD",
+      "pack": "500g",
+      "sku_variant": "size=500g; variation_id=11386; merchant SKU empty",
+      "availability": "In stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "165.12",
+      "currency": "USD",
+      "pack": "1kg",
+      "sku_variant": "size=1kg; variation_id=11387; merchant SKU empty",
+      "availability": "Only 5 left in stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    },
+    {
+      "amount": "477.30",
+      "currency": "USD",
+      "pack": "3kg",
+      "sku_variant": "size=3kg; variation_id=242015; merchant SKU empty",
+      "availability": "Only 2 left in stock",
+      "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+      "currency_support": "Same HTTP response explicitly sets woocs_current_currency.name=USD, active switcher data-currency=USD, and body currency-usd; not inferred from $. Default currency and JSON-LD use NGN; inconsistent unassigned NGN 12.50 sale specification is excluded."
+    }
+  ],
+  "source_urls": [
+    "https://theformulatorshop.com/product/tranexamic-acid/",
+    "https://theformulatorshop.com/terms-conditions/",
+    "https://theformulatorshop.com/robots.txt"
+  ],
+  "identity_notes": "Held merchant The Formulator Shop at theformulatorshop.com matches page seller and terms operator; terms also use Formulator Shop. Neither name matches the 35 frozen numeric-priced candidate names. Similar Formulator Sample Shop/FSS frozen rows are not established aliases and are not merged. Merchant/legal identity is not independently verified. Preserve held 2025-12-10 validation/source attribution and public SKU conflict: visible N/A, empty variation SKU, JSON-LD sku 2064 versus parent HTML product_id 2064.",
+  "next_missing_field": "Authoritative merchant SKU/grade identifier linked to the observed size variants; reconcile inconsistent unassigned NGN sale-price metadata before structured-offer import. MOQ and destination terms remain unestablished.",
+  "counting_caution": "Frozen baseline remains false for this selected ID and 35/975 is unchanged. Seven pack variants are one merchant candidate, not seven supplier increments. No automatic legal-supplier verification or numerical gain; reviewer must resolve distinctness and metadata conflicts. Terms prohibit scraping: further merchant access stopped after policy observation.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/formulator-shop/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/formulator-shop/packet.json"
+}

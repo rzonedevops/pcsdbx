@@ -1,0 +1,62 @@
+{
+  "slug": "dauphine",
+  "name": "Dauphine Organics",
+  "candidate_id": "supplier_c600ab42a8e4be9165830d78087f0654f2dea58373dbd05c1378877935c5517b",
+  "target_product": "NatCera / vegan ceramide complex",
+  "category": "Raw_Materials/Barrier_Repair_Actives",
+  "source_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/primary-source-excerpt.md",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:54:53Z",
+  "price_observations": [
+    {
+      "amount": "18.50–535.00 (product-wide displayed range only; no price-to-pack mapping)",
+      "currency": "USD",
+      "currency_support": "Primary-page extraction explicitly says: Price range: $18.50 through $535.00 USD. Currency is not inferred from the dollar sign.",
+      "pack": null,
+      "sku_variant": null,
+      "availability": "Stock update: * Subscribe to express interest in a restock. Restock-interest wording only; no confirmed variant stock or replenishment date.",
+      "source_url": "https://dauphineorganics.com/shop/ceramide-complex-vegan/",
+      "observed_at_utc": "2026-12-07T04:54:53Z"
+    }
+  ],
+  "source_urls": [
+    "https://dauphineorganics.com/shop/ceramide-complex-vegan/",
+    "https://dauphineorganics.com/robots.txt"
+  ],
+  "identity_notes": "Primary extraction identifies NatCera™ Advanced Ceramide Complex (V), Dauphine Organics, and cosmetic-formulation use. No visible Dauphine/DAUPHINEorganics/NatCera alias match among the 35 frozen priced names. Two additional frozen nonnumeric rows already represent Dauphine Organics and NatCera (V): supplier_21ba26d6ea471cdc85e7f5a07035e4fb3de3f578b1ac7397d19735b7269eec23 and supplier_c4804aa174ae0b3127c8d96c7bfaf7308f9cfcb10a119d378566ce30db015103. Do not count them as distinct new suppliers. Raw-listing conflicting MOQ, lead-time, pricing-tier and geography assertions remain untouched and unverified. COA #7502 is a document reference, not a verified SKU. No legal-supplier, efficacy or certificate verification.",
+  "next_missing_field": "Exact numeric price mapped to a named pack/SKU variant, with current variant stock. Only a product-wide USD range and six unpriced size options were returned; direct HTTP variant inspection was blocked by 403.",
+  "counting_caution": "Frozen selected-ID numeric remains false and the 35/975 baseline is unchanged. Product-wide range endpoints are not pack prices. Same-merchant/product frozen duplicates must be reconciled before any distinct-supplier increment; this observation does not automatically move the count toward 49/975. Fourteen is an arithmetic target, not a preverified supplier list.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/packet.json",
+  "held_listing_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Barrier_Repair_Actives/dauphine_organics_natcera.json",
+  "listed_pack_options_without_prices": [
+    "0.33oz (10g)",
+    "1.06oz (30g)",
+    "2oz (57g)",
+    "3.38oz (100g)",
+    "8oz (227g)",
+    "16oz (454g)"
+  ],
+  "moq": null,
+  "lead_time": null,
+  "access_blocker": {
+    "source_url": "https://dauphineorganics.com/shop/ceramide-complex-vegan/",
+    "observed_at_utc": "2026-12-07T04:55:04.766779+00:00",
+    "http_status": 403,
+    "action": "Stopped direct HTTP inspection; no bypass or alternate endpoint used.",
+    "response_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/product-source.html",
+    "metadata_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/product-source-metadata.json"
+  },
+  "evidence_paths": [
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/primary-source-excerpt.md",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/frozen-context.json",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/product-source.html",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/product-source.txt",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/dauphine/product-source-metadata.json"
+  ],
+  "freshness_caveat": "Observation time is the successful extraction return time, not a page publication/update time. Origin freshness headers were unavailable for that extraction. The later direct 403 response is not price evidence.",
+  "search_count": 2,
+  "contacts_or_quotes_requested": false,
+  "repository_modified": false
+}

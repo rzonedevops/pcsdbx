@@ -1,0 +1,10 @@
+{
+  "url": "https://www.trulux.com/terms-conditions",
+  "final_url": "https://www.trulux.com/terms-conditions",
+  "request_started_at_utc": "2026-12-07T04:55:17.886095+00:00",
+  "observed_at_utc": "2026-12-07T04:55:20.774670+00:00",
+  "http_status": 200
+}
+
+Selected factual price basis: the Payment section explicitly states AUD and applicable Australian GST inclusion. Payment methods says quoted ex-works, excluding shipping/transport. A separate Manufacturing terms section says quotations exclude GST; this is not silently reconciled.
+Access/reuse limitation: copyright terms restrict commercial copying/use without written consent. No further public retrieval performed after noting this. Full site copies removed; retained only short factual research extracts.

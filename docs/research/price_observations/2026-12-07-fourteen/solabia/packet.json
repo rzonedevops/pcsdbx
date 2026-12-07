@@ -1,0 +1,104 @@
+{
+  "slug": "solabia",
+  "name": "Solabia Group",
+  "candidate_id": "supplier_a33bc7db1337b4cb8bfe8c5b13d0f72de66c3d46b1fbcae1519ddc0262922260",
+  "target_product": "BioEcolia",
+  "category": "Raw_Materials/Prebiotics",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Prebiotics/solabia_bioecolia.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:55:25.852416Z",
+  "price_observations": [
+    {
+      "amount": "9.99",
+      "currency": "USD",
+      "pack": "10 g",
+      "sku_variant": "IngredientOS merchant SKU J90295; 10 g trial",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "19.99",
+      "currency": "USD",
+      "pack": "30 g",
+      "sku_variant": "IngredientOS merchant SKU J90295; 30 g pack",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "49.99",
+      "currency": "USD",
+      "pack": "100 g",
+      "sku_variant": "IngredientOS merchant SKU J90295; 100 g pack",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "89.99",
+      "currency": "USD",
+      "pack": "250 g",
+      "sku_variant": "IngredientOS merchant SKU J90295; 250 g pack",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "149.99",
+      "currency": "USD",
+      "pack": "500 g",
+      "sku_variant": "IngredientOS merchant SKU J90295; 500 g pack",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "249.99",
+      "currency": "USD",
+      "pack": "1 kg",
+      "sku_variant": "IngredientOS merchant SKU J90295; 1 kg pack",
+      "availability": "Product-level JSON-LD InStock; this pack button aria-disabled=false; pack-specific stock quantity not stated. Observed 2026-12-07T04:55:19.621992Z.",
+      "source_url": "https://www.ingredient-os.com/product/bioecolia",
+      "currency_support": "Product Offer JSON-LD explicitly priceCurrency=USD; same-page size buttons map each exact pack price. Not inferred from dollar sign."
+    },
+    {
+      "amount": "6.00",
+      "currency": "EUR",
+      "pack": "10 g",
+      "sku_variant": "Sempreviva merchant SKU svc-cosm319010; variation_id 19132",
+      "availability": "Embedded exact variant is_in_stock=true, is_purchasable=true, backorders_allowed=false; unselected UI also displays Join Waitlist and SKU N/A. Observed 2026-12-07T04:55:25.852416Z. Physical stock not tested.",
+      "source_url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+      "currency_support": "Exact variant price_html explicitly data-price-currency=EUR; product AggregateOffer also priceCurrency=EUR."
+    },
+    {
+      "amount": "11.00",
+      "currency": "EUR",
+      "pack": "20 g",
+      "sku_variant": "Sempreviva merchant SKU svc-cosm319020; variation_id 18489",
+      "availability": "Embedded exact variant is_in_stock=true, is_purchasable=true, backorders_allowed=false; unselected UI also displays Join Waitlist and SKU N/A. Observed 2026-12-07T04:55:25.852416Z. Physical stock not tested.",
+      "source_url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+      "currency_support": "Exact variant price_html explicitly data-price-currency=EUR; product AggregateOffer also priceCurrency=EUR."
+    },
+    {
+      "amount": "21.00",
+      "currency": "EUR",
+      "pack": "40 g",
+      "sku_variant": "Sempreviva merchant SKU svc-cosm319040; variation_id 47067",
+      "availability": "Embedded exact variant is_in_stock=true, is_purchasable=true, backorders_allowed=false; unselected UI also displays Join Waitlist and SKU N/A. Observed 2026-12-07T04:55:25.852416Z. Physical stock not tested.",
+      "source_url": "https://sempreviva-cosmetics.com/product/bioecolia/",
+      "currency_support": "Exact variant price_html explicitly data-price-currency=EUR; product AggregateOffer also priceCurrency=EUR."
+    }
+  ],
+  "source_urls": [
+    "https://www.solabia.com/cosmetics/product/bioecolia/",
+    "https://www.ingredient-os.com/product/bioecolia",
+    "https://sempreviva-cosmetics.com/product/bioecolia/"
+  ],
+  "identity_notes": "Official Solabia page confirms Bioecolia Alpha glucan-oligosaccharide for cosmetic applications but supplies no price. Merchant prose and Sempreviva brand attribute the material to Solabia; IngredientOS JSON-LD brand instead says IngredientOS, a preserved attribution conflict. Merchant SKUs are not Solabia sales SKUs. No normalized exact-name overlap of Solabia / Solabia Group, IngredientOS / Ingredient OS, Sempreviva / Natural Cosmetics Sempreviva Chem, or Trulux with the 35 frozen numeric-priced names. Frozen unpriced Solabia Group Peptides ID supplier_24e0e22388362162545ec6cc03f25c691ef145f4faac7daf9913ed4c475a23e0 and Solabia Actives ID supplier_9df2bc50406e919ca8e6de3d3f95d20c2f4f3cc8e9886baac0beea2ca1d23fda are potential same-supplier category copies. Held Trulux regional/US distribution claims remain unverified. Sempreviva embedded in-stock variants coexist with generic waitlist UI.",
+  "next_missing_field": "Reviewed seller-to-candidate attribution linking these merchant offers to the selected Solabia supplier ID for counting, or an explicit direct Solabia offer with numeric price/currency, pack and sales SKU. Distributor authorization and legal seller identity not verified.",
+  "counting_caution": "Frozen numeric remains false and 35/975 baseline is unchanged. These are observed third-party merchant offers for one Solabia trade product, not direct manufacturer pricing, new supplier records, or automatic increments. Solabia category copies and multiple packs/merchants must not be counted as additional Solabia suppliers. A 10 g trial is not MOQ; shipping thresholds/fees and price ranges were not substituted for material pack prices.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/solabia/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/solabia/packet.json"
+}

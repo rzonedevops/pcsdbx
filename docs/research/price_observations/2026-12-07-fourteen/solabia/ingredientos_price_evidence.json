@@ -1,0 +1,246 @@
+{
+  "retrieval": {
+    "robots_url": "https://www.ingredient-os.com/robots.txt",
+    "robots_observed_at_utc": "2026-12-07T04:55:14.821331+00:00",
+    "robots_status": 200,
+    "allowed_by_robots": true,
+    "url": "https://www.ingredient-os.com/product/bioecolia",
+    "observed_at_utc": "2026-12-07T04:55:19.621992+00:00",
+    "status": 200,
+    "final_url": "https://www.ingredient-os.com/product/bioecolia"
+  },
+  "jsonld": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "BIOECOLIA",
+        "sku": "J90295",
+        "mpn": "J90295",
+        "brand": {
+          "@type": "Brand",
+          "name": "IngredientOS"
+        },
+        "image": [
+          "https://www.ingredient-os.com/product-images/j90295/j90295-hero-v2-1200w.webp"
+        ],
+        "description": "Buy BIOECOLIA, a Solabia prebiotic powder (alpha-glucan oligosaccharide) for microbiome-balancing skin, scalp and baby care at 0.5 to 5%. 10 g trial from $9.99.",
+        "category": "Cosmetic Active Ingredient",
+        "url": "https://www.ingredient-os.com/product/bioecolia",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Intended Use",
+            "value": "Cosmetic ingredient"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "INCI",
+            "value": "Alpha-Glucan Oligosaccharide"
+          }
+        ],
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "9.99",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.ingredient-os.com/product/bioecolia",
+          "itemCondition": "https://schema.org/NewCondition",
+          "shippingDetails": [
+            {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": "5.95",
+                "currency": "USD"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "US",
+                "addressRegion": "FL"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 2,
+                  "maxValue": 4,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": "6.95",
+                "currency": "USD"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "US",
+                "addressRegion": [
+                  "AL",
+                  "AK",
+                  "AZ",
+                  "AR",
+                  "CA",
+                  "CO",
+                  "CT",
+                  "DE",
+                  "DC",
+                  "GA",
+                  "HI",
+                  "ID",
+                  "IL",
+                  "IN",
+                  "IA",
+                  "KS",
+                  "KY",
+                  "LA",
+                  "ME",
+                  "MD",
+                  "MA",
+                  "MI",
+                  "MN",
+                  "MS",
+                  "MO",
+                  "MT",
+                  "NE",
+                  "NV",
+                  "NH",
+                  "NJ",
+                  "NM",
+                  "NY",
+                  "NC",
+                  "ND",
+                  "OH",
+                  "OK",
+                  "OR",
+                  "PA",
+                  "RI",
+                  "SC",
+                  "SD",
+                  "TN",
+                  "TX",
+                  "UT",
+                  "VT",
+                  "VA",
+                  "WA",
+                  "WV",
+                  "WI",
+                  "WY"
+                ]
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 3,
+                  "maxValue": 7,
+                  "unitCode": "DAY"
+                }
+              }
+            }
+          ],
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "US",
+            "returnPolicyCountry": "US",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": 14,
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+            "restockingFee": 0,
+            "refundType": "https://schema.org/FullRefund",
+            "itemCondition": "https://schema.org/NewCondition",
+            "merchantReturnLink": "https://www.ingredient-os.com/returns"
+          }
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the INCI of BIOECOLIA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alpha-Glucan Oligosaccharide, from Solabia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What use level is recommended?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About 0.5 to 5%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is BIOECOLIA heat sensitive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is stable, but add it as good practice. Follow the supplier TDS for the processing temperature."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "name": "Home > Shop > Actives > BIOECOLIA",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.ingredient-os.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Shop",
+            "item": "https://www.ingredient-os.com/shop"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Actives",
+            "item": "https://www.ingredient-os.com/shop/actives"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "BIOECOLIA",
+            "item": "https://www.ingredient-os.com/product/bioecolia"
+          }
+        ]
+      }
+    ]
+  ],
+  "purchase_area_text": "Actives · SKU J90295 BIOECOLIA $9.99 10 g · $1.00/g BIOECOLIA is a prebiotic cosmetic active from Solabia. Its INCI is Alpha-Glucan Oligosaccharide, made by enzymatic synthesis from natural sugars, sucrose and maltose. Read more View ingredients (INCI) Choose a size Sizes in grams. Price per gram uses this pack price. 10 g Selected $9.99 $1.00/g 30 g $19.99 $0.67/g 100 g $49.99 $0.50/g 250 g $89.99 $0.36/g 500 g $149.99 $0.30/g 1 kg $249.99 $0.25/g − + Add to Cart Standard US shipping for orders under $35.00 before tax: $5.95 in Florida, $6.95 in other US states. Worldwide shipping to 200+ countries. Live rates at checkout. Free shipping applies to US orders only; duties are paid by the recipient. Shipping details · Over 10 lb? Request a quote · Telegram Bulk / wholesale quote Ships from Florida CoA available Usually ships in 1–2 business days Free US shipping on $ 35 + + Free US shipping on orders over $35.00",
+  "pack_button_html": [
+    "<button aria-checked=\"true\" aria-disabled=\"false\" class=\"az-pack is-selected\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">10 g</span><span class=\"az-pack-selected\">Selected</span><span class=\"az-pack-price\">$9.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$1.00/g</span></span></button>",
+    "<button aria-checked=\"false\" aria-disabled=\"false\" class=\"az-pack\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">30 g</span><span class=\"az-pack-price\">$19.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$0.67/g</span></span></button>",
+    "<button aria-checked=\"false\" aria-disabled=\"false\" class=\"az-pack\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">100 g</span><span class=\"az-pack-price\">$49.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$0.50/g</span></span></button>",
+    "<button aria-checked=\"false\" aria-disabled=\"false\" class=\"az-pack\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">250 g</span><span class=\"az-pack-price\">$89.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$0.36/g</span></span></button>",
+    "<button aria-checked=\"false\" aria-disabled=\"false\" class=\"az-pack\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">500 g</span><span class=\"az-pack-price\">$149.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$0.30/g</span></span></button>",
+    "<button aria-checked=\"false\" aria-disabled=\"false\" class=\"az-pack\" role=\"radio\" type=\"button\"><span class=\"az-pack-name\">1 kg</span><span class=\"az-pack-price\">$249.99</span><span class=\"az-pack-meta\"><span class=\"az-pack-unit\">$0.25/g</span></span></button>"
+  ],
+  "cosmetic_scope_text": "Cosmetic raw material for professional formulation. Not sold as a finished product."
+}

@@ -1,0 +1,103 @@
+{
+  "source_url": "https://theformulatorshop.com/product/tranexamic-acid/",
+  "observed_at_utc": "2026-12-07T04:55:03.241958+00:00",
+  "completed_at_utc": "2026-12-07T04:55:06.203438+00:00",
+  "http_status": 200,
+  "title": "Tranexamic acid – The Formulator Shop",
+  "scope_excerpt": "Our products are for cosmetic, personal care formulations and are meant for external use only.",
+  "inci": "Tranexamic acid",
+  "parent_product_id": 2064,
+  "visible_sku": "N/A",
+  "exact_current_variations": [
+    {
+      "attribute_size": "30g",
+      "display_price": "7.74",
+      "variation_id": 2548,
+      "sku": "",
+      "availability": "In stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "50g",
+      "display_price": "11.61",
+      "variation_id": 2549,
+      "sku": "",
+      "availability": "In stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "100g",
+      "display_price": "21.07",
+      "variation_id": 2550,
+      "sku": "",
+      "availability": "In stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "250g",
+      "display_price": "49.45",
+      "variation_id": 11385,
+      "sku": "",
+      "availability": "In stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "500g",
+      "display_price": "90.30",
+      "variation_id": 11386,
+      "sku": "",
+      "availability": "In stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "1kg",
+      "display_price": "165.12",
+      "variation_id": 11387,
+      "sku": "",
+      "availability": "Only 5 left in stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    },
+    {
+      "attribute_size": "3kg",
+      "display_price": "477.30",
+      "variation_id": 242015,
+      "sku": "",
+      "availability": "Only 2 left in stock",
+      "is_in_stock": true,
+      "is_purchasable": true,
+      "tax_label": "Inc VAT"
+    }
+  ],
+  "currency_evidence": {
+    "woocs_current_currency_name": "USD",
+    "woocs_default_currency_name": "NGN",
+    "active_switcher_data_currency": "USD",
+    "body_class": "currency-usd"
+  },
+  "conflicting_json_ld_fields": {
+    "sku": 2064,
+    "AggregateOffer": {
+      "lowPrice": "9675.00",
+      "highPrice": "596625.00",
+      "priceCurrency": "NGN",
+      "offerCount": 7
+    },
+    "unassigned_sale_price": {
+      "price": "12.50",
+      "priceCurrency": "NGN"
+    }
+  },
+  "interpretation": "Displayed exact variant prices retained as USD; NGN aggregate and inconsistent unassigned sale specification are not imported as additional pack offers. Minimal factual excerpt only; no further requests after terms prohibited scraping."
+}

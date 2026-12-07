@@ -1,0 +1,22 @@
+{
+  "slug": "greentech",
+  "name": "Greentech",
+  "candidate_id": "supplier_312684cbd16006a68b58e5c5445d64a6fdc4c0ccf5593cae6d281cb7957a5022",
+  "target_product": "BIOTILYS",
+  "category": "Raw_Materials/Postbiotics",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Postbiotics/greentech_biophytex.json",
+  "baseline_numeric": false,
+  "public_price_status": "no_public_numeric_found",
+  "observed_at_utc": "2026-12-07T04:55:18Z",
+  "price_observations": [],
+  "source_urls": [
+    "https://www.greentech.fr/en/biotilys-2/",
+    "https://www.knowde.com/stores/greentech/products/biotilys",
+    "https://greentechbrasil.com/en/produto/fitobioativo-biotilys"
+  ],
+  "identity_notes": "Primary sources identify BIOTILYS as a Greentech cosmetic ingredient from Lactobacillus pentosus fermentation. Held JSON and frozen CSV are labeled Greentech - Biophytex; none of the opened sources proves Biophytex equals BIOTILYS. Supplier-family crosswalk stays pending and raw listing remains unchanged. Preserve the 4 December dossier's Greentech-not-Givaudan attribution warning; it does not resolve the held Biophytex mapping. No legal-supplier verification performed.",
+  "next_missing_field": "Exact numeric material price plus explicit currency for an identified BIOTILYS commercial SKU/variant and pack; stock remains unknown. Documentary Biophytex-to-BIOTILYS crosswalk is separately required before attributing any future offer to this frozen candidate.",
+  "counting_caution": "Frozen selected ID remains numeric=false; baseline remains 35/975. No Greentech, Greentech SA/USA/Brasil, Greentech Biotechnologies USA Inc., Biotilys, Biophytex or Knowde name match was found among the 35 priced candidate names; this is not legal-entity resolution. Knowde and regional/product copies are not extra suppliers. No public numeric offer or count increment established. The requested 14 is arithmetic, not a preverified supplier list. Knowde kg order input is neither pack nor MOQ; no quote requested.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/greentech/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/greentech/packet.json"
+}
