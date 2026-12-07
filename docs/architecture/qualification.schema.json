@@ -1,0 +1,1195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pcsdbx:qualification:1.0.0",
+  "title": "PCSDBX qualified pilot records 1.0.0",
+  "description": "Proposed structured records, not proof that qualification/review/relational gates are implemented. Objects are closed. Unknowns are null. Qualified objects require approved scoped review and verified evidence via a separate semantic gate. No actual qualified records are supplied.",
+  "$defs": {
+    "Review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "decision": {
+          "enum": [
+            "approved",
+            "rejected"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "reviewer_id",
+        "reviewed_at",
+        "decision",
+        "scope",
+        "rationale"
+      ]
+    },
+    "Evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "source_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_path": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_kind": {
+          "enum": [
+            "manufacturer_page",
+            "tds",
+            "sds",
+            "coa",
+            "quote",
+            "certificate",
+            "authorization",
+            "study",
+            "registry"
+          ]
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "source_url",
+        "source_path",
+        "sha256",
+        "locator",
+        "observed_at",
+        "published_at",
+        "source_kind",
+        "evidence_status",
+        "review"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "anyOf": [
+            {
+              "properties": {
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            },
+            {
+              "properties": {
+                "source_path": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "Quantity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+        },
+        "unit": {
+          "const": "kg"
+        }
+      },
+      "required": [
+        "value",
+        "unit"
+      ]
+    },
+    "Ingredient": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inci_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cas_numbers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]{2,7}-[0-9]{2}-[0-9]$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "evidence_ids",
+        "evidence_status",
+        "review",
+        "inci_name",
+        "cas_numbers",
+        "functions"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "CompositionEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ingredient_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "weight_percent_min": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "weight_percent_max": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "ingredient_id",
+        "weight_percent_min",
+        "weight_percent_max"
+      ]
+    },
+    "TechnicalConstraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "use_percent_min": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "use_percent_max": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ph_min": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ph_max": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_process_temperature_c": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "storage_conditions": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shelf_life_months": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "incompatibilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "use_percent_min",
+        "use_percent_max",
+        "ph_min",
+        "ph_max",
+        "max_process_temperature_c",
+        "storage_conditions",
+        "shelf_life_months",
+        "incompatibilities",
+        "evidence_ids"
+      ]
+    },
+    "Product": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "manufacturer_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "trade_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sku": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "grade": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ingredient_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "composition": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CompositionEntry"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "technical_constraints": {
+          "$ref": "#/$defs/TechnicalConstraints"
+        },
+        "tds_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sds_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coa_evidence_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "evidence_ids",
+        "evidence_status",
+        "review",
+        "manufacturer_id",
+        "trade_name",
+        "sku",
+        "grade",
+        "ingredient_ids",
+        "composition",
+        "technical_constraints",
+        "tds_evidence_id",
+        "sds_evidence_id",
+        "coa_evidence_id"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SupplyRoute": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "seller_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "manufacturer_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "product_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "role": {
+          "enum": [
+            "manufacturer",
+            "authorized_distributor",
+            "reseller"
+          ]
+        },
+        "origin_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+        },
+        "destination_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+        },
+        "territory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorization_evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "evidence_ids",
+        "evidence_status",
+        "review",
+        "seller_id",
+        "manufacturer_id",
+        "product_id",
+        "role",
+        "origin_country",
+        "destination_country",
+        "territory",
+        "authorization_evidence_ids"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "PriceTier": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minimum_quantity": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "unit_price": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+        },
+        "price_unit": {
+          "const": "kg"
+        }
+      },
+      "required": [
+        "minimum_quantity",
+        "unit_price",
+        "price_unit"
+      ]
+    },
+    "LeadTime": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minimum": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "basis": {
+          "enum": [
+            "calendar_days",
+            "business_days"
+          ]
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum",
+        "basis"
+      ]
+    },
+    "Offer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supplier_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "product_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "supply_route_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "ingredient_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Must also pass ISO 4217 membership check; never implied by a dollar sign."
+        },
+        "price_tiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PriceTier"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "moq": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pack_size": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Quantity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lead_time_days": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LeadTime"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "incoterm": {
+          "anyOf": [
+            {
+              "enum": [
+                "EXW",
+                "FCA",
+                "CPT",
+                "CIP",
+                "DAP",
+                "DPU",
+                "DDP",
+                "FAS",
+                "FOB",
+                "CFR",
+                "CIF"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "named_place": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+        },
+        "destination_country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+        },
+        "tax_terms": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "freight_terms": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "valid_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "valid_until": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "evidence_ids",
+        "evidence_status",
+        "review",
+        "supplier_id",
+        "product_id",
+        "supply_route_id",
+        "ingredient_ids",
+        "currency",
+        "price_tiers",
+        "moq",
+        "pack_size",
+        "lead_time_days",
+        "incoterm",
+        "named_place",
+        "origin_country",
+        "destination_country",
+        "tax_terms",
+        "freight_terms",
+        "valid_from",
+        "valid_until"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Certificate": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence_status": {
+          "type": "string",
+          "enum": [
+            "asserted",
+            "unverified",
+            "verified",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Review"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "holder_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+        },
+        "product_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "site": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scheme": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "certificate_number": {
+          "type": "string",
+          "minLength": 1
+        },
+        "valid_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "valid_until": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "certification_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "Machine certification identifier used by required_certifications; scheme is the human-readable name."
+        }
+      },
+      "required": [
+        "id",
+        "evidence_ids",
+        "evidence_status",
+        "review",
+        "holder_id",
+        "product_ids",
+        "site",
+        "scheme",
+        "issuer",
+        "certificate_number",
+        "valid_from",
+        "valid_until",
+        "scope",
+        "certification_id"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidence_status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "evidence_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "review": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Review"
+                  },
+                  {
+                    "properties": {
+                      "decision": {
+                        "const": "approved"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Ingredient"
+    },
+    {
+      "$ref": "#/$defs/Product"
+    },
+    {
+      "$ref": "#/$defs/SupplyRoute"
+    },
+    {
+      "$ref": "#/$defs/Offer"
+    },
+    {
+      "$ref": "#/$defs/Certificate"
+    },
+    {
+      "$ref": "#/$defs/Evidence"
+    }
+  ]
+}

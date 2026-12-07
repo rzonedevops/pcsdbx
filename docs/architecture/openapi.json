@@ -1,0 +1,5357 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "PCSDBX SKIN-TWIN read-only pilot",
+    "version": "1.0.0",
+    "description": "Local reference contract, not deployed production. Legacy records remain discovery assertions. Future Qualified* schemas describe proposed reviewed records; current generated qualification arrays are empty. Production gateway, relational/evidence qualification, SKIN-TWIN adapter and comparison engine remain required work."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8765",
+      "description": "Loopback reference only, not a public service."
+    }
+  ],
+  "security": [
+    {
+      "PilotBearer": []
+    }
+  ],
+  "paths": {
+    "/pilot/v1/categories": {
+      "get": {
+        "operationId": "list_categories",
+        "summary": "Read categories records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/categoriesCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/suppliers": {
+      "get": {
+        "operationId": "list_suppliers",
+        "summary": "Read suppliers records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/suppliersCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/listings": {
+      "get": {
+        "operationId": "list_listings",
+        "summary": "Read listings records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/listingsCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/ingredients": {
+      "get": {
+        "operationId": "list_ingredients",
+        "summary": "Read ingredients records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ingredientsCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/products": {
+      "get": {
+        "operationId": "list_products",
+        "summary": "Read products records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/productsCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/offers": {
+      "get": {
+        "operationId": "list_offers",
+        "summary": "Read offers records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          },
+          {
+            "name": "as_of",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "Defaults to current UTC date. Omit -> no-store and no conditional ETag; explicit date required for stable multi-page queries."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/offersCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/certificates": {
+      "get": {
+        "operationId": "list_certificates",
+        "summary": "Read certificates records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/certificatesCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/evidence": {
+      "get": {
+        "operationId": "list_evidence",
+        "summary": "Read evidence records",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": "Exact preserved status; unverified records never bypass the offers eligibility filter."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/evidenceCollectionEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Authenticated validated conditional read, no body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/suppliers/{id}": {
+      "get": {
+        "operationId": "get_suppliers",
+        "x-read-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/suppliersDetailEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown route or entity.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/listings/{id}": {
+      "get": {
+        "operationId": "get_listings",
+        "x-read-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/listingsDetailEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown route or entity.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/evidence/{id}": {
+      "get": {
+        "operationId": "get_evidence",
+        "x-read-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/evidenceDetailEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown route or entity.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/dataset": {
+      "get": {
+        "operationId": "read_dataset",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatasetEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/quality": {
+      "get": {
+        "operationId": "read_quality",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QualityEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/search": {
+      "get": {
+        "operationId": "read_search",
+        "x-read-only": true,
+        "x-reject-unknown-query-parameters": true,
+        "responses": {
+          "200": {
+            "description": "Successful immutable snapshot read; no factual verification is implied.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted SHA-256 of dataset_version; omitted for offers/search without explicit as_of."
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Request-ID": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SearchEnvelope"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "No body."
+          },
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Cursor belongs to another snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 25,
+              "minimum": 1,
+              "maximum": 100
+            },
+            "description": ""
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            },
+            "description": "Opaque snapshot-bound offset; retain the same route, filters and explicit as_of across pages. Not signed/query-bound."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f]*$"
+            },
+            "description": "Case-insensitive literal substring over JSON fields; empty means no restriction."
+          },
+          {
+            "name": "category_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "supplier_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "evidence_status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            },
+            "description": ""
+          },
+          {
+            "name": "as_of",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "Offer date; implicit date disables conditional caching."
+          }
+        ]
+      }
+    },
+    "/healthz": {
+      "get": {
+        "operationId": "healthz",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Minimal liveness only.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "status": {
+                      "const": "ok"
+                    }
+                  },
+                  "required": [
+                    "status"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pilot/v1/recommendations/query": {
+      "post": {
+        "operationId": "query_recommendation_read_only",
+        "summary": "Non-mutating evidence diagnostic, NOT an optimizer",
+        "description": "Current catalog always returns422 INSUFFICIENT_EVIDENCE. Synthetic presence-complete fixtures return501 RECOMMENDATION_ENGINE_NOT_IMPLEMENTED. No200 result, procurement or clinical advice, DB writes or remote I/O.",
+        "x-read-only": true,
+        "x-max-body-bytes": 65536,
+        "x-reject-unknown-query-parameters": true,
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecommendationQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "400": {
+            "description": "Invalid request or malformed JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Bearer authentication failed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Method is not permitted; no mutation routes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Body exceeds 65,536 bytes.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Content-Type must be application/json.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid values/cursor/query, or insufficient evidence.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Sanitized internal failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "501": {
+            "description": "Evidence-presence preflight passed, but no recommendation engine is implemented.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "PilotBearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Required PCARE_PILOT_TOKEN. Reference only; production scoped credentials/gateway pending."
+      }
+    },
+    "schemas": {
+      "Projectionsha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "Projectionnullable_sha256": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/Projectionsha256"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "Projectionid": {
+        "type": "string",
+        "pattern": "^(supplier|category|listing|claim|evidence|ingredient|product|offer|certificate|document)_[0-9a-f]{64}$"
+      },
+      "Projectionnullable_id": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "Projectionids": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "$ref": "#/components/schemas/Projectionid"
+        }
+      },
+      "Projectionstrings": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "Projectionstatus": {
+        "type": "string",
+        "enum": [
+          "asserted",
+          "unverified"
+        ]
+      },
+      "Projectionnullable_string": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "Projectionnullable_size": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "Projectioncounts": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "Projectiondiagnostics": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "code",
+            "field",
+            "message"
+          ],
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            },
+            "message": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "Projectionsupplier": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "display_name",
+          "aliases",
+          "website_hosts",
+          "listing_ids",
+          "identity_status",
+          "identity_basis",
+          "asserted_role_tags",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "display_name": {
+            "$ref": "#/components/schemas/Projectionnullable_string"
+          },
+          "aliases": {
+            "$ref": "#/components/schemas/Projectionstrings"
+          },
+          "website_hosts": {
+            "$ref": "#/components/schemas/Projectionstrings"
+          },
+          "listing_ids": {
+            "$ref": "#/components/schemas/Projectionids"
+          },
+          "identity_status": {
+            "const": "candidate"
+          },
+          "identity_basis": {
+            "enum": [
+              "asserted_name_and_host_set",
+              "isolated_unnamed_source"
+            ]
+          },
+          "asserted_role_tags": {
+            "$ref": "#/components/schemas/Projectionstrings"
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          }
+        }
+      },
+      "Projectioncategory": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "path",
+          "listing_ids",
+          "source_page_references",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "path": {
+            "type": "string"
+          },
+          "listing_ids": {
+            "$ref": "#/components/schemas/Projectionids"
+          },
+          "source_page_references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "evidence_id",
+                "field",
+                "source_payload",
+                "evidence_status"
+              ],
+              "properties": {
+                "evidence_id": {
+                  "$ref": "#/components/schemas/Projectionid"
+                },
+                "field": {
+                  "type": "string"
+                },
+                "source_payload": {
+                  "type": "object"
+                },
+                "evidence_status": {
+                  "$ref": "#/components/schemas/Projectionstatus"
+                }
+              }
+            }
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          }
+        }
+      },
+      "Projectionlisting": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "supplier_id",
+          "category_id",
+          "source_path",
+          "source_sha256",
+          "source_payload",
+          "source_bytes_base64",
+          "decimal_value_paths",
+          "evidence_ids",
+          "validation_status",
+          "diagnostics",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "supplier_id": {
+            "$ref": "#/components/schemas/Projectionnullable_id"
+          },
+          "category_id": {
+            "$ref": "#/components/schemas/Projectionnullable_id"
+          },
+          "source_path": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "$ref": "#/components/schemas/Projectionnullable_sha256"
+          },
+          "source_payload": {},
+          "source_bytes_base64": {
+            "$ref": "#/components/schemas/Projectionnullable_string"
+          },
+          "decimal_value_paths": {
+            "$ref": "#/components/schemas/Projectionstrings"
+          },
+          "evidence_ids": {
+            "$ref": "#/components/schemas/Projectionids"
+          },
+          "validation_status": {
+            "enum": [
+              "valid",
+              "invalid"
+            ]
+          },
+          "diagnostics": {
+            "$ref": "#/components/schemas/Projectiondiagnostics"
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          }
+        }
+      },
+      "Projectionclaim": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "listing_id",
+          "supplier_id",
+          "field",
+          "value",
+          "known_schema_field",
+          "evidence_ids",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "listing_id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "supplier_id": {
+            "$ref": "#/components/schemas/Projectionnullable_id"
+          },
+          "field": {
+            "type": "string"
+          },
+          "value": {},
+          "known_schema_field": {
+            "type": "boolean"
+          },
+          "evidence_ids": {
+            "$ref": "#/components/schemas/Projectionids"
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          }
+        }
+      },
+      "Projectionevidence": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_path",
+          "source_sha256",
+          "kind",
+          "evidence_status",
+          "verification_scope"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "source_path": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "$ref": "#/components/schemas/Projectionnullable_sha256"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          },
+          "verification_scope": {
+            "const": "repository_bytes_only"
+          }
+        }
+      },
+      "Projectiondocument": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_path",
+          "source_sha256",
+          "size_bytes",
+          "kind",
+          "evidence_id",
+          "evidence_status",
+          "source_status"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "source_path": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "$ref": "#/components/schemas/Projectionnullable_sha256"
+          },
+          "size_bytes": {
+            "$ref": "#/components/schemas/Projectionnullable_size"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "evidence_id": {
+            "$ref": "#/components/schemas/Projectionid"
+          },
+          "evidence_status": {
+            "$ref": "#/components/schemas/Projectionstatus"
+          },
+          "source_status": {
+            "enum": [
+              "retained",
+              "missing"
+            ]
+          }
+        }
+      },
+      "QualifiedReview": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "reviewer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "decision": {
+            "enum": [
+              "approved",
+              "rejected"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "reviewer_id",
+          "reviewed_at",
+          "decision",
+          "scope",
+          "rationale"
+        ]
+      },
+      "QualifiedEvidence": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_path": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "published_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_kind": {
+            "enum": [
+              "manufacturer_page",
+              "tds",
+              "sds",
+              "coa",
+              "quote",
+              "certificate",
+              "authorization",
+              "study",
+              "registry"
+            ]
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "source_url",
+          "source_path",
+          "sha256",
+          "locator",
+          "observed_at",
+          "published_at",
+          "source_kind",
+          "evidence_status",
+          "review"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "anyOf": [
+              {
+                "properties": {
+                  "source_url": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "source_path": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "QualifiedQuantity": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "value": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+          },
+          "unit": {
+            "const": "kg"
+          }
+        },
+        "required": [
+          "value",
+          "unit"
+        ]
+      },
+      "QualifiedIngredient": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "inci_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cas_numbers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9]{2,7}-[0-9]{2}-[0-9]$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "functions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "inci_name",
+          "cas_numbers",
+          "functions"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "QualifiedCompositionEntry": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ingredient_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "weight_percent_min": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "weight_percent_max": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "ingredient_id",
+          "weight_percent_min",
+          "weight_percent_max"
+        ]
+      },
+      "QualifiedTechnicalConstraints": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "use_percent_min": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "use_percent_max": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ph_min": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ph_max": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "max_process_temperature_c": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "storage_conditions": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "shelf_life_months": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "incompatibilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "use_percent_min",
+          "use_percent_max",
+          "ph_min",
+          "ph_max",
+          "max_process_temperature_c",
+          "storage_conditions",
+          "shelf_life_months",
+          "incompatibilities",
+          "evidence_ids"
+        ]
+      },
+      "QualifiedProduct": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "manufacturer_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "trade_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sku": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "grade": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ingredient_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "composition": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QualifiedCompositionEntry"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "technical_constraints": {
+            "$ref": "#/components/schemas/QualifiedTechnicalConstraints"
+          },
+          "tds_evidence_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sds_evidence_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "coa_evidence_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "manufacturer_id",
+          "trade_name",
+          "sku",
+          "grade",
+          "ingredient_ids",
+          "composition",
+          "technical_constraints",
+          "tds_evidence_id",
+          "sds_evidence_id",
+          "coa_evidence_id"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "QualifiedSupplyRoute": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "seller_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "manufacturer_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "product_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "role": {
+            "enum": [
+              "manufacturer",
+              "authorized_distributor",
+              "reseller"
+            ]
+          },
+          "origin_country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+          },
+          "destination_country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+          },
+          "territory": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authorization_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "seller_id",
+          "manufacturer_id",
+          "product_id",
+          "role",
+          "origin_country",
+          "destination_country",
+          "territory",
+          "authorization_evidence_ids"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "QualifiedPriceTier": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "minimum_quantity": {
+            "$ref": "#/components/schemas/QualifiedQuantity"
+          },
+          "unit_price": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+          },
+          "price_unit": {
+            "const": "kg"
+          }
+        },
+        "required": [
+          "minimum_quantity",
+          "unit_price",
+          "price_unit"
+        ]
+      },
+      "QualifiedLeadTime": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "minimum": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "maximum": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "basis": {
+            "enum": [
+              "calendar_days",
+              "business_days"
+            ]
+          }
+        },
+        "required": [
+          "minimum",
+          "maximum",
+          "basis"
+        ]
+      },
+      "QualifiedOffer": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "supplier_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "product_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "supply_route_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "ingredient_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$",
+            "description": "Must also pass ISO 4217 membership check; never implied by a dollar sign."
+          },
+          "price_tiers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QualifiedPriceTier"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "moq": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedQuantity"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "pack_size": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedQuantity"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lead_time_days": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedLeadTime"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "incoterm": {
+            "anyOf": [
+              {
+                "enum": [
+                  "EXW",
+                  "FCA",
+                  "CPT",
+                  "CIP",
+                  "DAP",
+                  "DPU",
+                  "DDP",
+                  "FAS",
+                  "FOB",
+                  "CFR",
+                  "CIF"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "named_place": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "origin_country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+          },
+          "destination_country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "description": "Must also pass ISO 3166-1 alpha-2 membership check."
+          },
+          "tax_terms": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "freight_terms": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "valid_from": {
+            "type": "string",
+            "format": "date"
+          },
+          "valid_until": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "supplier_id",
+          "product_id",
+          "supply_route_id",
+          "ingredient_ids",
+          "currency",
+          "price_tiers",
+          "moq",
+          "pack_size",
+          "lead_time_days",
+          "incoterm",
+          "named_place",
+          "origin_country",
+          "destination_country",
+          "tax_terms",
+          "freight_terms",
+          "valid_from",
+          "valid_until"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "QualifiedCertificate": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "holder_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "product_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "site": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scheme": {
+            "type": "string",
+            "minLength": 1
+          },
+          "issuer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certificate_number": {
+            "type": "string",
+            "minLength": 1
+          },
+          "valid_from": {
+            "type": "string",
+            "format": "date"
+          },
+          "valid_until": {
+            "type": "string",
+            "format": "date"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certification_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128,
+            "description": "Machine certification identifier used by required_certifications; scheme is the human-readable name."
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "holder_id",
+          "product_ids",
+          "site",
+          "scheme",
+          "issuer",
+          "certificate_number",
+          "valid_from",
+          "valid_until",
+          "scope",
+          "certification_id"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "Error": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "details": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "code",
+          "message",
+          "details"
+        ]
+      },
+      "ErrorEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "errors": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "errors"
+        ]
+      },
+      "DatasetEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "source_revision": {
+                "type": "string"
+              },
+              "collections": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "document_count": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "source_revision",
+              "collections",
+              "document_count"
+            ]
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "QualityEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "counts",
+              "field_gaps",
+              "diagnostic_counts",
+              "schema_failures",
+              "duplicate_name_candidates",
+              "duplicate_domain_candidates",
+              "taxonomy_conflicts",
+              "source_hash_root",
+              "manifest_validation"
+            ],
+            "properties": {
+              "counts": {
+                "$ref": "#/components/schemas/Projectioncounts"
+              },
+              "field_gaps": {
+                "$ref": "#/components/schemas/Projectioncounts"
+              },
+              "diagnostic_counts": {
+                "$ref": "#/components/schemas/Projectioncounts"
+              },
+              "schema_failures": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "listing_id",
+                    "source_path",
+                    "diagnostics"
+                  ],
+                  "properties": {
+                    "listing_id": {
+                      "$ref": "#/components/schemas/Projectionid"
+                    },
+                    "source_path": {
+                      "type": "string"
+                    },
+                    "diagnostics": {
+                      "$ref": "#/components/schemas/Projectiondiagnostics"
+                    }
+                  }
+                }
+              },
+              "duplicate_name_candidates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "normalized_name",
+                    "listing_ids"
+                  ],
+                  "properties": {
+                    "normalized_name": {
+                      "type": "string"
+                    },
+                    "listing_ids": {
+                      "$ref": "#/components/schemas/Projectionids"
+                    }
+                  }
+                }
+              },
+              "duplicate_domain_candidates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "website_host",
+                    "listing_ids"
+                  ],
+                  "properties": {
+                    "website_host": {
+                      "type": "string"
+                    },
+                    "listing_ids": {
+                      "$ref": "#/components/schemas/Projectionids"
+                    }
+                  }
+                }
+              },
+              "taxonomy_conflicts": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "source_hash_root": {
+                "$ref": "#/components/schemas/Projectionsha256"
+              },
+              "manifest_validation": {
+                "type": "object",
+                "required": [
+                  "first_party_sources_represented",
+                  "unrepresented_sources",
+                  "missing_sources",
+                  "excluded_generated_and_dependencies"
+                ],
+                "properties": {
+                  "first_party_sources_represented": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "unrepresented_sources": {
+                    "$ref": "#/components/schemas/Projectionstrings"
+                  },
+                  "missing_sources": {
+                    "$ref": "#/components/schemas/Projectionstrings"
+                  },
+                  "excluded_generated_and_dependencies": {
+                    "const": true
+                  }
+                }
+              }
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "suppliersCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Projectionsupplier"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "suppliersDetailEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "$ref": "#/components/schemas/Projectionsupplier"
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "categoriesCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Projectioncategory"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "listingsCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Projectionlisting"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "listingsDetailEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "$ref": "#/components/schemas/Projectionlisting"
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "evidenceCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Projectionevidence"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "evidenceDetailEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "$ref": "#/components/schemas/Projectionevidence"
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "productsCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QualifiedProduct"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "ingredientsCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DiscoveryIngredient"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "offersCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QualifiedOffer"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "certificatesCollectionEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QualifiedCertificate"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "SearchResult": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128,
+            "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+          },
+          "collection": {
+            "enum": [
+              "suppliers",
+              "categories",
+              "listings",
+              "claims",
+              "evidence",
+              "ingredients",
+              "products",
+              "offers",
+              "certificates"
+            ]
+          },
+          "record": {
+            "type": "object",
+            "description": "Exact projection or future qualified record, plus discovery-only annotations on ingredients. No ranking is implied."
+          }
+        },
+        "required": [
+          "id",
+          "collection",
+          "record"
+        ]
+      },
+      "SearchEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SearchResult"
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "limit": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 100
+              },
+              "next_cursor": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "limit",
+              "next_cursor"
+            ]
+          }
+        },
+        "required": [
+          "schema_version",
+          "dataset_version",
+          "request_id",
+          "data",
+          "page"
+        ]
+      },
+      "RecommendationQuery": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ingredient_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 100,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            }
+          },
+          "quantity": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?:0|[1-9][0-9]*)(?:\\.[0-9]+)?$",
+                "not": {
+                  "pattern": "^0(?:\\.0+)?$"
+                }
+              },
+              "unit": {
+                "const": "kg"
+              }
+            },
+            "required": [
+              "value",
+              "unit"
+            ]
+          },
+          "destination_country": {
+            "enum": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AT",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BE",
+              "BF",
+              "BG",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "CY",
+              "CZ",
+              "DE",
+              "DJ",
+              "DK",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EE",
+              "EG",
+              "EH",
+              "ER",
+              "ES",
+              "ET",
+              "FI",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "FR",
+              "GA",
+              "GB",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GR",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HR",
+              "HT",
+              "HU",
+              "ID",
+              "IE",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "IS",
+              "IT",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LI",
+              "LK",
+              "LR",
+              "LS",
+              "LT",
+              "LU",
+              "LV",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MT",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NL",
+              "NO",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PL",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PT",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RO",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SE",
+              "SG",
+              "SH",
+              "SI",
+              "SJ",
+              "SK",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TW",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ]
+          },
+          "currency": {
+            "enum": [
+              "AED",
+              "AFN",
+              "ALL",
+              "AMD",
+              "AOA",
+              "ARS",
+              "AUD",
+              "AWG",
+              "AZN",
+              "BAM",
+              "BBD",
+              "BDT",
+              "BGN",
+              "BHD",
+              "BIF",
+              "BMD",
+              "BND",
+              "BOB",
+              "BOV",
+              "BRL",
+              "BSD",
+              "BTN",
+              "BWP",
+              "BYN",
+              "BZD",
+              "CAD",
+              "CDF",
+              "CHE",
+              "CHF",
+              "CHW",
+              "CLF",
+              "CLP",
+              "CNY",
+              "COP",
+              "COU",
+              "CRC",
+              "CUP",
+              "CVE",
+              "CZK",
+              "DJF",
+              "DKK",
+              "DOP",
+              "DZD",
+              "EGP",
+              "ERN",
+              "ETB",
+              "EUR",
+              "FJD",
+              "FKP",
+              "GBP",
+              "GEL",
+              "GHS",
+              "GIP",
+              "GMD",
+              "GNF",
+              "GTQ",
+              "GYD",
+              "HKD",
+              "HNL",
+              "HTG",
+              "HUF",
+              "IDR",
+              "ILS",
+              "INR",
+              "IQD",
+              "IRR",
+              "ISK",
+              "JMD",
+              "JOD",
+              "JPY",
+              "KES",
+              "KGS",
+              "KHR",
+              "KMF",
+              "KPW",
+              "KRW",
+              "KWD",
+              "KYD",
+              "KZT",
+              "LAK",
+              "LBP",
+              "LKR",
+              "LRD",
+              "LSL",
+              "LYD",
+              "MAD",
+              "MDL",
+              "MGA",
+              "MKD",
+              "MMK",
+              "MNT",
+              "MOP",
+              "MRU",
+              "MUR",
+              "MVR",
+              "MWK",
+              "MXN",
+              "MXV",
+              "MYR",
+              "MZN",
+              "NAD",
+              "NGN",
+              "NIO",
+              "NOK",
+              "NPR",
+              "NZD",
+              "OMR",
+              "PAB",
+              "PEN",
+              "PGK",
+              "PHP",
+              "PKR",
+              "PLN",
+              "PYG",
+              "QAR",
+              "RON",
+              "RSD",
+              "RUB",
+              "RWF",
+              "SAR",
+              "SBD",
+              "SCR",
+              "SDG",
+              "SEK",
+              "SGD",
+              "SHP",
+              "SLE",
+              "SOS",
+              "SRD",
+              "SSP",
+              "STN",
+              "SVC",
+              "SYP",
+              "SZL",
+              "THB",
+              "TJS",
+              "TMT",
+              "TND",
+              "TOP",
+              "TRY",
+              "TTD",
+              "TWD",
+              "TZS",
+              "UAH",
+              "UGX",
+              "USD",
+              "USN",
+              "UYI",
+              "UYU",
+              "UYW",
+              "UZS",
+              "VED",
+              "VES",
+              "VND",
+              "VUV",
+              "WST",
+              "XAF",
+              "XCD",
+              "XCG",
+              "XOF",
+              "XPF",
+              "YER",
+              "ZAR",
+              "ZMW",
+              "ZWG"
+            ]
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "required_certifications": {
+            "type": "array",
+            "maxItems": 25,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\s/\\u0000-\\u001f\\u007f]+$"
+            }
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+          },
+          "max_lead_time_days": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 36500
+          }
+        },
+        "required": [
+          "ingredient_ids",
+          "quantity",
+          "destination_country",
+          "currency",
+          "as_of",
+          "required_certifications"
+        ]
+      },
+      "DiscoveryIngredient": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_:-]{2,127}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "unverified",
+              "verified",
+              "rejected",
+              "superseded"
+            ]
+          },
+          "review": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QualifiedReview"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "inci_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cas_numbers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9]{2,7}-[0-9]{2}-[0-9]$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "functions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "discovery_only": {
+            "const": true
+          },
+          "suitability_assessed": {
+            "const": false
+          }
+        },
+        "required": [
+          "id",
+          "evidence_ids",
+          "evidence_status",
+          "review",
+          "inci_name",
+          "cas_numbers",
+          "functions",
+          "evidence",
+          "discovery_only",
+          "suitability_assessed"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_status": {
+                  "const": "verified"
+                }
+              },
+              "required": [
+                "evidence_status"
+              ]
+            },
+            "then": {
+              "properties": {
+                "review": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/QualifiedReview"
+                    },
+                    {
+                      "properties": {
+                        "decision": {
+                          "const": "approved"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+URL: https://skinandhairmanufacturinghub.com/robots.txt
+Observed at UTC: 2026-12-07T04:55:00Z
+Capture method: functions.fetch successful returned text; timestamp from tool return.
+
+User-agent: *
+Disallow: /wp-content/uploads/wc-logs/
+Disallow: /wp-content/uploads/woocommerce_transient_files/
+Disallow: /wp-content/uploads/woocommerce_uploads/
+Disallow: /*?add-to-cart=
+Disallow: /*?*add-to-cart=
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+Sitemap: http://skinandhairmanufacturinghub.com/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

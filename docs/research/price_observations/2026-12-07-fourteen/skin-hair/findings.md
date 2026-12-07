@@ -1,0 +1,23 @@
+# Skin and Hair Manufacturing Hub — Tranexamic Acid
+
+Public numeric material prices were captured from the held merchant’s exact product page on **7 December 2026 at 04:55:26.799035 UTC**. The public HTML embeds three WooCommerce variants: **GBP 25.92 for the option labelled 30g**, SKU `SHMH 013-30`, variation `816`; **GBP 40.80 for 50g**, SKU `SHMH 013-50`, variation `817`; and **GBP 76.80 for 100g**, SKU `SHMH 013-100`, variation `818`. All three report `is_in_stock: true`, `is_purchasable: true`, and `backorders_allowed: false`. This is publisher-reported stock, not a physical inventory check. Currency is supported explicitly by the same product’s JSON-LD `offers.priceCurrency: "GBP"`, as well as £ in each variant’s `price_html`; it is not inferred from a lone symbol. Parent product ID is `607`, parent SKU `SHMH 013`. [1]
+
+**Pack conflict remains unresolved.** The selectable options and variant `attribute_pa_weight` say 30g, 50g and 100g, but the same variant data’s `weight_html` says “30 kg”, “50 kg” and “100 kg”; the visible Additional information also includes “Weight 10 kg.” Prices above are mapped to the selectable gram-labelled options, not asserted as independently confirmed net masses. No per-kilogram normalization is made. The next missing field is merchant-confirmed net mass for each SKU, resolving this contradiction. Material MOQ and tax/destination/shipping-inclusive terms are not established; the form’s `min_qty: 1` is not treated as contractual MOQ. [1]
+
+The product is presented as an ingredient for formulation, with water-phase addition and percentage-use instructions, rather than a supplement or finished serum. These statements support the intended cosmetic-input context only; the listing’s clinical/efficacy claims and linked technical documents were not verified. The held listing’s original attribution to `high_value_actives_research_dec_9_2025.md`, dated validation `2025-12-10`, remains historical and unchanged. Shipping charges of £8.95/£4.95 and related-product price ranges—including Marine BlueVital C £7.50–£96.90—are not Tranexamic Acid prices and were excluded. [1]
+
+The merchant About page, observed at **04:55:43.970057 UTC**, identifies “SHMH” with Skin and Hair Manufacturing Hub and describes a UK formulation/contract-manufacturing company and Ingredients Shop. Its small-batch manufacturing minimum of 5kg is a service statement, not a Tranexamic Acid MOQ. A name-level comparison of Skin and Hair Manufacturing Hub, Skin & Hair Manufacturing Hub, SHMH and the merchant domain against all 35 frozen numeric-priced candidate names found no apparent alias match. This does not establish legal-entity independence or exclude undisclosed ownership/distributor relationships. [2]
+
+The selected frozen CSV row has `has_numeric_price_indication=False` and all other pricing flags False. **`baseline_numeric` remains false; the frozen 35/975 is unchanged.** This is one existing candidate with three product variants, not three new suppliers. Any distinct-candidate increment requires separate reviewer approval; 49/975 is a target, not an achieved result. The microbiome dossier was read as instructed; its Greentech/BIOTILYS attribution warning concerns a different product and has not been transferred or altered.
+
+One targeted search and three distinct primary URLs were used: robots, product and About. The product was read by text extraction and then an ordinary stateless GET to preserve its embedded public variant data. Robots did not disallow these paths. No login, shared browser, interaction, cart, form submission, contact or purchase was used, and no quote was requested. [3]
+
+## Saved evidence
+
+`product.html` is the returned HTML snapshot; `product-source.json` holds its URL, observation time, HTTP response metadata and SHA-256. `product-variants.json` preserves all returned variation fields, including contradictory weights. `product-excerpt.txt` includes the product JSON-LD and relevant visible text. `about.html`, `about-source.json` and `about-excerpt.txt` preserve alias context. `robots-excerpt.txt` preserves the returned policy. `frozen-check.json` records the selected row, priced names and local input hashes; `held-listing.json` preserves the original record. All are in the same folder as this report.
+
+## References
+
+[1]: https://skinandhairmanufacturinghub.com/product/tranexamic-acid/ "Tranexamic Acid primary product HTML, observed 7 December 2026 at 04:55:26.799035 UTC"
+[2]: https://skinandhairmanufacturinghub.com/about/ "Merchant About page and SHMH alias, observed 7 December 2026 at 04:55:43.970057 UTC"
+[3]: https://skinandhairmanufacturinghub.com/robots.txt "Merchant robots policy, returned 7 December 2026 at 04:55:00 UTC"

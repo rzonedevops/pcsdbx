@@ -1,0 +1,291 @@
+{
+  "selected_frozen_row": {
+    "supplier_id": "supplier_ba30e6a6294d198c31a3d3bb58204c55f1ef1516b881cc88949384e2d0044ffa",
+    "candidate_name": "BiomeCentric",
+    "domains": "Raw_Materials",
+    "category_paths": "Raw_Materials/Postbiotics;Raw_Materials/Probiotics_Ferments",
+    "listing_files": "2",
+    "has_price_related_content": "True",
+    "has_qualitative_price_content": "True",
+    "has_numeric_currency_text": "False",
+    "has_numeric_price_indication": "False",
+    "has_structured_numeric_price_examples": "False",
+    "has_any_price_indication": "True",
+    "has_top_level_pricing_tier": "True"
+  },
+  "held_listing": {
+    "schema_version": "1.0",
+    "listing_id": "biomecentric_australia",
+    "category_path": "Raw_Materials/Postbiotics",
+    "url": "https://www.biomecentric.com.au/",
+    "company_name": "BiomeCentric",
+    "status": "active",
+    "date_added": "2025-12-21",
+    "date_updated": "2025-12-21",
+    "address": "",
+    "country": "Australia",
+    "phone": "",
+    "email": "",
+    "website": "https://www.biomecentric.com.au",
+    "specializations": [
+      "Microbiome-centric health and beauty",
+      "End-to-end contract manufacturing",
+      "Microbiome-nurturing formulations",
+      "Custom product development",
+      "Australian biotechnology"
+    ],
+    "products": [
+      "Microbiome-friendly formulations",
+      "Custom postbiotic ingredients",
+      "Contract manufacturing services"
+    ],
+    "certifications": [],
+    "tags": [
+      "postbiotics",
+      "microbiome-centric",
+      "contract-manufacturing",
+      "australia-based",
+      "custom-formulation",
+      "biotechnology",
+      "health-beauty",
+      "microbiome-nurturing"
+    ],
+    "pricing_tier": "Premium",
+    "moq": "Custom project basis",
+    "lead_time": "Contact for project timelines",
+    "geographic_coverage": "Australia, Asia-Pacific, Global",
+    "metadata": {
+      "last_validated": "2025-12-21",
+      "validation_method": "manual",
+      "data_source": "research_microbiome_modulators_december_2025.md"
+    },
+    "notes": "BiomeCentric specializes in microbiome-centric health and beauty with end-to-end contract manufacturing services. Formulations designed to nurture the microbiome. Australian company with expertise in custom product development for microbiome-friendly products."
+  },
+  "input_paths_and_sha256": {
+    "held_listing": {
+      "path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Postbiotics/biomecentric_australia.json",
+      "sha256": "a87b914f3f005a8ebd6cc27235270c95505c0a2084308ceb6af802a4e4932511"
+    },
+    "frozen_candidates": {
+      "path": "/home/ubuntu/pcsdbx-current/data/reviews/2026-12-05-capture-efficiency/candidate_pricing_overlap.csv",
+      "sha256": "640e661ae82473a56c9d0b68dfb0e27d19b3e14f80b613080a007a26d6f2df5b"
+    },
+    "microbiome_dossier": {
+      "path": "/home/ubuntu/pcsdbx-current/docs/research/research_microbiome_pilot_2026-12-04.md",
+      "sha256": "5f2bb24fbc187d88d4ccdb079b09cf7f627dd21d0e8367cc763c35a44878bd55"
+    }
+  },
+  "frozen_numeric_positive_row_count": 35,
+  "supplied_frozen_baseline": "35/975",
+  "priced_candidate_names_checked": [
+    {
+      "supplier_id": "supplier_1492bb01f5f8b5d05cf90d7c7071b10b6f364661fbabed2c54a4872f1cbc37bb",
+      "candidate_name": "Huisong Pharm"
+    },
+    {
+      "supplier_id": "supplier_165b24a72f10602a5360ae36dfa31be8d20bf0f684b2704f6081e517ea04a05c",
+      "candidate_name": "Macsen Laboratories"
+    },
+    {
+      "supplier_id": "supplier_28236c0d82180163e0fb5581f4474914a2492aed64e307219c197d4338c01c01",
+      "candidate_name": "UV Light Technology Limited"
+    },
+    {
+      "supplier_id": "supplier_2e68a3d364fca9fb6d8eada041b895db610c38e4a0c71f0f62b757152a669541",
+      "candidate_name": "Making Cosmetics"
+    },
+    {
+      "supplier_id": "supplier_3589ce27852da5a6ffef9aa8509911eb7346e8159ee92b7dab70e5d8a8816386",
+      "candidate_name": "Nature In Bottle"
+    },
+    {
+      "supplier_id": "supplier_36e3ac285be19b6a842135be167dfabf0050d4c646cd0807eb9d34cce9d19e07",
+      "candidate_name": "Emery Oleochemicals"
+    },
+    {
+      "supplier_id": "supplier_3b2b2ccb6970a46f8dd0fb1cf1f82b422833a133ba9c9dcc2b786f402417540b",
+      "candidate_name": "Various Chinese Manufacturers (Alibaba/Made-in-China)"
+    },
+    {
+      "supplier_id": "supplier_3fe4eb165d20659785601c56c89aee19d6884ba324b4a96f915975deb072ffdd",
+      "candidate_name": "Lotion Crafter"
+    },
+    {
+      "supplier_id": "supplier_66ec408ed93702c3173976250d3c07e21a8081bf6812fb7824ac95aecdbe2447",
+      "candidate_name": "Croda International plc"
+    },
+    {
+      "supplier_id": "supplier_6a5f2ed01f95df568d1b2a60b4b011fd6520b7192dfbf8d653f482789f310a96",
+      "candidate_name": "New Directions Aromatics (NDA)"
+    },
+    {
+      "supplier_id": "supplier_79b45e0a2730f703cc3130b5cbc5804652fe3b388af431ec1037d2f333f23656",
+      "candidate_name": "Bulk Naturals Wholesale"
+    },
+    {
+      "supplier_id": "supplier_877b0d086a8198e77a41bf788d7ad04392dfa4c3506cd03154b24e5b75402ac9",
+      "candidate_name": "Corbion"
+    },
+    {
+      "supplier_id": "supplier_8b8c7ec436ad9cc9361f08323b2d790cda968e157a399b89cabe00c0de0642f5",
+      "candidate_name": "Tuttnauer USA Co. Ltd."
+    },
+    {
+      "supplier_id": "supplier_92b7835a395e77ad7ae6fcfe85e041d1c79d5decea131088c58af4517a6a12dc",
+      "candidate_name": "BASF Personal Care"
+    },
+    {
+      "supplier_id": "supplier_989c20846c5c3af8904ff20170ad84018bff0ef990cbdc647f18f409f90b28ea",
+      "candidate_name": "EABC Global"
+    },
+    {
+      "supplier_id": "supplier_9b518eb9f0232081cd7c29ae9289d2d2f8d8bb883988da2848dad87b2b8e594a",
+      "candidate_name": "BENCHMARK Scientific, Inc."
+    },
+    {
+      "supplier_id": "supplier_a034c6cad833612f0f3292b68fc8cf8ccda0ea4546f50cae4c7989aedd726974",
+      "candidate_name": "IFF (International Flavors & Fragrances)"
+    },
+    {
+      "supplier_id": "supplier_a8363176ad9d54cc43dc434a30ca2e3150d993cc12e8010383a4449442e64a52",
+      "candidate_name": "Bio-Botanica, Inc."
+    },
+    {
+      "supplier_id": "supplier_a8c5fdbfc73e503711c2eccc858af3a8c07b67477ff82b09bbd985bd8f21e1b9",
+      "candidate_name": "Sophix Natural"
+    },
+    {
+      "supplier_id": "supplier_ab1bf1e979b1df3c4824a37a8414bbb8400dfb877701571a14419d501edad861",
+      "candidate_name": "Simply Ingredients"
+    },
+    {
+      "supplier_id": "supplier_ad2a1deb96e288f20c846aa6e30fb382591f2d35b16577215cd2d43127d49613",
+      "candidate_name": "Alfa Chemistry Cosmetics"
+    },
+    {
+      "supplier_id": "supplier_af25b9427cb0e329bd5f8ada040dd693a6214d73915a962de6fce841526d2958",
+      "candidate_name": "Azeco Cosmeceuticals"
+    },
+    {
+      "supplier_id": "supplier_b2986fe181c547e7430e41ba39d42386095afd2b017e3e574c41afa5551521b5",
+      "candidate_name": "BASF SE"
+    },
+    {
+      "supplier_id": "supplier_bd7410079e248db4fb6df9e8418489a1e82385723a48afe96818e2a2ae735b2c",
+      "candidate_name": "Bulk Natural Oils"
+    },
+    {
+      "supplier_id": "supplier_c1a6236bdc550d80a20b32e4bbb9394c1e982215f85982a57d742b7213aaf4b0",
+      "candidate_name": "Acme-Hardesty"
+    },
+    {
+      "supplier_id": "supplier_c9332e7ad3a84cee730d68bfd0a33f351cf084942d5c1370a7d920c81b5e48c9",
+      "candidate_name": "Plamed"
+    },
+    {
+      "supplier_id": "supplier_cbf8a698ab42d3a44de96fa6e3f369f99767c25b7ecd7efc60cc02dd67202de0",
+      "candidate_name": "Weifang Ensign Industry Co., Ltd"
+    },
+    {
+      "supplier_id": "supplier_cd6c45027264fd6e5d5ac8256c284f90217f46fea81969837ef91065983f7ce3",
+      "candidate_name": "Azelaic Products"
+    },
+    {
+      "supplier_id": "supplier_dc94edada1a6298250b88128b8a15a26686a4ffdf8fde47f5937df82eb7a4fe3",
+      "candidate_name": "Universal Companies"
+    },
+    {
+      "supplier_id": "supplier_ee6a2b20a1c0f31fb3334520c28a4accb07d268e695f77ecbaba7fa7ff1d93cf",
+      "candidate_name": "Nammex (North American Medicinal Mushroom Extracts)"
+    },
+    {
+      "supplier_id": "supplier_eefcd2bfd72f9edb78848db10c04cee11afe3bc3b31e8b2685679f84eb5f2cc9",
+      "candidate_name": "Shay and Company"
+    },
+    {
+      "supplier_id": "supplier_f342d6b05856479eb33d2f0b485a302604bfd3690cdecad36acea3efdc79bc2f",
+      "candidate_name": "NutriPartners"
+    },
+    {
+      "supplier_id": "supplier_f68c2954d7d51bf4ef57c8a06a995db400dd46ec1bff38675e87c7c6e3c5efb0",
+      "candidate_name": "Chasing Machine"
+    },
+    {
+      "supplier_id": "supplier_f79a89aa691438c775ba984c68b04fb1f482246884e547a3ae161fc39a8f11a3",
+      "candidate_name": "DermaFactors"
+    },
+    {
+      "supplier_id": "supplier_fe182570cb1a1223bf0347059999c0dfc2ea8d8e89671a25cc82fcbdf61cd89e",
+      "candidate_name": "Herbal Creations"
+    }
+  ],
+  "alias_names_checked": [
+    "BiomeCentric",
+    "Biome Centric",
+    "xoBiome",
+    "XOBiome",
+    "evaBiome",
+    "eternaLift",
+    "envelop"
+  ],
+  "normalized_name_matches": [],
+  "biomecentric_related_frozen_rows": [
+    {
+      "supplier_id": "supplier_83ae878142b128363687ed15f8a5474b47415736dd6e2972094183534e00ffb9",
+      "candidate_name": "BiomeCentric",
+      "domains": "Raw_Materials",
+      "category_paths": "Raw_Materials/Prebiotics",
+      "listing_files": "1",
+      "has_price_related_content": "False",
+      "has_qualitative_price_content": "False",
+      "has_numeric_currency_text": "False",
+      "has_numeric_price_indication": "False",
+      "has_structured_numeric_price_examples": "False",
+      "has_any_price_indication": "False",
+      "has_top_level_pricing_tier": "False"
+    },
+    {
+      "supplier_id": "supplier_ba30e6a6294d198c31a3d3bb58204c55f1ef1516b881cc88949384e2d0044ffa",
+      "candidate_name": "BiomeCentric",
+      "domains": "Raw_Materials",
+      "category_paths": "Raw_Materials/Postbiotics;Raw_Materials/Probiotics_Ferments",
+      "listing_files": "2",
+      "has_price_related_content": "True",
+      "has_qualitative_price_content": "True",
+      "has_numeric_currency_text": "False",
+      "has_numeric_price_indication": "False",
+      "has_structured_numeric_price_examples": "False",
+      "has_any_price_indication": "True",
+      "has_top_level_pricing_tier": "True"
+    },
+    {
+      "supplier_id": "supplier_bad86d3150dc00a21230ef12ea86465e549e525ce37ab543f5aff633ae12fe8c",
+      "candidate_name": "BiomeCentric - Microbiome-Centric Health & Beauty",
+      "domains": "Raw_Materials",
+      "category_paths": "Raw_Materials/Actives",
+      "listing_files": "1",
+      "has_price_related_content": "False",
+      "has_qualitative_price_content": "False",
+      "has_numeric_currency_text": "False",
+      "has_numeric_price_indication": "False",
+      "has_structured_numeric_price_examples": "False",
+      "has_any_price_indication": "False",
+      "has_top_level_pricing_tier": "False"
+    },
+    {
+      "supplier_id": "supplier_c3e32f409081ffd344da32fa093e7e29300756bcc2943f1a906f4985a8c3ed93",
+      "candidate_name": "BiomeCentric - Microbiome-Centric Contract Manufacturing",
+      "domains": "Business_Services",
+      "category_paths": "Business_Services/Contract_Manufacturing",
+      "listing_files": "1",
+      "has_price_related_content": "True",
+      "has_qualitative_price_content": "False",
+      "has_numeric_currency_text": "False",
+      "has_numeric_price_indication": "False",
+      "has_structured_numeric_price_examples": "False",
+      "has_any_price_indication": "False",
+      "has_top_level_pricing_tier": "True"
+    }
+  ],
+  "scope_note": "Read-only frozen input analysis; no legal-entity equivalence verified and no repository, baseline or record edits."
+}

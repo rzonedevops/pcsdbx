@@ -1,0 +1,19 @@
+**Shoprythm publicly returned numeric alpha-arbutin material prices, but the ISO currency and purchasable variant details remain unresolved.** At **2026-12-07T04:54:48Z**, the held product URL returned a product-details table explicitly pairing **MRP (Rs) 1569 with 30G** and **MRP (Rs) 20860 with 1kg**. These are listed MRPs, not independently confirmed current selling prices. Currency is preserved as **unknown**, with the literal source notation “Rs”; India attribution alone is not substituted for explicit ISO currency evidence. [1]
+
+The page also displayed **Rs.652.00**, but the text extraction did not prove which selected pack it priced. It is retained as an unmapped observation, not assigned to 30g or any bulk pack. The nearby “58 % Rs.917.00” is ambiguous comparison/display text and is not treated as a separate offer. Seven size options appeared: 30g, 1KG, 2Kg, 5Kg, 10Kg, 25Kg and 50Kg. No SKU or variant identifier was captured. The extraction included “Only 75 items in stock” alongside “In stock,” “Out of stock” and “Back in stock”; these template messages do not establish reliable per-variant availability. Pack options are not MOQ commitments. [1]
+
+## Product and supplier identity
+
+The page calls this **MYOC Alpha Arbutin Powder**, a **cosmetic-grade raw material for formulators**, and says it should be formulated and diluted rather than applied directly. It is therefore presented as a cosmetic input, not merely an oral supplement. This records merchant statements, not independent grade, efficacy or certificate verification. The page says “packed by Salvia Cosmeceuticals in New Delhi” and names **Salvia Cosmeceuticals Private Limited** in a combined “Manufacturer / Packer / Importer” field. The held listing's manufacturer tag must not be upgraded to proven manufacturing status: the current page establishes a claimed packing relationship but does not isolate the manufacturer's legal role. Its breadcrumb links to an alternate `myoc-alpha-arbutin-powder` slug; no second supplier is inferred. [1]
+
+The frozen CSV has `has_numeric_price_indication=False` for `supplier_30f2c3841860817f99db8a945702b309223792dc1db0f6749cf5ae64fd87093d`. Name-normalized checks of Salvia, Salvia Cosmeceuticals, Salvia Cosmeceuticals Private Limited, Shoprythm, Shop Rythm, shoprythmindia and MYOC found **no matches among the 35 frozen numeric-priced candidate names**. This is a name-overlap check, not legal-supplier verification. The selected ID remains frozen **false**; baseline **35/975 is unchanged**. Shoprythm, MYOC and Salvia are not counted as separate increments. Local row, name comparison and input hashes are preserved in `frozen_input_evidence.json`.
+
+## Remaining commercial gap and access limit
+
+**Next missing field: an explicit ISO currency code for the quoted “Rs” amounts**, followed by an exact SKU/variant-to-pack current selling-price mapping and reliable variant stock state. Raw HTTP page and product-feed requests subsequently returned HTTP 429 with `Retry-After: 60`; attempts stopped without bypass or retry. The successful extracted source remains usable but does not fill those gaps. No quote was requested. One targeted search and the product/robots/feed sources were used; no browser, login, form, cart, contact or purchase action occurred. The returned excerpt and timestamp are preserved in `source_excerpt.md`; the later raw response snapshots are explicitly blocker evidence, not successful page/feed snapshots.
+
+A public numeric capture is not an automatic distinct-supplier gain and does not move the total toward 49/975 without review of currency, offer mapping and entity distinctness.
+
+## References
+
+[1]: https://www.shoprythm.com/products/alpha-arbutin-powder "Shoprythm Alpha Arbutin Powder product page, observed 7 December 2026 at 04:54:48 UTC"

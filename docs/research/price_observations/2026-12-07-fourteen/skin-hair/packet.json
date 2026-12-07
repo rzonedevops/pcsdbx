@@ -1,0 +1,50 @@
+{
+  "slug": "skin-hair",
+  "name": "Skin and Hair Manufacturing Hub",
+  "candidate_id": "supplier_8a85275124801b789e10238603ff4c299358154e939c73f50c7a06b8f2fc85c8",
+  "target_product": "Tranexamic acid",
+  "category": "Raw_Materials/Tranexamic_Acid",
+  "source_path": "listings/Raw_Materials/Tranexamic_Acid/skin_hair_manufacturing_hub_tranexamic_acid.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:55:26.799035Z",
+  "price_observations": [
+    {
+      "amount": "25.92",
+      "currency": "GBP",
+      "pack": "30g selectable label; conflicting weight_html says 30 kg; net mass unconfirmed",
+      "sku_variant": "SHMH 013-30; variation_id 816; parent product 607 / SKU SHMH 013",
+      "availability": "Public variant data: is_in_stock=true, is_purchasable=true, backorders_allowed=false; not independently inventory-verified",
+      "source_url": "https://skinandhairmanufacturinghub.com/product/tranexamic-acid/",
+      "currency_support": "Same product JSON-LD offers.priceCurrency explicitly GBP; variant price_html also shows £25.92"
+    },
+    {
+      "amount": "40.80",
+      "currency": "GBP",
+      "pack": "50g selectable label; conflicting weight_html says 50 kg; net mass unconfirmed",
+      "sku_variant": "SHMH 013-50; variation_id 817; parent product 607 / SKU SHMH 013",
+      "availability": "Public variant data: is_in_stock=true, is_purchasable=true, backorders_allowed=false; not independently inventory-verified",
+      "source_url": "https://skinandhairmanufacturinghub.com/product/tranexamic-acid/",
+      "currency_support": "Same product JSON-LD offers.priceCurrency explicitly GBP; variant price_html also shows £40.80"
+    },
+    {
+      "amount": "76.80",
+      "currency": "GBP",
+      "pack": "100g selectable label; conflicting weight_html says 100 kg; net mass unconfirmed",
+      "sku_variant": "SHMH 013-100; variation_id 818; parent product 607 / SKU SHMH 013",
+      "availability": "Public variant data: is_in_stock=true, is_purchasable=true, backorders_allowed=false; not independently inventory-verified",
+      "source_url": "https://skinandhairmanufacturinghub.com/product/tranexamic-acid/",
+      "currency_support": "Same product JSON-LD offers.priceCurrency explicitly GBP; variant price_html also shows £76.80"
+    }
+  ],
+  "source_urls": [
+    "https://skinandhairmanufacturinghub.com/product/tranexamic-acid/",
+    "https://skinandhairmanufacturinghub.com/about/",
+    "https://skinandhairmanufacturinghub.com/robots.txt"
+  ],
+  "identity_notes": "Exact held domain/product matched. Primary About page identifies SHMH as Skin and Hair Manufacturing Hub. Name-level comparison of full name, ampersand form, SHMH and domain against the 35 frozen numeric-priced names found no apparent alias match; legal supplier independence was not verified. Cosmetic formulation ingredient context is supported, not supplement-only. Preserve source conflict: gram selectable packs versus kilogram shipping-weight metadata and parent Weight 10 kg. Held historical efficacy claims and source attribution remain unchanged and unverified; unrelated dossier Greentech/BIOTILYS attribution is not reassigned.",
+  "next_missing_field": "Merchant-confirmed net pack mass for SHMH 013-30/50/100 resolving gram option labels versus kilogram weight metadata; material MOQ and tax/destination terms also not established.",
+  "counting_caution": "One existing candidate with three variants, not three supplier increments. Frozen numeric remains false and baseline 35/975 unchanged. No apparent priced-name alias is not proof of legal independence; reviewer approval is required before any distinct-candidate increment. Excluded shipping charges, related-product ranges and the About page's 5kg manufacturing-service minimum. No quote requested.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/skin-hair/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/skin-hair/packet.json"
+}

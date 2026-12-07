@@ -1,0 +1,70 @@
+{
+  "slug": "trulux",
+  "name": "Trulux",
+  "candidate_id": "supplier_61f306fea348f06eddd50c7febf5fff6472ff13bdd162090578658217a9b22be",
+  "target_product": "LIPLEX 22",
+  "category": "Raw_Materials/Barrier_Repair_Actives",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Barrier_Repair_Actives/trulux_liplex_22.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:55:09.434329Z",
+  "price_observations": [
+    {
+      "amount": "169.20",
+      "currency": "AUD",
+      "pack": "50 g",
+      "sku_variant": "RMTR-000978-00-19",
+      "availability": "Preorder; available to order, ships when the full order is ready. No on-hand stock or dispatch date established.",
+      "source_url": "https://www.trulux.com/products/liplex-22",
+      "currency_support": "Variant-specific unitPrice.currency = AUD in the public HTML received at 2026-12-07T04:55:09.434329Z; terms page independently states listed prices AUD. Not inferred from a dollar sign."
+    },
+    {
+      "amount": "288.60",
+      "currency": "AUD",
+      "pack": "100 g",
+      "sku_variant": "RMTR-000978-00-23",
+      "availability": "Preorder; available to order, ships when the full order is ready. No on-hand stock or dispatch date established.",
+      "source_url": "https://www.trulux.com/products/liplex-22",
+      "currency_support": "Variant-specific unitPrice.currency = AUD in the public HTML received at 2026-12-07T04:55:09.434329Z; terms page independently states listed prices AUD. Not inferred from a dollar sign."
+    },
+    {
+      "amount": "536.80",
+      "currency": "AUD",
+      "pack": "250 g",
+      "sku_variant": "RMTR-000978-00-37",
+      "availability": "Preorder; available to order, ships when the full order is ready. No on-hand stock or dispatch date established.",
+      "source_url": "https://www.trulux.com/products/liplex-22",
+      "currency_support": "Variant-specific unitPrice.currency = AUD in the public HTML received at 2026-12-07T04:55:09.434329Z; terms page independently states listed prices AUD. Not inferred from a dollar sign."
+    },
+    {
+      "amount": "863.80",
+      "currency": "AUD",
+      "pack": "500 g",
+      "sku_variant": "RMTR-000978-00-43",
+      "availability": "Preorder; available to order, ships when the full order is ready. No on-hand stock or dispatch date established.",
+      "source_url": "https://www.trulux.com/products/liplex-22",
+      "currency_support": "Variant-specific unitPrice.currency = AUD in the public HTML received at 2026-12-07T04:55:09.434329Z; terms page independently states listed prices AUD. Not inferred from a dollar sign."
+    },
+    {
+      "amount": "1389.90",
+      "currency": "AUD",
+      "pack": "1 kg",
+      "sku_variant": "RMTR-000978-00-45",
+      "availability": "Preorder; available to order, ships when the full order is ready. No on-hand stock or dispatch date established.",
+      "source_url": "https://www.trulux.com/products/liplex-22",
+      "currency_support": "Variant-specific unitPrice.currency = AUD in the public HTML received at 2026-12-07T04:55:09.434329Z; terms page independently states listed prices AUD. Not inferred from a dollar sign."
+    }
+  ],
+  "source_urls": [
+    "https://trulux.com/products/liplex-22/",
+    "https://www.trulux.com/products/liplex-22",
+    "https://www.trulux.com/terms-conditions",
+    "https://www.trulux.com/collections/raw-materials/active-ingredients/by-type/ceramides-and-lipids",
+    "https://trulux.com/robots.txt"
+  ],
+  "identity_notes": "Exact LIPLEX 22 name and base SKU RMTR-000978-00 confirmed; no substitution of a different L22 product. Held USA/North America attribution conflicts with current Trulux Pty Ltd Australian footer and remains unresolved, not overwritten. Earlier extraction identifies L22 only as similar/equivalent, not proof of Cargill ownership or identical supply. No legal supplier, efficacy or certificate verification. Full INCI currently on request.",
+  "next_missing_field": "Confirmed material MOQ/minimum pack count; variant minimum-order data is not configured. Dispatch/restock date and numeric lead time also unconfirmed. No numeric price/currency/pack/SKU gap remains for observed variants. Held 5–25 kg and 3–4 weeks are not fresh verified terms.",
+  "counting_caution": "Frozen selected numeric flag remains false and frozen 35/975 unchanged. No Trulux-named match among 35 frozen priced names, but existing Trulux ID supplier_94b573610293e9b8292b39941e304934d0dd8ee7c0265a90f406da79d5bdeb64 is a same-merchant/category-copy risk. Five variants are one capture, not five supplier increments; do not count both Trulux rows as distinct suppliers. Review identity/deduplication before any increment; no automatic legal-supplier validation or gain toward 49/975.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/trulux/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/trulux/packet.json"
+}

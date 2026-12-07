@@ -1,0 +1,1307 @@
+{
+  "measurement_schema_version": "1.0.0",
+  "reviewed_pr_commit": "468f62c0a68185f32963a117788ec6777f13a643",
+  "dataset_version": "1.0.0+sha256.4190509f6f2e6c4e4b32194593008a902e48765186ae192330bfc84be57aaf76",
+  "catalog_sha256": "c9be1f239f6c091aef3e0ce8e237ffd0326d1273996f9df742cd04719a3e8c71",
+  "definitions": {
+    "supplier": "PR244 candidate IDs, not verified unique legal entities; named-only alternatives shown",
+    "price_related_content": "nonempty leaf under an exact or malformed key containing pric or quote; includes qualitative descriptions, terms and contact-for-quote placeholders; not actual price availability",
+    "qualitative_price_content": "non-placeholder nonnumeric string under a price-related key; broad lexical indicator, not comparative price",
+    "numeric_currency_text": "currency sign/code plus numeric text anywhere in payload; manual source review required; no current-quote inference",
+    "numeric_price_indication": "manual review of numeric-currency matches; excludes BulkSupplements prebiotic free-shipping-over-$59 threshold; retains estimated/generic prices, equipment prices and service launch price; no freshness, authenticity, grade or destination validation",
+    "structured_numeric_price_examples": "numeric currency amount under top-level pricing_intelligence.price_examples; these two historical records still cite industry knowledge, not supplier-issued quotes",
+    "any_price_indication": "union of qualitative price content and manually screened numeric price indications; cannot be called quantitative pricing availability",
+    "schema_valid": "full authoritative source schema, NOT reviewed supplier or offer status",
+    "raw_material_scope": "source files physically under listings/Raw_Materials/",
+    "coverage": "category presence only; no unique INCI, product/grade, destination-availability or market-share numerator exists"
+  },
+  "all": {
+    "listing_files": 1449,
+    "parseable_files": 1444,
+    "supplier_candidates": 975,
+    "named_supplier_candidates": 968,
+    "unnamed_supplier_candidates": 7,
+    "has_price_related_content": {
+      "listing_files": 102,
+      "listing_percent": 7.0393,
+      "supplier_candidates": 94,
+      "supplier_percent": 9.641,
+      "named_supplier_candidates": 94,
+      "named_supplier_percent": 9.7107
+    },
+    "has_qualitative_price_content": {
+      "listing_files": 99,
+      "listing_percent": 6.8323,
+      "supplier_candidates": 93,
+      "supplier_percent": 9.5385,
+      "named_supplier_candidates": 93,
+      "named_supplier_percent": 9.6074
+    },
+    "has_numeric_currency_text": {
+      "listing_files": 37,
+      "listing_percent": 2.5535,
+      "supplier_candidates": 36,
+      "supplier_percent": 3.6923,
+      "named_supplier_candidates": 36,
+      "named_supplier_percent": 3.719
+    },
+    "has_numeric_price_indication": {
+      "listing_files": 36,
+      "listing_percent": 2.4845,
+      "supplier_candidates": 35,
+      "supplier_percent": 3.5897,
+      "named_supplier_candidates": 35,
+      "named_supplier_percent": 3.6157
+    },
+    "has_structured_numeric_price_examples": {
+      "listing_files": 2,
+      "listing_percent": 0.138,
+      "supplier_candidates": 2,
+      "supplier_percent": 0.2051,
+      "named_supplier_candidates": 2,
+      "named_supplier_percent": 0.2066
+    },
+    "has_any_price_indication": {
+      "listing_files": 133,
+      "listing_percent": 9.1787,
+      "supplier_candidates": 125,
+      "supplier_percent": 12.8205,
+      "named_supplier_candidates": 125,
+      "named_supplier_percent": 12.9132
+    },
+    "has_top_level_pricing_tier": {
+      "listing_files": 72,
+      "listing_percent": 4.9689,
+      "supplier_candidates": 66,
+      "supplier_percent": 6.7692,
+      "named_supplier_candidates": 66,
+      "named_supplier_percent": 6.8182
+    },
+    "has_product_highlights": {
+      "listing_files": 857,
+      "listing_percent": 59.1442,
+      "supplier_candidates": 646,
+      "supplier_percent": 66.2564,
+      "named_supplier_candidates": 646,
+      "named_supplier_percent": 66.7355
+    },
+    "has_products": {
+      "listing_files": 82,
+      "listing_percent": 5.6591,
+      "supplier_candidates": 76,
+      "supplier_percent": 7.7949,
+      "named_supplier_candidates": 76,
+      "named_supplier_percent": 7.8512
+    },
+    "schema_valid_files": 145,
+    "schema_valid_percent": 10.0069,
+    "quarantined_files": 1304,
+    "quarantined_percent": 89.9931,
+    "valid_files_with_named_candidate": 141,
+    "valid_files_with_top_level_product_highlights": 125,
+    "source_status_counts": {
+      "active": 1374,
+      "None": 68,
+      "archived": 7
+    }
+  },
+  "by_domain": {
+    "Business_Services": {
+      "listing_files": 123,
+      "parseable_files": 123,
+      "supplier_candidates": 116,
+      "named_supplier_candidates": 115,
+      "unnamed_supplier_candidates": 1,
+      "has_price_related_content": {
+        "listing_files": 3,
+        "listing_percent": 2.439,
+        "supplier_candidates": 3,
+        "supplier_percent": 2.5862,
+        "named_supplier_candidates": 3,
+        "named_supplier_percent": 2.6087
+      },
+      "has_qualitative_price_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_currency_text": {
+        "listing_files": 1,
+        "listing_percent": 0.813,
+        "supplier_candidates": 1,
+        "supplier_percent": 0.8621,
+        "named_supplier_candidates": 1,
+        "named_supplier_percent": 0.8696
+      },
+      "has_numeric_price_indication": {
+        "listing_files": 1,
+        "listing_percent": 0.813,
+        "supplier_candidates": 1,
+        "supplier_percent": 0.8621,
+        "named_supplier_candidates": 1,
+        "named_supplier_percent": 0.8696
+      },
+      "has_structured_numeric_price_examples": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_any_price_indication": {
+        "listing_files": 1,
+        "listing_percent": 0.813,
+        "supplier_candidates": 1,
+        "supplier_percent": 0.8621,
+        "named_supplier_candidates": 1,
+        "named_supplier_percent": 0.8696
+      },
+      "has_top_level_pricing_tier": {
+        "listing_files": 3,
+        "listing_percent": 2.439,
+        "supplier_candidates": 3,
+        "supplier_percent": 2.5862,
+        "named_supplier_candidates": 3,
+        "named_supplier_percent": 2.6087
+      },
+      "has_product_highlights": {
+        "listing_files": 68,
+        "listing_percent": 55.2846,
+        "supplier_candidates": 67,
+        "supplier_percent": 57.7586,
+        "named_supplier_candidates": 67,
+        "named_supplier_percent": 58.2609
+      },
+      "has_products": {
+        "listing_files": 3,
+        "listing_percent": 2.439,
+        "supplier_candidates": 3,
+        "supplier_percent": 2.5862,
+        "named_supplier_candidates": 3,
+        "named_supplier_percent": 2.6087
+      },
+      "schema_valid_files": 13,
+      "schema_valid_percent": 10.5691,
+      "quarantined_files": 110,
+      "quarantined_percent": 89.4309,
+      "valid_files_with_named_candidate": 12,
+      "valid_files_with_top_level_product_highlights": 8,
+      "source_status_counts": {
+        "active": 120,
+        "None": 3
+      }
+    },
+    "Equipment": {
+      "listing_files": 130,
+      "parseable_files": 130,
+      "supplier_candidates": 105,
+      "named_supplier_candidates": 104,
+      "unnamed_supplier_candidates": 1,
+      "has_price_related_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_qualitative_price_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_currency_text": {
+        "listing_files": 4,
+        "listing_percent": 3.0769,
+        "supplier_candidates": 4,
+        "supplier_percent": 3.8095,
+        "named_supplier_candidates": 4,
+        "named_supplier_percent": 3.8462
+      },
+      "has_numeric_price_indication": {
+        "listing_files": 4,
+        "listing_percent": 3.0769,
+        "supplier_candidates": 4,
+        "supplier_percent": 3.8095,
+        "named_supplier_candidates": 4,
+        "named_supplier_percent": 3.8462
+      },
+      "has_structured_numeric_price_examples": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_any_price_indication": {
+        "listing_files": 4,
+        "listing_percent": 3.0769,
+        "supplier_candidates": 4,
+        "supplier_percent": 3.8095,
+        "named_supplier_candidates": 4,
+        "named_supplier_percent": 3.8462
+      },
+      "has_top_level_pricing_tier": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_product_highlights": {
+        "listing_files": 81,
+        "listing_percent": 62.3077,
+        "supplier_candidates": 75,
+        "supplier_percent": 71.4286,
+        "named_supplier_candidates": 75,
+        "named_supplier_percent": 72.1154
+      },
+      "has_products": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "schema_valid_files": 1,
+      "schema_valid_percent": 0.7692,
+      "quarantined_files": 129,
+      "quarantined_percent": 99.2308,
+      "valid_files_with_named_candidate": 0,
+      "valid_files_with_top_level_product_highlights": 0,
+      "source_status_counts": {
+        "active": 130
+      }
+    },
+    "Labels__Sleeves": {
+      "listing_files": 53,
+      "parseable_files": 53,
+      "supplier_candidates": 38,
+      "named_supplier_candidates": 36,
+      "unnamed_supplier_candidates": 2,
+      "has_price_related_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_qualitative_price_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_currency_text": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_price_indication": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_structured_numeric_price_examples": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_any_price_indication": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_top_level_pricing_tier": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_product_highlights": {
+        "listing_files": 9,
+        "listing_percent": 16.9811,
+        "supplier_candidates": 9,
+        "supplier_percent": 23.6842,
+        "named_supplier_candidates": 9,
+        "named_supplier_percent": 25.0
+      },
+      "has_products": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "schema_valid_files": 1,
+      "schema_valid_percent": 1.8868,
+      "quarantined_files": 52,
+      "quarantined_percent": 98.1132,
+      "valid_files_with_named_candidate": 0,
+      "valid_files_with_top_level_product_highlights": 0,
+      "source_status_counts": {
+        "active": 52,
+        "None": 1
+      }
+    },
+    "Packaging": {
+      "listing_files": 112,
+      "parseable_files": 112,
+      "supplier_candidates": 90,
+      "named_supplier_candidates": 90,
+      "unnamed_supplier_candidates": 0,
+      "has_price_related_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_qualitative_price_content": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_currency_text": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_numeric_price_indication": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_structured_numeric_price_examples": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_any_price_indication": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_top_level_pricing_tier": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "has_product_highlights": {
+        "listing_files": 106,
+        "listing_percent": 94.6429,
+        "supplier_candidates": 87,
+        "supplier_percent": 96.6667,
+        "named_supplier_candidates": 87,
+        "named_supplier_percent": 96.6667
+      },
+      "has_products": {
+        "listing_files": 0,
+        "listing_percent": 0.0,
+        "supplier_candidates": 0,
+        "supplier_percent": 0.0,
+        "named_supplier_candidates": 0,
+        "named_supplier_percent": 0.0
+      },
+      "schema_valid_files": 24,
+      "schema_valid_percent": 21.4286,
+      "quarantined_files": 88,
+      "quarantined_percent": 78.5714,
+      "valid_files_with_named_candidate": 24,
+      "valid_files_with_top_level_product_highlights": 24,
+      "source_status_counts": {
+        "active": 112
+      }
+    },
+    "Raw_Materials": {
+      "listing_files": 1031,
+      "parseable_files": 1026,
+      "supplier_candidates": 635,
+      "named_supplier_candidates": 632,
+      "unnamed_supplier_candidates": 3,
+      "has_price_related_content": {
+        "listing_files": 99,
+        "listing_percent": 9.6023,
+        "supplier_candidates": 93,
+        "supplier_percent": 14.6457,
+        "named_supplier_candidates": 93,
+        "named_supplier_percent": 14.7152
+      },
+      "has_qualitative_price_content": {
+        "listing_files": 99,
+        "listing_percent": 9.6023,
+        "supplier_candidates": 93,
+        "supplier_percent": 14.6457,
+        "named_supplier_candidates": 93,
+        "named_supplier_percent": 14.7152
+      },
+      "has_numeric_currency_text": {
+        "listing_files": 32,
+        "listing_percent": 3.1038,
+        "supplier_candidates": 31,
+        "supplier_percent": 4.8819,
+        "named_supplier_candidates": 31,
+        "named_supplier_percent": 4.9051
+      },
+      "has_numeric_price_indication": {
+        "listing_files": 31,
+        "listing_percent": 3.0068,
+        "supplier_candidates": 30,
+        "supplier_percent": 4.7244,
+        "named_supplier_candidates": 30,
+        "named_supplier_percent": 4.7468
+      },
+      "has_structured_numeric_price_examples": {
+        "listing_files": 2,
+        "listing_percent": 0.194,
+        "supplier_candidates": 2,
+        "supplier_percent": 0.315,
+        "named_supplier_candidates": 2,
+        "named_supplier_percent": 0.3165
+      },
+      "has_any_price_indication": {
+        "listing_files": 128,
+        "listing_percent": 12.4151,
+        "supplier_candidates": 120,
+        "supplier_percent": 18.8976,
+        "named_supplier_candidates": 120,
+        "named_supplier_percent": 18.9873
+      },
+      "has_top_level_pricing_tier": {
+        "listing_files": 69,
+        "listing_percent": 6.6925,
+        "supplier_candidates": 65,
+        "supplier_percent": 10.2362,
+        "named_supplier_candidates": 65,
+        "named_supplier_percent": 10.2848
+      },
+      "has_product_highlights": {
+        "listing_files": 593,
+        "listing_percent": 57.517,
+        "supplier_candidates": 413,
+        "supplier_percent": 65.0394,
+        "named_supplier_candidates": 413,
+        "named_supplier_percent": 65.3481
+      },
+      "has_products": {
+        "listing_files": 79,
+        "listing_percent": 7.6625,
+        "supplier_candidates": 75,
+        "supplier_percent": 11.811,
+        "named_supplier_candidates": 75,
+        "named_supplier_percent": 11.8671
+      },
+      "schema_valid_files": 106,
+      "schema_valid_percent": 10.2813,
+      "quarantined_files": 925,
+      "quarantined_percent": 89.7187,
+      "valid_files_with_named_candidate": 105,
+      "valid_files_with_top_level_product_highlights": 93,
+      "source_status_counts": {
+        "active": 960,
+        "None": 64,
+        "archived": 7
+      }
+    }
+  },
+  "failure_files_by_code": {
+    "additionalProperties": 140,
+    "enum": 1269,
+    "format": 583,
+    "parse_error": 5,
+    "required": 778,
+    "type": 60,
+    "uniqueItems": 7
+  },
+  "largest_overlapping_field_failure_groups": [
+    {
+      "code": "enum",
+      "field": "/metadata/data_source",
+      "files": 1195
+    },
+    {
+      "code": "enum",
+      "field": "/tags/1",
+      "files": 1035
+    },
+    {
+      "code": "enum",
+      "field": "/tags/2",
+      "files": 1031
+    },
+    {
+      "code": "enum",
+      "field": "/tags/0",
+      "files": 943
+    },
+    {
+      "code": "enum",
+      "field": "/tags/3",
+      "files": 908
+    },
+    {
+      "code": "enum",
+      "field": "/tags/4",
+      "files": 793
+    },
+    {
+      "code": "required",
+      "field": "/category_id",
+      "files": 778
+    },
+    {
+      "code": "enum",
+      "field": "/tags/5",
+      "files": 667
+    },
+    {
+      "code": "enum",
+      "field": "/tags/6",
+      "files": 595
+    },
+    {
+      "code": "enum",
+      "field": "/tags/7",
+      "files": 400
+    },
+    {
+      "code": "format",
+      "field": "/website",
+      "files": 298
+    },
+    {
+      "code": "format",
+      "field": "/email",
+      "files": 288
+    },
+    {
+      "code": "enum",
+      "field": "/tags/8",
+      "files": 257
+    },
+    {
+      "code": "enum",
+      "field": "/tags/9",
+      "files": 139
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/products",
+      "files": 82
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/geographic_coverage",
+      "files": 72
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/lead_time",
+      "files": 72
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/moq",
+      "files": 72
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/pricing_tier",
+      "files": 72
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/category",
+      "files": 70
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/contact",
+      "files": 70
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/id",
+      "files": 70
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/name",
+      "files": 70
+    },
+    {
+      "code": "additionalProperties",
+      "field": "/subcategory",
+      "files": 70
+    },
+    {
+      "code": "enum",
+      "field": "/tags/10",
+      "files": 67
+    }
+  ],
+  "taxonomy": {
+    "source_category_rows": 309,
+    "distinct_source_paths": 308,
+    "populated_folder_paths": 87,
+    "exact_source_folder_overlaps": [
+      "Business_Services/Auditing",
+      "Business_Services/Contract_Manufacturing",
+      "Business_Services/Private_Label_Skin_Care",
+      "Equipment/Conveyors",
+      "Equipment/Quality_Control_Equipment",
+      "Equipment/Tanks",
+      "Labels__Sleeves/Stretch_Sleeve",
+      "Raw_Materials/Actives",
+      "Raw_Materials/Antioxidants",
+      "Raw_Materials/Chelating_Agents",
+      "Raw_Materials/Peptides",
+      "Raw_Materials/Preservatives",
+      "Raw_Materials/Surfactants"
+    ],
+    "raw_source_rows": 43,
+    "raw_distinct_source_paths": 42,
+    "raw_populated_folder_paths": 45,
+    "raw_exact_source_folder_overlaps": [
+      "Raw_Materials/Actives",
+      "Raw_Materials/Antioxidants",
+      "Raw_Materials/Chelating_Agents",
+      "Raw_Materials/Peptides",
+      "Raw_Materials/Preservatives",
+      "Raw_Materials/Surfactants"
+    ],
+    "warning": "raw folder counts/source path counts are NOT reconciled semantic coverage percentages"
+  },
+  "qualified_counts": {
+    "ingredients": 0,
+    "products": 0,
+    "offers": 0,
+    "certificates": 0
+  },
+  "numeric_price_sources": [
+    {
+      "source_path": "listings/Business_Services/Private_Label_Skin_Care/1790_universal_companies.json",
+      "supplier_id": "supplier_dc94edada1a6298250b88128b8a15a26686a4ffdf8fde47f5937df82eb7a4fe3",
+      "candidate_name": "Universal Companies",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Ultra-accessible private label for startups with $295 brand launch offering. Premium product quality with beautiful packaging at extremely low entry barrier. Perfect for emerging brands and entrepreneurs entering the skincare market. Turnkey support for complete brand development.",
+          "matches": [
+            "$295"
+          ]
+        },
+        {
+          "pointer": "/product_highlights/0",
+          "value": "Retail brand launch for only $295",
+          "matches": [
+            "$295"
+          ]
+        },
+        {
+          "pointer": "/specializations/2",
+          "value": "Ultra-low entry barrier ($295 brand launch)",
+          "matches": [
+            "$295"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Equipment/Sterilization_Equipment/benchmark_scientific.json",
+      "supplier_id": "supplier_9b518eb9f0232081cd7c29ae9289d2d2f8d8bb883988da2848dad87b2b8e594a",
+      "candidate_name": "BENCHMARK Scientific, Inc.",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "BENCHMARK Scientific offers affordable, reliable sterilization equipment perfect for small cosmetic manufacturers, startups, QC labs, and R&D facilities. Their BioClave™ line of benchtop autoclaves provides professional-grade sterilization at budget-friendly prices ($2,000-$7,000), making them accessible to small-scale operations. The compact designs fit easily into space-limited facilities, and the simple controls make operation straightforward even for staff with minimal training. BENCHMARK also offers UV sterilization cabinets as an affordable alternative for surface sterilization and heat-sensitive materials.",
+          "matches": [
+            "$2,000",
+            "$7,000"
+          ]
+        },
+        {
+          "pointer": "/product_highlights/2",
+          "value": "Affordable pricing ($2,000-$7,000)",
+          "matches": [
+            "$2,000",
+            "$7,000"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Equipment/Sterilization_Equipment/tuttnauer.json",
+      "supplier_id": "supplier_8b8c7ec436ad9cc9361f08323b2d790cda968e157a399b89cabe00c0de0642f5",
+      "candidate_name": "Tuttnauer USA Co. Ltd.",
+      "numeric_currency_text": [
+        {
+          "pointer": "/product_highlights/3",
+          "value": "Affordable entry-level options ($3,000-$8,000)",
+          "matches": [
+            "$3,000",
+            "$8,000"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Equipment/Sterilization_Equipment/uv_light_technology.json",
+      "supplier_id": "supplier_28236c0d82180163e0fb5581f4474914a2492aed64e307219c197d4338c01c01",
+      "candidate_name": "UV Light Technology Limited",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "UV Light Technology Limited specializes in ultraviolet germicidal sterilization systems that offer a chemical-free, heat-free alternative to traditional autoclaves. Their UV-C systems (254nm wavelength) are particularly valuable for cosmetic manufacturers working with heat-sensitive materials, packaging components, or surfaces that cannot withstand steam sterilization. UV sterilization is fast (15-30 minutes), energy-efficient, and requires minimal maintenance. While UV sterilization is surface-only (no penetration into materials), it's highly effective for sterilizing work surfaces, packaging materials, clean room environments, and tools. At $1,000-$5,000, UV systems provide an affordable entry point for small manufacturers and an excellent complement to traditional sterilization methods.",
+          "matches": [
+            "$1,000",
+            "$5,000,"
+          ]
+        },
+        {
+          "pointer": "/product_highlights/6",
+          "value": "Affordable alternative to autoclaves ($1,000-$5,000)",
+          "matches": [
+            "$1,000",
+            "$5,000"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Equipment/Vacuum_Emulsifiers/chasing_machine.json",
+      "supplier_id": "supplier_f68c2954d7d51bf4ef57c8a06a995db400dd46ec1bff38675e87c7c6e3c5efb0",
+      "candidate_name": "Chasing Machine",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Manufacturer of cosmetic emulsifier mixers specializing in 100L vacuum emulsifying machines. Price range $22,000-$30,000 for mid-scale production.",
+          "matches": [
+            "$22,000",
+            "$30,000"
+          ]
+        },
+        {
+          "pointer": "/specializations/4",
+          "value": "Price range $22,000-$30,000",
+          "matches": [
+            "$22,000",
+            "$30,000"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/basf_personal_care_adaptogens.json",
+      "supplier_id": "supplier_92b7835a395e77ad7ae6fcfe85e041d1c79d5decea131088c58af4517a6a12dc",
+      "candidate_name": "BASF Personal Care",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Global leader in cosmetic ingredients with comprehensive adaptogen extracts collection. Products include Sqisandryl, Hyalufix, Purisoft, Puricare, Inolixir, and Hyalurosmooth. Supplies to major cosmetic brands globally for stress-relief skincare, anti-aging formulations, and wellness beauty products. Applications: Face serums (2-5%), moisturizers (3-7%), eye creams (1-3%). Premium tier pricing ($80-150/kg). MOQ: 5-25kg samples, 100kg+ production. Manufacturing in Germany, USA, China with global distribution. Extensive formulation support, regulatory guidance, and application testing available. Compatible with most cosmetic systems in water-soluble and oil-soluble options.",
+          "matches": [
+            "$80-150"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/bio_botanica.json",
+      "supplier_id": "supplier_a8363176ad9d54cc43dc434a30ca2e3150d993cc12e8010383a4449442e64a52",
+      "candidate_name": "Bio-Botanica, Inc.",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based manufacturer of Reishi in Glycerin 3336GL (Ganoderma Lucidum extract) for natural cosmetics. Available through UL Prospector and website. Applications: anti-aging serums, immune-supporting skincare, adaptogenic cosmetics. Glycerin base makes it ready for aqueous formulations. Mid-range pricing ($55-85/kg) with standard wholesale quantities. GMP certified with USA manufacturing and distribution. Technical data sheets and formulation support available. Ideal for formulators seeking ready-to-use adaptogen extracts.",
+          "matches": [
+            "$55-85"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/bulk_naturals_wholesale.json",
+      "supplier_id": "supplier_79b45e0a2730f703cc3130b5cbc5804652fe3b388af431ec1037d2f333f23656",
+      "candidate_name": "Bulk Naturals Wholesale",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based wholesale supplier of organic Reishi mushroom extract standardized to 50% polysaccharides (water-soluble), plus Gotu Kola powder and Ginseng root extract. Serves skincare formulations, adaptogenic cosmetics, and wellness beauty. Applications: soothing serums (2-5%), hydrating creams (3-7%), protective skincare. Mid-range pricing ($50-80/kg) with bulk wholesale quantities. Organic and cosmetic grade certified. Sample sizes available. USA-based direct shipping with formulation guidance and product specifications.",
+          "matches": [
+            "$50-80"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/herbal_creations.json",
+      "supplier_id": "supplier_fe182570cb1a1223bf0347059999c0dfc2ea8d8e89671a25cc82fcbdf61cd89e",
+      "candidate_name": "Herbal Creations",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based supplier specializing in ashwagandha root extracts with various standardizations and adaptogen blends. Supplies to cosmetics, personal care, food, and supplement industries. Applications: stress-relief skincare, anti-aging products, wellness cosmetics. Water-soluble and oil-soluble extracts available. Mid-range pricing ($40-70/kg) with flexible MOQ for various industries. Organic and GMP certified. USA-based direct distribution with application guidance and formulation assistance.",
+          "matches": [
+            "$40-70"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/huisong_pharm.json",
+      "supplier_id": "supplier_1492bb01f5f8b5d05cf90d7c7071b10b6f364661fbabed2c54a4872f1cbc37bb",
+      "candidate_name": "Huisong Pharm",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Chinese manufacturer of ashwagandha extracts with multiple standardization options (1-20% withanolides via HPLC), ratio extracts, and straight powder. Serves pharmaceutical, nutraceutical, and cosmetic applications. Applications: high-potency skincare, standardized formulations. Competitive pricing ($30-60/kg depending on standardization) with MOQ typically 25kg+ for wholesale. GMP and ISO certified. China-based manufacturing with global shipping. COA, specifications, and customization available. Multiple standardization options provide formulation flexibility.",
+          "matches": [
+            "$30-60"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/iff_health_sciences.json",
+      "supplier_id": "supplier_a034c6cad833612f0f3292b68fc8cf8ccda0ea4546f50cae4c7989aedd726974",
+      "candidate_name": "IFF (International Flavors & Fragrances)",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Global leader offering Purified Panax Ginseng root extract with high authentication standards through Health Sciences division. Serves premium cosmetics, wellness beauty, and functional skincare. Applications: energy-boosting skincare, vitality formulations, resilience-supporting products. Premium pricing ($90-150/kg for authenticated extract) with large-scale production quantities. Science-backed formulation with quality authentication. Global manufacturing network and extensive distribution. Scientific research, formulation expertise, and regulatory support available. Ideal for premium brands requiring authenticated ingredients.",
+          "matches": [
+            "$90-150"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/nammex.json",
+      "supplier_id": "supplier_ee6a2b20a1c0f31fb3334520c28a4accb07d268e695f77ecbaba7fa7ff1d93cf",
+      "candidate_name": "Nammex (North American Medicinal Mushroom Extracts)",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "North American specialist in organic mushroom extracts featuring RealReishi® hot water extract powder. Serves supplements, functional foods, and cosmetics. Applications: adaptogenic skincare, wellness cosmetics, immune-supporting formulations. Hot water extract in fine powder suitable for various applications. Premium pricing ($70-110/kg for organic certified) with wholesale quantities. Organic certified and quality tested. North American processing with global shipping. Quality documentation and application guidance available.",
+          "matches": [
+            "$70-110"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/nutripartners.json",
+      "supplier_id": "supplier_f342d6b05856479eb33d2f0b485a302604bfd3690cdecad36acea3efdc79bc2f",
+      "candidate_name": "NutriPartners",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "European supplier of ashwagandha standardized extracts with various withanolide concentrations for consistent formulation. Serves supplements, cosmetics, and functional applications. Applications: wellness cosmetics, stress-relief skincare, anti-aging products. Mid-range pricing ($45-75/kg) with European wholesale standards for MOQ. Organic certified with European distribution network. Technical documentation and application support available. Standardized extracts ensure formulation consistency.",
+          "matches": [
+            "$45-75"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Adaptogens/plamed.json",
+      "supplier_id": "supplier_c9332e7ad3a84cee730d68bfd0a33f351cf084942d5c1370a7d920c81b5e48c9",
+      "candidate_name": "Plamed",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Chinese manufacturer of Ginseng Extract with various ginsenoside concentrations for cosmetics and skincare. Fully water-soluble natural cosmetic raw material. Applications: anti-aging formulations, skin elasticity products, hydrating skincare. Competitive pricing ($35-65/kg depending on standardization) with MOQ typically 25kg+ for wholesale. GMP and ISO certified. China-based manufacturing with global shipping. Technical specifications, COA, and customization available. Multiple concentration options for formulation flexibility.",
+          "matches": [
+            "$35-65"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Alpha_Arbutin/sophix_natural_alpha_arbutin.json",
+      "supplier_id": "supplier_a8c5fdbfc73e503711c2eccc858af3a8c07b67477ff82b09bbd985bd8f21e1b9",
+      "candidate_name": "Sophix Natural",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "99% pure Alpha-Arbutin powder. Transparent pricing from $2.50 to $529.29 USD based on volume. In-stock availability for quick fulfillment.",
+          "matches": [
+            "$2.50",
+            "$529.29"
+          ]
+        },
+        {
+          "pointer": "/specializations/3",
+          "value": "Volume-based pricing ($2.50 - $529.29 USD)",
+          "matches": [
+            "$2.50",
+            "$529.29"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/acme_hardesty_azelaic_acid.json",
+      "supplier_id": "supplier_c1a6236bdc550d80a20b32e4bbb9394c1e982215f85982a57d742b7213aaf4b0",
+      "candidate_name": "Acme-Hardesty",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Established chemical distributor with USA distribution network. Mid-range pricing estimated at $400-700/kg. Free custom quotes available. Net terms for established accounts. Standard cosmetic concentrations supported.",
+          "matches": [
+            "$400-700"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/azeco_cosmeceuticals_azelaic_acid.json",
+      "supplier_id": "supplier_af25b9427cb0e329bd5f8ada040dd693a6214d73915a962de6fce841526d2958",
+      "candidate_name": "Azeco Cosmeceuticals",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Specialist supplier with premium positioning in global market. Estimated pricing: $600-1,000/kg. Focused exclusively on cosmeceutical applications with specialist formulation support. Samples available on request.",
+          "matches": [
+            "$600-1,000"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/azelaic_products_azepur99.json",
+      "supplier_id": "supplier_cd6c45027264fd6e5d5ac8256c284f90217f46fea81969837ef91065983f7ce3",
+      "candidate_name": "Azelaic Products",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Premium pharmaceutical-grade supplier with Azepur99® brand. Estimated pricing: $800-1,500/kg for pharmaceutical quality. Samples available for qualified pharmaceutical manufacturers. Full regulatory compliance documentation for FDA and EU markets.",
+          "matches": [
+            "$800-1,500"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/basf_azelaic_acid.json",
+      "supplier_id": "supplier_b2986fe181c547e7430e41ba39d42386095afd2b017e3e574c41afa5551521b5",
+      "candidate_name": "BASF SE",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Global chemical leader with world-class quality systems. Estimated pricing: $350-600/kg for manufacturers. MOQ likely 100kg+. Lead times 2-4 weeks from Europe. Extensive sustainability initiatives and environmental programs.",
+          "matches": [
+            "$350-600"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/bulk_naturals_wholesale_azelaic_acid.json",
+      "supplier_id": "supplier_79b45e0a2730f703cc3130b5cbc5804652fe3b388af431ec1037d2f333f23656",
+      "candidate_name": "Bulk Naturals Wholesale",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Natural ingredients supplier with bulk wholesale options. Mid-range pricing estimated at $400-700/kg. Net terms available for wholesale accounts. Typical usage: 0.5-1.5% (can go higher).",
+          "matches": [
+            "$400-700"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/chinese_manufacturers_azelaic_acid.json",
+      "supplier_id": "supplier_3b2b2ccb6970a46f8dd0fb1cf1f82b422833a133ba9c9dcc2b786f402417540b",
+      "candidate_name": "Various Chinese Manufacturers (Alibaba/Made-in-China)",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "B2B platforms with multiple Chinese manufacturers. Budget-friendly pricing: $15-50/kg depending on purity and specifications. MOQ typically 1kg for samples, 25kg+ for production. Lead times 4-6 weeks from China. Payment: T/T, L/C, Alibaba Trade Assurance. Platform provides supplier verification and transaction history.",
+          "matches": [
+            "$15-50"
+          ]
+        },
+        {
+          "pointer": "/product_highlights/0",
+          "value": "Cosmetic Grade: $16-17.50/kg",
+          "matches": [
+            "$16-17.50"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/croda_azelaic_acid.json",
+      "supplier_id": "supplier_66ec408ed93702c3173976250d3c07e21a8081bf6812fb7824ac95aecdbe2447",
+      "candidate_name": "Croda International plc",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Premium specialty chemical manufacturer with world-class quality. Estimated pricing: $500-800/kg. MOQ likely 50-100kg+. Lead times 2-4 weeks from UK/Europe. Strong sustainability programs and environmental leadership.",
+          "matches": [
+            "$500-800"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/emery_oleochemicals_azelaic_acid.json",
+      "supplier_id": "supplier_36e3ac285be19b6a842135be167dfabf0050d4c646cd0807eb9d34cce9d19e07",
+      "candidate_name": "Emery Oleochemicals",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Leading oleochemical manufacturer with competitive Asian pricing. Estimated pricing: $300-550/kg. MOQ likely 50-100kg+. Lead times 4-6 weeks from Malaysia. Payment terms: T/T, L/C for international orders. Focus on sustainable oleochemical production.",
+          "matches": [
+            "$300-550"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Azelaic_Acid/macsen_lab_azelaic_acid.json",
+      "supplier_id": "supplier_165b24a72f10602a5360ae36dfa31be8d20bf0f684b2704f6081e517ea04a05c",
+      "candidate_name": "Macsen Laboratories",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "GMP & ISO certified supplier for professional cosmetic formulations. Estimated pricing: $350-600/kg for B2B customers. Custom packaging and private label options available. Pharmaceutical-grade quality standards.",
+          "matches": [
+            "$350-600"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Prebiotics/bulksupplements_prebiotics.json",
+      "supplier_id": "supplier_640d108cab8b87fd1af11db5c70b05f266e27031b8cbd5fefd93e1a6c3320883",
+      "candidate_name": "BulkSupplements.com",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "BulkSupplements.com offers Organic Inulin FOS Powder derived from chicory root. Specializes in high-quality bulk ingredients with organic certification. Free shipping on orders over $59. Provides fructooligosaccharides (FOS) and inulin for microbiome support in cosmetic formulations.",
+          "matches": [
+            "$59."
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/alfa_chemistry_cosmetics.json",
+      "supplier_id": "supplier_ad2a1deb96e288f20c846aa6e30fb382591f2d35b16577215cd2d43127d49613",
+      "candidate_name": "Alfa Chemistry Cosmetics",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Global supplier of high-purity squalane (stable, skin-friendly emollient) for moisturizing products and anti-aging formulations. Serves researchers and professional formulators. Applications: Moisturizing (5-20%), anti-aging (10-30%), stable emollient. High-purity, stable, skin-friendly. Mid-range pricing ($50-80/kg) with research and production quantities available. Samples available for researchers and formulators. High purity and cosmetic grade certified. Global distribution. Technical documentation and formulation support available. Ideal for research and professional formulation applications.",
+          "matches": [
+            "$50-80"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/bulk_natural_oils.json",
+      "supplier_id": "supplier_bd7410079e248db4fb6df9e8418489a1e82385723a48afe96818e2a2ae735b2c",
+      "candidate_name": "Bulk Natural Oils",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based bulk supplier of Plant Oil Squalane Olive (conventional and organic options) for cosmetics, soap, candle, apothecary, food and dietary supplements. Applications: Hydrating skincare (10-30%), hair care (2-5%), multi-purpose applications. Conventional and organic options available, olive-derived. Bulk wholesale pricing ($40-65/kg for bulk orders) with bulk quantities (gallons, drums). Samples available for bulk customers. Organic options and cosmetic grade certified. USA-based bulk distribution. Bulk order support and product specifications available. Ideal for diverse applications and bulk production.",
+          "matches": [
+            "$40-65"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/dermafactors.json",
+      "supplier_id": "supplier_f79a89aa691438c775ba984c68b04fb1f482246884e547a3ae161fc39a8f11a3",
+      "candidate_name": "DermaFactors",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based supplier of squalane derived from sustainable sugar cane (vegan-friendly, synthetic, high purity) for high-purity cosmetics and vegan skincare. Applications: Lighter than olive-derived squalane, non-greasy skin feel. Synthetic from sustainable sugar cane with high purity. Mid-range pricing ($50-75/kg) with cosmetic-grade quantities. Samples available for formulators. Cosmetic grade and high purity certified. USA-based distribution with international shipping. Technical specifications and formulation support provided. Ideal for brands seeking lighter, sugar-based squalane alternatives.",
+          "matches": [
+            "$50-75"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/eabc_global.json",
+      "supplier_id": "supplier_989c20846c5c3af8904ff20170ad84018bff0ef990cbdc647f18f409f90b28ea",
+      "candidate_name": "EABC Global",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "Global supplier of 100% plant-based squalane (responsibly sourced, highest purity) for premium cosmetic manufacturers. Serves high-quality skincare brands requiring premium formulations. Applications: Premium formulations requiring highest purity and quality. 100% plant-based, responsibly sourced. Premium pricing ($75-110/kg for premium quality) with professional manufacturing quantities. Samples available for qualified customers. Premium quality standards and high purity certified. Global distribution network. Quality documentation and technical support available. Ideal for premium brands prioritizing purity and responsible sourcing.",
+          "matches": [
+            "$75-110"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/lotion_crafter_squalane.json",
+      "supplier_id": "supplier_3fe4eb165d20659785601c56c89aee19d6884ba324b4a96f915975deb072ffdd",
+      "candidate_name": "Lotion Crafter",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based supplier of Neossance™ Squalane (plant-sugar derived, non-comedogenic) as reliable olive squalane substitute. Serves clean beauty, sustainable skincare, and DIY formulation. Applications: Prevents water loss (10-30%), restores suppleness, non-comedogenic. Made from plant-sugars as reliable olive squalane substitute. Mid-range pricing ($55-85/kg) with small to medium quantities (50g-5kg) and multiple sizes available. Cosmetic grade and non-comedogenic tested. USA-based distribution with international shipping. Product information and formulation tips available. Ideal for sustainable formulations and small-scale production.",
+          "matches": [
+            "$55-85"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/making_cosmetics_squalane.json",
+      "supplier_id": "supplier_2e68a3d364fca9fb6d8eada041b895db610c38e4a0c71f0f62b757152a669541",
+      "candidate_name": "Making Cosmetics",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based DIY cosmetics supplier offering Squalane 107 (100% plant-based, sugarcane-derived) for professional and DIY formulators. Applications: Prevents moisture loss, restores skin suppleness, lightweight hydration. Biomimetic properties as it naturally occurs in skin lipids. Mid-range pricing ($50-75/kg) with small to medium quantities (50g-5kg) and multiple size options. USA-based distribution with international shipping. Technical data sheets and formulation guidance available. Ideal for indie brands and small-scale formulation.",
+          "matches": [
+            "$50-75"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/nature_in_bottle_squalane.json",
+      "supplier_id": "supplier_3589ce27852da5a6ffef9aa8509911eb7346e8159ee92b7dab70e5d8a8816386",
+      "candidate_name": "Nature In Bottle",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based supplier of Organic Squalane Oil derived from olives (non-GMO) for clean beauty brands and natural cosmetics. Applications: Face oils (20-100%), serums (10-30%), moisturizers (5-15%), hair care (2-5%). Compatible with most oils and emulsions, non-comedogenic. Premium pricing ($60-90/kg for organic olive-derived) with small quantities available (30ml-1 gallon) and multiple sizes for testing. Organic and non-GMO certified. USA-based distribution with international shipping. Product information and usage guidelines available.",
+          "matches": [
+            "$60-90"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/new_directions_aromatics.json",
+      "supplier_id": "supplier_6a5f2ed01f95df568d1b2a60b4b011fd6520b7192dfbf8d653f482789f310a96",
+      "candidate_name": "New Directions Aromatics (NDA)",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "North American supplier of Olive Squalane Raw Material for natural cosmetics and hydrating skincare. Serves USA, Canada, and international markets. Applications: Boosts water retention (10-30%), non-oily finish, radiant hydrated skin. Olive-derived with biomimetic properties. Mid-range pricing ($50-80/kg) with small to bulk quantities available and multiple size options. Cosmetic grade certified. North America distribution with international shipping. Product information and usage guidelines available. Ideal for natural cosmetics seeking hydrating, non-oily emollients.",
+          "matches": [
+            "$50-80"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/shay_and_company.json",
+      "supplier_id": "supplier_eefcd2bfd72f9edb78848db10c04cee11afe3bc3b31e8b2685679f84eb5f2cc9",
+      "candidate_name": "Shay and Company",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based bulk and wholesale supplier of all-natural olive squalane oil (vegan, non-greasy humectant). Serves natural skincare brands, hair care products, and vegan cosmetics. Applications: Deep hydration for skin and hair (10-30%), non-greasy finish. Vegan-friendly with humectant properties. Wholesale pricing ($45-70/kg for bulk orders) with bulk and wholesale quantities. Samples available for bulk customers. Vegan and all-natural certified. USA-based bulk distribution. Bulk order support and product specifications available. Ideal for larger-scale production needs.",
+          "matches": [
+            "$45-70"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/Squalane/simply_ingredients.json",
+      "supplier_id": "supplier_ab1bf1e979b1df3c4824a37a8414bbb8400dfb877701571a14419d501edad861",
+      "candidate_name": "Simply Ingredients",
+      "numeric_currency_text": [
+        {
+          "pointer": "/notes",
+          "value": "USA-based supplier of sugarcane-derived squalane for clean beauty and sustainable skincare brands. Applications: Restores skin hydration (5-20%), hair care (2-5%), silky non-greasy feel. Bio-based material naturally occurring in skin lipids with biomimetic properties. Mid-range pricing ($55-80/kg) with flexible quantities and testing samples available. Bio-based and sustainable certifications. USA-based distribution with international shipping. Product specifications and application guidance provided. Ideal for eco-conscious brands prioritizing sustainability.",
+          "matches": [
+            "$55-80"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/pH_Adjusters/9005_corbion_ph_adjusters.json",
+      "supplier_id": "supplier_877b0d086a8198e77a41bf788d7ad04392dfa4c3506cd03154b24e5b75402ac9",
+      "candidate_name": "Corbion",
+      "numeric_currency_text": [
+        {
+          "pointer": "/pricing_intelligence/price_examples",
+          "value": "Lactic Acid 80%: $3-5/kg (bulk), Sodium Lactate 60%: $2.50-4/kg (bulk)",
+          "matches": [
+            "$3-5",
+            "$2.50-4"
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "listings/Raw_Materials/pH_Adjusters/9005_weifang_ensign_ph_adjusters.json",
+      "supplier_id": "supplier_cbf8a698ab42d3a44de96fa6e3f369f99767c25b7ecd7efc60cc02dd67202de0",
+      "candidate_name": "Weifang Ensign Industry Co., Ltd",
+      "numeric_currency_text": [
+        {
+          "pointer": "/pricing_intelligence/price_examples",
+          "value": "Citric Acid: $0.80-1.50/kg (bulk, FOB China)",
+          "matches": [
+            "$0.80-1.50"
+          ]
+        }
+      ]
+    }
+  ]
+}

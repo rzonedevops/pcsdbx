@@ -1,0 +1,27 @@
+{
+  "requested_url": "https://www.shoprythm.com/products/alpha-arbutin-powder.js",
+  "final_url": "https://www.shoprythm.com/products/alpha-arbutin-powder.js",
+  "observed_at_utc": "2026-12-07T04:55:01.669861+00:00",
+  "request_started_at_utc": "2026-12-07T04:55:00.302058+00:00",
+  "status_code": 429,
+  "response_headers": {
+    "Date": "Mon, 07 Dec 2026 04:55:01 GMT",
+    "Content-Type": "text/plain",
+    "Content-Length": "18",
+    "Connection": "keep-alive",
+    "retry-after": "60",
+    "X-Download-Options": "noopen",
+    "X-XSS-Protection": "1; mode=block",
+    "X-Content-Type-Options": "nosniff",
+    "x-dc": "gcp-us-east1",
+    "x-request-id": "c2d70e8a-c879-4d82-94af-a94b55f9ee44-1796619301",
+    "Server": "cloudflare",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=23MkJUjeBjMD8YGb4J9b5eEa3z6AFSAAZK6pEBBQjawknhX0hCkHsMXkP4kHeTGAHyRAgcn0y179iCH3sXN7pSTMh%2Bme2TTkcYvVXSZrOxc%2FCKBiEysJJvYy7BLtWMNRAIDr\"}]}",
+    "CF-RAY": "a660ef89b987a9c8-GRU"
+  },
+  "snapshot_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/salvia/product_feed.json"
+}

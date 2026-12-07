@@ -1,0 +1,22 @@
+{
+  "slug": "biomecentric",
+  "name": "BiomeCentric",
+  "candidate_id": "supplier_ba30e6a6294d198c31a3d3bb58204c55f1ef1516b881cc88949384e2d0044ffa",
+  "target_product": "eternaLift™ — BiomeCentric's named probiotic-derived extracellular-vesicle skincare ingredient lead; exact commercial grade, INCI and SKU remain unconfirmed",
+  "category": "Raw_Materials/Postbiotics",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Postbiotics/biomecentric_australia.json",
+  "baseline_numeric": false,
+  "public_price_status": "no_public_numeric_found",
+  "observed_at_utc": "2026-12-07T04:55:06Z",
+  "price_observations": [],
+  "source_urls": [
+    "https://www.biomecentric.com.au/",
+    "https://www.biomecentric.com.au/raw-materials",
+    "https://www.biomecentric.com.au/insights"
+  ],
+  "identity_notes": "The held listing names only custom postbiotic ingredients and contract manufacturing. The opened official Insights index names BiomeCentric's eternaLift in a probiotic-derived extracellular-vesicle skincare context, not as a supplement. Its displayed 29 September 2026 article date is distinct from today's observation. The raw-materials page separately says evaBiome microbial-derived cosmetic ingredients are Coming Soon; this is not confirmed stock state for eternaLift and no exact evaBiome grade mapping is asserted. No matching alias among the 35 frozen priced candidate names was found for BiomeCentric/Biome Centric, xoBiome/XOBiome, evaBiome, eternaLift or envelop. Separate BiomeCentric Prebiotics, Actives and Contract Manufacturing IDs exist in the frozen CSV and remain potential duplicates, not increments. Legal supplier identity was not verified. The dossier's existing Greentech-versus-Givaudan BIOTILYS attribution correction remains unchanged and is not transferred to BiomeCentric.",
+  "next_missing_field": "Public numeric material price tied to a confirmed eternaLift commercial grade/SKU and stated pack, with explicit currency evidence and an observed availability statement; full INCI and a direct commercial product record also remain unconfirmed. No quotation was requested.",
+  "counting_caution": "Frozen selected-ID numeric flag remains false; supplied 35/975 baseline unchanged and no +1 claimed. Two searches and three official source pages yielded no numeric ingredient offer. Qualitative Premium tier, manufacturing minimum-batch FAQ, range-level Coming Soon language, article dates, brand names and category/service duplicate records do not establish a priced distinct supplier. No inferred currency, range, MOQ, pack or stock. This bounded no-find is not proof that no price exists anywhere.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/biomecentric/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/biomecentric/packet.json"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "g-biotec",
+  "name": "G-Biotec",
+  "candidate_id": "supplier_57ef0edcded312a1caf282a012099b8024e538acbda162ce89e997b3240d7b09",
+  "target_product": "Gebiotide Bifida ferment lysate",
+  "category": "Raw_Materials/Probiotics_Ferments",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Probiotics_Ferments/g_biotec_gebiotide_bifida.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:55:10Z",
+  "price_observations": [
+    {
+      "amount": "$400- $420 (displayed FOB range; price unit unspecified)",
+      "currency": null,
+      "pack": null,
+      "sku_variant": null,
+      "availability": "Stock state not stated; seller page claims lead time 3-5 business days. MOQ 5 kg is not a pack or stock confirmation.",
+      "source_url": "https://www.beautetrade.com/products/gebiotide-bifida-ferment-lysate-highly-active-yeast-strain-anti-inflammation-protected-from-uv-light/54658/",
+      "currency_support": "Only a dollar sign is displayed; no currency code or explicit currency statement was found in the returned page. USD is not inferred."
+    }
+  ],
+  "source_urls": [
+    "https://www.g-biotec.com/products/gebiotide-bifida-ferment-lysate.html",
+    "https://www.g-biotec.com/about/",
+    "https://www.echemi.com/produce/pr2303282225-bifida-ferment-lysate.html",
+    "https://www.beautetrade.com/products/gebiotide-bifida-ferment-lysate-highly-active-yeast-strain-anti-inflammation-protected-from-uv-light/54658/"
+  ],
+  "identity_notes": "Held JSON says G-Biotec, United States and US-based. The held primary domain identifies Zhuhai Gene-Biocon Biological Technology Co., Ltd. in Zhuhai, Guangdong, China; exact Gebiotide Bifida trade name and INCI align across primary and seller listings. Original attribution conflict is preserved, not overwritten. Primary footer says research use only despite cosmetic raw-material classification; production-use supply scope remains unresolved. No legal-supplier verification. G-Biotec/Gene-Biocon/full Zhuhai name/Gebiotide have no normalized match among 35 frozen numeric candidate names. Frozen CSV also has product-named G-Biotec row supplier_d82198e995337f55ed725ced2c291eeb80b0b93f240e2801a9f7f44dcce98279, which is not an additional supplier.",
+  "next_missing_field": "Explicit currency code and price denominator for the displayed $400-$420 FOB range, tied to a quantified pack and exact purchasable grade/SKU; current stock and permitted commercial cosmetic-production supply scope also remain unconfirmed.",
+  "counting_caution": "Frozen 35/975 baseline and selected false flag are unchanged. This is an incomplete public numeric lead, not a qualified current offer or automatic +1. Do not treat MOQ 5 kg as pack size or allocate the range to ECHEMI's separate 1 kg/5 kg packs. Do not count the product-named G-Biotec alias row as another supplier; alias screening is not legal identity verification. ECHEMI is price-on-request with price-valid-until 2026-01-31, not a fresh quotation. No contact or quote request occurred.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/g-biotec/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/g-biotec/packet.json",
+  "source_excerpt_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/g-biotec/source_excerpt.md",
+  "alias_check_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/g-biotec/frozen_alias_check.json",
+  "source_observations": [
+    {"url": "https://www.g-biotec.com/products/gebiotide-bifida-ferment-lysate.html", "observed_at_utc": "2026-12-07T04:54:52Z", "result": "Primary exact cosmetic ingredient identity; no numeric price located; factual paraphrase only due reproduction restriction."},
+    {"url": "https://www.g-biotec.com/about/", "observed_at_utc": "2026-12-07T04:55:00Z", "result": "Gene-Biocon China attribution; research-use-only and reproduction restrictions observed; no body snapshot retained."},
+    {"url": "https://www.echemi.com/produce/pr2303282225-bifida-ferment-lysate.html", "observed_at_utc": "2026-12-07T04:54:58Z", "result": "Price on Request; cosmetics grade 98%; packaging 1kg, detail 1kg/5kg; price validity expired 2026-01-31; no current stock established."},
+    {"url": "https://www.beautetrade.com/products/gebiotide-bifida-ferment-lysate-highly-active-yeast-strain-anti-inflammation-protected-from-uv-light/54658/", "observed_at_utc": "2026-12-07T04:55:10Z", "result": "FOB $400-$420 with unknown currency/unit; MOQ 5 kg, packaging standard, lead time 3-5 business days. Source update date not shown; freshness of offer not established."}
+  ],
+  "research_bounds": {"targeted_search_calls": 2, "relevant_pages_opened": 4, "browser_used": false, "login_contact_forms_carts_purchase": false, "repository_modified": false, "catalog_git_tests_run": false}
+}

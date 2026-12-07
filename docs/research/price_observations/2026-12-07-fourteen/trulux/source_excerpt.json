@@ -1,0 +1,120 @@
+{
+  "source_url": "https://trulux.com/products/liplex-22/",
+  "final_url": "https://www.trulux.com/products/liplex-22",
+  "observed_at_utc": "2026-12-07T04:55:09.434329+00:00",
+  "http_status": 200,
+  "response_date": "Mon, 07 Dec 2026 04:55:08 GMT",
+  "original_response_sha256": "b31243b24e74be4825b6091a5a4f2e7a45573335d7328d1e78e816694a88f305",
+  "page_title": "LIPLEX 22 | Trulux",
+  "page_category": "Ceramides & Lipids",
+  "merchant_footer_location": "Unit C3 / 1-3 Rodborough Road, Frenchs Forest NSW 2086, Australia",
+  "merchant_footer_name": "Trulux Pty Ltd",
+  "extraction_note": "Selected factual fields from public HTML, including server-rendered commerce data; no API endpoint accessed. Full site copies not retained in light of site copyright terms. Visible quantity input default 0 is not stock quantity.",
+  "variants": [
+    {
+      "coreSku": "RMTR-000978-00",
+      "commerceSku": "RMTR-000978-00-19",
+      "packLabel": "50.000 g",
+      "quantityPerPack": "50.000000",
+      "packUom": "g",
+      "unitPrice": {
+        "amount": "169.20",
+        "currency": "AUD"
+      },
+      "availabilityDisplay": "preorder",
+      "availabilityMessage": "Available to order. Ships when the full order is ready.",
+      "visible": true,
+      "purchasable": true,
+      "priceReady": true,
+      "canOrderWithoutStock": true,
+      "minimum_order_source": "not_configured",
+      "lead_time_source": "not_configured",
+      "price_evaluated_at": "2026-12-07T04:55:08.371Z",
+      "price_valid_until": "2026-12-07T04:56:38.371Z"
+    },
+    {
+      "coreSku": "RMTR-000978-00",
+      "commerceSku": "RMTR-000978-00-23",
+      "packLabel": "100.000 g",
+      "quantityPerPack": "100.000000",
+      "packUom": "g",
+      "unitPrice": {
+        "amount": "288.60",
+        "currency": "AUD"
+      },
+      "availabilityDisplay": "preorder",
+      "availabilityMessage": "Available to order. Ships when the full order is ready.",
+      "visible": true,
+      "purchasable": true,
+      "priceReady": true,
+      "canOrderWithoutStock": true,
+      "minimum_order_source": "not_configured",
+      "lead_time_source": "not_configured",
+      "price_evaluated_at": "2026-12-07T04:55:08.371Z",
+      "price_valid_until": "2026-12-07T04:56:38.371Z"
+    },
+    {
+      "coreSku": "RMTR-000978-00",
+      "commerceSku": "RMTR-000978-00-37",
+      "packLabel": "250.000 g",
+      "quantityPerPack": "250.000000",
+      "packUom": "g",
+      "unitPrice": {
+        "amount": "536.80",
+        "currency": "AUD"
+      },
+      "availabilityDisplay": "preorder",
+      "availabilityMessage": "Available to order. Ships when the full order is ready.",
+      "visible": true,
+      "purchasable": true,
+      "priceReady": true,
+      "canOrderWithoutStock": true,
+      "minimum_order_source": "not_configured",
+      "lead_time_source": "not_configured",
+      "price_evaluated_at": "2026-12-07T04:55:08.371Z",
+      "price_valid_until": "2026-12-07T04:56:38.371Z"
+    },
+    {
+      "coreSku": "RMTR-000978-00",
+      "commerceSku": "RMTR-000978-00-43",
+      "packLabel": "500.000 g",
+      "quantityPerPack": "500.000000",
+      "packUom": "g",
+      "unitPrice": {
+        "amount": "863.80",
+        "currency": "AUD"
+      },
+      "availabilityDisplay": "preorder",
+      "availabilityMessage": "Available to order. Ships when the full order is ready.",
+      "visible": true,
+      "purchasable": true,
+      "priceReady": true,
+      "canOrderWithoutStock": true,
+      "minimum_order_source": "not_configured",
+      "lead_time_source": "not_configured",
+      "price_evaluated_at": "2026-12-07T04:55:08.371Z",
+      "price_valid_until": "2026-12-07T04:56:38.371Z"
+    },
+    {
+      "coreSku": "RMTR-000978-00",
+      "commerceSku": "RMTR-000978-00-45",
+      "packLabel": "1.000 kg",
+      "quantityPerPack": "1.000000",
+      "packUom": "kg",
+      "unitPrice": {
+        "amount": "1389.90",
+        "currency": "AUD"
+      },
+      "availabilityDisplay": "preorder",
+      "availabilityMessage": "Available to order. Ships when the full order is ready.",
+      "visible": true,
+      "purchasable": true,
+      "priceReady": true,
+      "canOrderWithoutStock": true,
+      "minimum_order_source": "not_configured",
+      "lead_time_source": "not_configured",
+      "price_evaluated_at": "2026-12-07T04:55:08.371Z",
+      "price_valid_until": "2026-12-07T04:56:38.371Z"
+    }
+  ]
+}

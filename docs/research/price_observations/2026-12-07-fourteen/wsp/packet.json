@@ -1,0 +1,48 @@
+{
+  "slug": "wsp",
+  "name": "Wholesale Supplies Plus",
+  "candidate_id": "supplier_844c79b1b3624bba1e2c79522b6fe28952a0b4a7dd3c8705a6549c0f0fee516b",
+  "target_product": "Ginseng extract, water soluble",
+  "category": "Raw_Materials/Adaptogens",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Adaptogens/wholesale_supplies_plus_ginseng.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:54:43Z",
+  "price_observations": [
+    {
+      "amount": "19.33",
+      "currency": null,
+      "pack": "2 oz",
+      "sku_variant": null,
+      "availability": "Unknown for selected 2 oz pack. A Special Order: 30 Day Lead Time message appears without a reliable pack association.",
+      "source_url": "https://www.wholesalesuppliesplus.com/products/ginseng-extract-water-soluble.aspx",
+      "currency_support": "Only a dollar sign was returned in regular and sale price $19.33; no explicit USD or other currency code. Merchant country is not currency evidence.",
+      "observed_at_utc": "2026-12-07T04:54:43Z",
+      "price_type": "Displayed regular and sale price are identical; not a quoted offer.",
+      "pack_support": "Returned page title ends 2 oz - Wholesale Supplies Plus and body states Size: 2 oz immediately after the price and description."
+    }
+  ],
+  "source_urls": [
+    "https://www.wholesalesuppliesplus.com/products/ginseng-extract-water-soluble.aspx",
+    "https://www.wholesalesuppliesplus.com/robots.txt"
+  ],
+  "identity_notes": "Official returned title identifies merchant Wholesale Supplies Plus and brand Crafter's Choice. No evident match to the 35 frozen numeric-priced names was found. Frozen CSV also contains a second unpriced Wholesale Supplies Plus ID supplier_9a0008ebe599448c85e99481b2430ca1a49a3880272459586312e52015a35243 and unpriced Crafters Choice ID supplier_5307f09ed7532f6154087ac33c7bcedbe56f4fee3ad4966bd6b0169048e85fa4; do not count brand, merchant or category copies separately. No legal-supplier identity verification. Held 2025 composition says Glycerin, Water, Ginseng Extract; current returned INCI additionally names Sodium Benzoate and Potassium Sorbate and specifies Panax Ginseng Root Extract. Preserve both assertions without overwriting attribution or composition.",
+  "next_missing_field": "Explicit currency code or named currency for the 19.33 selected 2 oz offer; exact SKU/variant ID and pack-specific stock state also remain missing.",
+  "counting_caution": "Frozen baseline_numeric remains false and baseline 35/975 is unchanged. One public numeric price with unknown currency does not automatically qualify an incremental distinct priced supplier; reconcile duplicate WSP and Crafter's Choice rows before any approved count. The 14-candidate goal is arithmetic only.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/wsp/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/wsp/packet.json",
+  "evidence_paths": [
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/wsp/source_excerpt.md",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/wsp/product_source.html",
+    "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/wsp/product_source_metadata.json"
+  ],
+  "access_notes": "functions.fetch requested the held public URL with max_age_seconds=0 and returned successful text at 04:54:43 UTC. Robots directives returned at 04:54:42 UTC allowed the public route. A separate plain requests.get of the identical URL returned 429 at 04:54:54.630635 UTC, Retry-After 60. No retries or alternative merchant endpoint accesses followed. The saved raw HTML-named file contains the 429 body, not a successful product snapshot. No browser, login, form, cart, contact or purchase used.",
+  "searches_used": 1,
+  "search_query": "Wholesale Supplies Plus Ginseng Extract Water Soluble 2 oz",
+  "scope_notes": "Exactly one existing candidate investigated. Other option sizes and unit rates were not converted into pack totals; special-order lead time not assigned to a pack; no MOQ inferred. Source describes external-use cosmetic formulation input, not supplement-only goods. No efficacy or certificate verification.",
+  "declared_inputs_read": [
+    "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Adaptogens/wholesale_supplies_plus_ginseng.json",
+    "/home/ubuntu/pcsdbx-current/data/reviews/2026-12-05-capture-efficiency/candidate_pricing_overlap.csv",
+    "/home/ubuntu/pcsdbx-current/docs/research/research_microbiome_pilot_2026-12-04.md"
+  ]
+}

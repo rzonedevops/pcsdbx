@@ -1,0 +1,24 @@
+{
+  "requested_url": "https://trulux.com/products/liplex-22/",
+  "final_url": "https://www.trulux.com/products/liplex-22",
+  "request_started_at_utc": "2026-12-07T04:55:05.236720+00:00",
+  "observed_at_utc": "2026-12-07T04:55:09.434329+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "Age": "0",
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "Content-Encoding": "br",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Mon, 07 Dec 2026 04:55:08 GMT",
+    "Link": "</_next/static/media/0484562807a97172-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/22a5144ee8d83bca-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/7d4881bb7e1bf84d-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/8888a3826f4a3af4-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/b957ea75a84b6ea7-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/cdec7fa3927eb560-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/d9a2293b6b8212a5-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/e4af272ccee01ff0-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/e968576f28c5073a-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/eafabf029ad39a43-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/css/de398d7988ca6349.css?dpl=dpl_HwPUkeP3TxWWEMJq3qHQKXnzxGFT>; rel=preload; as=\"style\", </_next/static/css/14b11a1d6582b002.css?dpl=dpl_HwPUkeP3TxWWEMJq3qHQKXnzxGFT>; rel=preload; as=\"style\"",
+    "Server": "Vercel",
+    "Strict-Transport-Security": "max-age=63072000",
+    "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "X-Matched-Path": "/[locale]/products/[slug]",
+    "X-Nextjs-Rewritten-Path": "/en/products/liplex-22",
+    "X-Powered-By": "Next.js",
+    "X-Vercel-Cache": "MISS",
+    "X-Vercel-Id": "gru1::sin1::slp5t-1796619307997-eb70c9366ee2",
+    "Transfer-Encoding": "chunked"
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "source_path": "listings/Raw_Materials/Hair_Care_Actives/lipotec_hair_peptides.json",
+    "source_sha256": "7b78374ef5d84720b843ce4d11b4100c5cb649785dec5b5e5cab8d7efed96799",
+    "message": "Expecting ',' delimiter: line 34 column 3 (char 1879)",
+    "line": 34,
+    "column": 3,
+    "char_offset": 1879,
+    "context": [
+      {
+        "line": 32,
+        "text": "  },"
+      },
+      {
+        "line": 33,
+        "text": "  \"notes\": \"Lipotec, a division of Lubrizol's personal care business based in Barcelona, Spain, is a world leader in peptide-based cosmetic actives for both skin and hair care. Their hair care peptide portfolio includes anti-hair loss actives, hair fibre-strengthening peptides, and scalp stimulation ingredients, all backed by rigorous clinical and in-vitro testing. As part of the Lubrizol family, Lipotec benefits from global distribution, regulatory expertise, and formulation support, making them a go-to partner for premium, science-backed hair care formulations.\""
+      },
+      {
+        "line": 34,
+        "text": "  \"website\": \"www.lipotec.com\","
+      },
+      {
+        "line": 35,
+        "text": "  \"specializations\": ["
+      },
+      {
+        "line": 36,
+        "text": "    \"Synthetic hair growth peptides\","
+      }
+    ]
+  },
+  {
+    "source_path": "listings/Raw_Materials/Texture_Modifiers/ashland_texture_modifiers.json",
+    "source_sha256": "1a6bc714ab9bacd9b16b6665645b26d53d6e51513914d84ff119d28fa7668a5a",
+    "message": "Expecting ',' delimiter: line 18 column 5 (char 655)",
+    "line": 18,
+    "column": 5,
+    "char_offset": 655,
+    "context": [
+      {
+        "line": 16,
+        "text": "    \"Bio-based polymer systems\","
+      },
+      {
+        "line": 17,
+        "text": "    \"Specialty film formers for color cosmetics\""
+      },
+      {
+        "line": 18,
+        "text": "    \"Natrosol™ hydroxyethylcellulose (HEC) — industry-standard thickener and texture modifier\","
+      },
+      {
+        "line": 19,
+        "text": "    \"Klucel™ hydroxypropylcellulose (HPC) — film former and thermosensitive thickener\","
+      },
+      {
+        "line": 20,
+        "text": "    \"Benecel™ hydroxypropyl methylcellulose (HPMC) — biodegradable texture and film former\","
+      }
+    ]
+  },
+  {
+    "source_path": "listings/Raw_Materials/Texture_Modifiers/dow_personal_care_texture.json",
+    "source_sha256": "bb4d2067269433519eb6fc1187d4cd631f046374c76669bc2016986f234098c2",
+    "message": "Expecting ',' delimiter: line 18 column 3 (char 649)",
+    "line": 18,
+    "column": 3,
+    "char_offset": 649,
+    "context": [
+      {
+        "line": 16,
+        "text": "    \"Silicone elastomers\","
+      },
+      {
+        "line": 17,
+        "text": "    \"Silicone alternatives for sustainable formulation\""
+      },
+      {
+        "line": 18,
+        "text": "  \"country\": \"USA\","
+      },
+      {
+        "line": 19,
+        "text": "  \"website\": \"www.dow.com/personal-care\","
+      },
+      {
+        "line": 20,
+        "text": "  \"specializations\": ["
+      }
+    ]
+  },
+  {
+    "source_path": "listings/Raw_Materials/Texture_Modifiers/lubrizol_sensory_division.json",
+    "source_sha256": "727b1cdbd5cea2260df0590dbd691ed6b1a2ab2987af6a2fc5f000ede2e7789f",
+    "message": "Expecting ',' delimiter: line 19 column 5 (char 699)",
+    "line": 19,
+    "column": 5,
+    "char_offset": 699,
+    "context": [
+      {
+        "line": 17,
+        "text": "    \"Texture enhancers\","
+      },
+      {
+        "line": 18,
+        "text": "    \"Pharmaceutical-grade topical formulation polymers\""
+      },
+      {
+        "line": 19,
+        "text": "    \"Carbopol® carbomer polymers — the global industry standard for rheology modification\","
+      },
+      {
+        "line": 20,
+        "text": "    \"Noveon® polycarbophil for mucoadhesive and ophthalmic-grade applications\","
+      },
+      {
+        "line": 21,
+        "text": "    \"Styleze™ film former range for styling, long-wear, and barrier applications\","
+      }
+    ]
+  },
+  {
+    "source_path": "listings/Raw_Materials/Texture_Modifiers/nouryon_texture_solutions.json",
+    "source_sha256": "57878bcc8d06dfc2a47cffd6c40b00a3db397e110181e263020da85f102131d9",
+    "message": "Expecting ',' delimiter: line 18 column 5 (char 746)",
+    "line": 18,
+    "column": 5,
+    "char_offset": 746,
+    "context": [
+      {
+        "line": 16,
+        "text": "    \"Sustainable texture ingredients with clean profiles\","
+      },
+      {
+        "line": 17,
+        "text": "    \"ISCC PLUS certified ingredients for responsible sourcing\""
+      },
+      {
+        "line": 18,
+        "text": "    \"ISCC PLUS certified ingredients for responsible sourcing\","
+      },
+      {
+        "line": 19,
+        "text": "    \"Bermocoll™ cellulose ethers for thickening and texture modification\","
+      },
+      {
+        "line": 20,
+        "text": "    \"Amaze™ biopolymer film former — sustainable alternative to synthetic film formers\""
+      }
+    ]
+  }
+]

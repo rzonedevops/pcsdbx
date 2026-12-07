@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Conservative cognitive catalog v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_revision", "revision_id", "dataset_version", "normalization_policy", "suppliers", "categories", "listings", "claims", "evidence", "ingredients", "products", "offers", "certificates", "documents", "quality_summary"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "source_revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "revision_id": {"$ref": "#/definitions/sha256"},
+    "dataset_version": {"type": "string", "pattern": "^1\\.0\\.0\\+sha256\\.[0-9a-f]{64}$"},
+    "normalization_policy": {"type": "object", "additionalProperties": {"type": "string"}},
+    "suppliers": {"type": "array", "items": {"$ref": "#/definitions/supplier"}},
+    "categories": {"type": "array", "items": {"$ref": "#/definitions/category"}},
+    "listings": {"type": "array", "items": {"$ref": "#/definitions/listing"}},
+    "claims": {"type": "array", "items": {"$ref": "#/definitions/claim"}},
+    "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}},
+    "documents": {"type": "array", "items": {"$ref": "#/definitions/document"}},
+    "ingredients": {"type": "array", "maxItems": 0},
+    "products": {"type": "array", "maxItems": 0},
+    "offers": {"type": "array", "maxItems": 0},
+    "certificates": {"type": "array", "maxItems": 0},
+    "quality_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["counts", "field_gaps", "diagnostic_counts", "schema_failures", "duplicate_name_candidates", "duplicate_domain_candidates", "taxonomy_conflicts", "source_hash_root", "manifest_validation"],
+      "properties": {
+        "counts": {"$ref": "#/definitions/counts"},
+        "field_gaps": {"$ref": "#/definitions/counts"},
+        "diagnostic_counts": {"$ref": "#/definitions/counts"},
+        "schema_failures": {"type": "array", "items": {"type": "object", "required": ["listing_id", "source_path", "diagnostics"], "properties": {"listing_id": {"$ref": "#/definitions/id"}, "source_path": {"type": "string"}, "diagnostics": {"$ref": "#/definitions/diagnostics"}}}},
+        "duplicate_name_candidates": {"type": "array", "items": {"type": "object", "required": ["normalized_name", "listing_ids"], "properties": {"normalized_name": {"type": "string"}, "listing_ids": {"$ref": "#/definitions/ids"}}}},
+        "duplicate_domain_candidates": {"type": "array", "items": {"type": "object", "required": ["website_host", "listing_ids"], "properties": {"website_host": {"type": "string"}, "listing_ids": {"$ref": "#/definitions/ids"}}}},
+        "taxonomy_conflicts": {"type": "array", "items": {"type": "object"}},
+        "source_hash_root": {"$ref": "#/definitions/sha256"},
+        "manifest_validation": {"type": "object", "required": ["first_party_sources_represented", "unrepresented_sources", "missing_sources", "excluded_generated_and_dependencies"], "properties": {"first_party_sources_represented": {"type": "integer", "minimum": 0}, "unrepresented_sources": {"$ref": "#/definitions/strings"}, "missing_sources": {"$ref": "#/definitions/strings"}, "excluded_generated_and_dependencies": {"const": true}}}
+      }
+    }
+  },
+  "definitions": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nullable_sha256": {"anyOf": [{"$ref": "#/definitions/sha256"}, {"type": "null"}]},
+    "id": {"type": "string", "pattern": "^(supplier|category|listing|claim|evidence|ingredient|product|offer|certificate|document)_[0-9a-f]{64}$"},
+    "nullable_id": {"anyOf": [{"$ref": "#/definitions/id"}, {"type": "null"}]},
+    "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/definitions/id"}},
+    "strings": {"type": "array", "items": {"type": "string"}},
+    "status": {"type": "string", "enum": ["asserted", "unverified"]},
+    "nullable_string": {"type": ["string", "null"]},
+    "nullable_size": {"type": ["integer", "null"], "minimum": 0},
+    "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "diagnostics": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["code", "field", "message"], "properties": {"code": {"type": "string"}, "field": {"type": "string"}, "message": {"type": "string"}}}},
+    "supplier": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "display_name", "aliases", "website_hosts", "listing_ids", "identity_status", "identity_basis", "asserted_role_tags", "evidence_status"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "display_name": {"$ref": "#/definitions/nullable_string"}, "aliases": {"$ref": "#/definitions/strings"}, "website_hosts": {"$ref": "#/definitions/strings"}, "listing_ids": {"$ref": "#/definitions/ids"}, "identity_status": {"const": "candidate"}, "identity_basis": {"enum": ["asserted_name_and_host_set", "isolated_unnamed_source"]}, "asserted_role_tags": {"$ref": "#/definitions/strings"}, "evidence_status": {"$ref": "#/definitions/status"}}
+    },
+    "category": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "path", "listing_ids", "source_page_references", "evidence_status"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "path": {"type": "string"}, "listing_ids": {"$ref": "#/definitions/ids"}, "source_page_references": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["evidence_id", "field", "source_payload", "evidence_status"], "properties": {"evidence_id": {"$ref": "#/definitions/id"}, "field": {"type": "string"}, "source_payload": {"type": "object"}, "evidence_status": {"$ref": "#/definitions/status"}}}}, "evidence_status": {"$ref": "#/definitions/status"}}
+    },
+    "listing": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "supplier_id", "category_id", "source_path", "source_sha256", "source_payload", "source_bytes_base64", "decimal_value_paths", "evidence_ids", "validation_status", "diagnostics", "evidence_status"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "supplier_id": {"$ref": "#/definitions/nullable_id"}, "category_id": {"$ref": "#/definitions/nullable_id"}, "source_path": {"type": "string"}, "source_sha256": {"$ref": "#/definitions/nullable_sha256"}, "source_payload": {}, "source_bytes_base64": {"$ref": "#/definitions/nullable_string"}, "decimal_value_paths": {"$ref": "#/definitions/strings"}, "evidence_ids": {"$ref": "#/definitions/ids"}, "validation_status": {"enum": ["valid", "invalid"]}, "diagnostics": {"$ref": "#/definitions/diagnostics"}, "evidence_status": {"$ref": "#/definitions/status"}}
+    },
+    "claim": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "listing_id", "supplier_id", "field", "value", "known_schema_field", "evidence_ids", "evidence_status"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "listing_id": {"$ref": "#/definitions/id"}, "supplier_id": {"$ref": "#/definitions/nullable_id"}, "field": {"type": "string"}, "value": {}, "known_schema_field": {"type": "boolean"}, "evidence_ids": {"$ref": "#/definitions/ids"}, "evidence_status": {"$ref": "#/definitions/status"}}
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "source_path", "source_sha256", "kind", "evidence_status", "verification_scope"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "source_path": {"type": "string"}, "source_sha256": {"$ref": "#/definitions/nullable_sha256"}, "kind": {"type": "string"}, "evidence_status": {"$ref": "#/definitions/status"}, "verification_scope": {"const": "repository_bytes_only"}}
+    },
+    "document": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "source_path", "source_sha256", "size_bytes", "kind", "evidence_id", "evidence_status", "source_status"],
+      "properties": {"id": {"$ref": "#/definitions/id"}, "source_path": {"type": "string"}, "source_sha256": {"$ref": "#/definitions/nullable_sha256"}, "size_bytes": {"$ref": "#/definitions/nullable_size"}, "kind": {"type": "string"}, "evidence_id": {"$ref": "#/definitions/id"}, "evidence_status": {"$ref": "#/definitions/status"}, "source_status": {"enum": ["retained", "missing"]}}
+    }
+  }
+}

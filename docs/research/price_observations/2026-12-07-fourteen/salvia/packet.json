@@ -1,0 +1,50 @@
+{
+  "slug": "salvia",
+  "name": "Salvia Cosmeceuticals / Shoprythm",
+  "candidate_id": "supplier_30f2c3841860817f99db8a945702b309223792dc1db0f6749cf5ae64fd87093d",
+  "target_product": "Alpha arbutin powder",
+  "category": "Raw_Materials/Alpha_Arbutin",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Alpha_Arbutin/salvia_cosmeceuticals_alpha_arbutin.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:54:48Z",
+  "price_observations": [
+    {
+      "amount": "1569",
+      "currency": null,
+      "pack": "30G",
+      "sku_variant": null,
+      "availability": "Unknown per variant: extracted page contains 75-items-in-stock text and mutually exclusive stock template states. Amount is the product-details listed MRP, not a confirmed selling price.",
+      "source_url": "https://www.shoprythm.com/products/alpha-arbutin-powder",
+      "currency_support": "Product-details row explicitly says MRP (Rs); no ISO currency code was observed. Currency left unknown rather than inferring INR from India."
+    },
+    {
+      "amount": "20860",
+      "currency": null,
+      "pack": "1kg",
+      "sku_variant": null,
+      "availability": "Unknown per variant: extracted page contains 75-items-in-stock text and mutually exclusive stock template states. Amount is the product-details listed MRP, not a confirmed selling price.",
+      "source_url": "https://www.shoprythm.com/products/alpha-arbutin-powder",
+      "currency_support": "Product-details row explicitly says MRP (Rs); no ISO currency code was observed. Currency left unknown rather than inferring INR from India."
+    },
+    {
+      "amount": "652.00",
+      "currency": null,
+      "pack": null,
+      "sku_variant": null,
+      "availability": "Unknown per variant; displayed price cannot safely be mapped to a selected pack from the returned extraction. Not counted as a pack-specific offer.",
+      "source_url": "https://www.shoprythm.com/products/alpha-arbutin-powder",
+      "currency_support": "Displayed as Rs.652.00; no ISO currency code observed, so currency remains unknown."
+    }
+  ],
+  "source_urls": [
+    "https://www.shoprythm.com/products/alpha-arbutin-powder",
+    "https://www.shoprythm.com/robots.txt",
+    "https://www.shoprythm.com/products/alpha-arbutin-powder.js"
+  ],
+  "identity_notes": "Held listing names Salvia Cosmeceuticals Private Limited and tags manufacturer. Current merchant page markets MYOC cosmetic-grade Alpha Arbutin Powder, states packed by Salvia Cosmeceuticals in New Delhi, and uses a combined Manufacturer / Packer / Importer field naming Salvia Cosmeceuticals Private Limited. Preserve the distinction: manufacturing role is not independently established. Breadcrumb links to an alternate myoc-alpha-arbutin-powder slug, not evidence of another supplier. Salvia, Shoprythm, Shop Rythm, shoprythmindia and MYOC aliases had no name-normalized matches among the frozen 35 numeric-priced names; this is not legal-entity verification.",
+  "next_missing_field": "Explicit ISO currency code for the source's Rs amounts; then current selling-price-to-pack SKU/variant mapping and reliable variant stock state. Public raw product page and .js feed attempts were blocked by HTTP 429 after successful core extraction; no bypass or retry.",
+  "counting_caution": "Frozen selected-ID numeric remains false and baseline 35/975 is unchanged. Public prices are two pack-linked listed MRPs with unknown ISO currency plus one unmapped displayed price, not a verified complete offer. Do not treat 14 as a preverified supplier list, count Salvia/Shoprythm/MYOC aliases separately, infer MOQ from packs, or assume a distinct-supplier increment or legal-supplier verification.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/salvia/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/salvia/packet.json"
+}

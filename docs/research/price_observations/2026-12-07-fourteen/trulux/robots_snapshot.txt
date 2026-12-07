@@ -1,0 +1,24 @@
+URL: https://trulux.com/robots.txt
+Observed at UTC: 2026-12-07T04:54:51.777225+00:00
+HTTP: 200
+Final URL: https://www.trulux.com/robots.txt
+
+User-Agent: *
+Allow: /
+Disallow: /account
+Disallow: /cart
+Disallow: /checkout
+Disallow: /sign-in
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify-email
+Disallow: /activate-account
+Disallow: /auth
+Disallow: /organizations
+Disallow: /search
+Disallow: /api
+
+Host: https://www.trulux.com
+Sitemap: https://www.trulux.com/sitemap.xml
+

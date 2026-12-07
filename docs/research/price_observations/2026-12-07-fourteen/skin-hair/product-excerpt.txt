@@ -1,0 +1,328 @@
+URL: https://skinandhairmanufacturinghub.com/product/tranexamic-acid/
+Observed at UTC: 2026-12-07T04:55:26.799035+00:00
+HTTP: 200
+SHA256: 4d6eac9976c2bfb53546d97175ddea856f02d2baf9e394e5b7f0dfb099b4bd69
+
+PUBLIC PRODUCT JSON-LD
+
+[{"@context":"https:\/\/schema.org\/","@type":"Product","@id":"https:\/\/skinandhairmanufacturinghub.com\/product\/tranexamic-acid\/#Product","url":"https:\/\/skinandhairmanufacturinghub.com\/product\/tranexamic-acid\/","name":"Tranexamic Acid","sku":"SHMH 013","description":"Tranexamic Acid is a synthetic derivative of lysine with a structure partially similar to that of Tyrosine. It is suitable for all kinds of skin.","offers":{"@type":"AggregateOffer","lowPrice":25.920000000000002,"highPrice":76.799999999999997,"priceCurrency":"GBP","availability":"https:\/\/schema.org\/InStock","offerCount":3},"mpn":"607","brand":{"@type":"Brand","name":"Skin and Hair Manufacturing Hub"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.00","reviewCount":1},"review":[{"@type":"Review","author":{"@type":"Person","name":"Green2glow"},"datePublished":"2022-01-01 21:47:39","description":"This is a good ingredients for hyperpigmentation, I combined it with vitamin B3 and NAG to make a serum and it works really well, shipping was quick and I love the packaging as well.","reviewRating":{"@type":"Rating","bestRating":"5","ratingValue":"5","worstRating":"1"}}],"image":[{"@type":"ImageObject","@id":"https:\/\/skinandhairmanufacturinghub.com\/product\/tranexamic-acid\/#primaryimage","url":"https:\/\/skinandhairmanufacturinghub.com\/wp-content\/uploads\/2021\/03\/Tranexamic-acid--1200x1055.jpg","width":"1200","height":"1055","caption":"Tranexamic Acid"},{"@type":"ImageObject","url":"https:\/\/skinandhairmanufacturinghub.com\/wp-content\/uploads\/2021\/03\/Tranexamic-acid--1200x900.jpg","width":"1200","height":"900","caption":"Tranexamic Acid"},{"@type":"ImageObject","url":"https:\/\/skinandhairmanufacturinghub.com\/wp-content\/uploads\/2021\/03\/Tranexamic-acid--1200x675.jpg","width":"1200","height":"675","caption":"Tranexamic Acid"},{"@type":"ImageObject","url":"https:\/\/skinandhairmanufacturinghub.com\/wp-content\/uploads\/2021\/03\/Tranexamic-acid--631x631.jpg","width":"631","height":"631","caption":"Tranexamic Acid"}]}]
+
+
+RETURNED PAGE TEXT
+Tranexamic Acid | Skin and Hair Manufacturing Hub
+Skip to content
+Tranexamic Acid
+Rated
+5.00
+out of 5 based on
+1
+customer rating
+(
+1
+customer review)
+Tranxeanamic Acid is a synthetic derivative of lysine with a structure partially similar to that of Tyrosine.
+Weight
+Choose an option
+30g
+50g
+100g
+Clear
+Tranexamic Acid quantity
+Add to basket
+Description
+Additional information
+SDS and Technical Data
+Shipping & Returns Info
+Reviews (1)
+Description
+Tranexamic Acid is a synthetic derivative of lysine with a structure partially similar to that of Tyrosine.
+Confirmed by clinical trials, Tranexamic Acid is suitable for all kinds of skin and can remove pigmentation, whitening, and lighten spots, such as, pigmentation after sun exposure, dark spots (chloasma, freckles, senile lentils, etc.), sensitive skin, acne and inflammation, post-operative care after laser, pulse light treatment, etc.
+0.5-3%
+– It can be added directly in water phase prior to emulsification.
+– It can be used at high temperature.
+– It should be used at condition of pH 3-9.
+Want to know more about this ingredient, it’s benefits, uses, changes to any rules and regulations and more?
+Why not join our
+SHMH Chat Club on Facebook
+!
+You’ll learn more about each ingredient we sell and hear from Anne our Cosmetic Formulator and expert.
+There’s also the opportunity to chat with like-minded people and professionals using our ingredients currently.
+Make sure you check out the full list of ingredients we currently sell online by visiting our
+Ingredients Shop
+.
+Additional information
+Weight
+10 kg
+Weight
+30g, 50g, 100g
+SDS and Technical Data
+COA–Tranxeanamic acid RC V2
+MSDS Tranxenamic acid
+Shipping & Returns Info
+POSTAGE INFO:
+There are two weight-based postage options for you when you order:
+Next Day Delivery
+on items ordered before 11am Monday-Friday for £8.95.
+(You will need to enter your postcode to get the actual charge as depending on how many items and the weight it is possible this could be higher.)
+Standard Delivery
+on items ordered before 11am Monday-Friday for £4.95.
+(You will need to enter your postcode to get the actual charge as depending on how many items and the weight it is possible this could be higher.)
+If you’re looking to order a large number of the same item or have a big order please contact us directly to discuss the best option for you either by phone 01707 331 808 or email
+contact@skinandhairmanufacturinghub.com
+Check out our full
+Shipping & Returns Policy
+for more information.
+SHIPPING INFO:
+Our aim is to dispatch your order to you if your order if placed before 11am Monday (not including Bank Holidays) to Friday within 1 day from our site if you’re using our Next Day Delivery Option & 2-4 days from our site if you’re using our Standard Postage Option.
+But depending on when you order the item e.g. over a weekend this could take up to 5 days.
+Check out our full
+Shipping & Returns Policy
+for more information.
+INCORRECT ITEMS SENT OR FAULTY:
+If you have received either a faulty or incorrect item, please email us at
+contact@skinandhairmanufacturinghub.com
+to make us aware of the issue within 24 hours of receipt of your products, in your email be sure to include your order number, photo evidence, a small description of the issue and any other relevant information such as batch codes. Customers may return any incorrect item/s within 7 days and receive a full refund of the cost of those goods including return shipping cost with proof of postage is supplied, provided they remain in merchantable condition and are unopened in original packaging with tamper seal intact.
+Check out our full
+Shipping & Returns Policy
+for more information.
+ORDER ERROR:
+If you have ordered in error, please email us at
+contact@skinandhairmanufacturinghub.com
+to make us aware of the issue within 24 hours of receipt of your products, in your email be sure to include your order number. Customers may return any incorrect item/s within 7 days and receive a full refund of the cost of those goods provided they remain in merchantable condition and are unopened in original packaging with tamper seal intact. We regret that we cannot refund any outbound or inbound shipping.
+Check out our full
+Shipping & Returns Policy
+for more information.
+1 review for
+Tranexamic Acid
+Rated
+5
+out of 5
+Green2glow
+–
+1 January 2022
+This is a good ingredients for hyperpigmentation, I combined it with vitamin B3 and NAG to make a serum and it works really well, shipping was quick and I love the packaging as well.
+Add a review
+Cancel reply
+Your rating
+*
+Rate…
+Perfect
+Good
+Average
+Not that bad
+Very poor
+Your review
+*
+Name
+*
+Email
+*
+Save my name, email, and website in this browser for the next time I comment.
+Related products
+Niacinamide PC- Cosmetic Grade Vitamin B3 for Professional Formulations
+£
+8.00
+–
+£
+45.00
+Price range: £8.00 through £45.00
+Select options
+This product has multiple variants. The options may be chosen on the product page
+Hydraprotectol: Deep Hydration for Soft, Supple Skin
+£
+12.45
+–
+£
+33.60
+Price range: £12.45 through £33.60
+Select options
+This product has multiple variants. The options may be chosen on the product page
+Kojic Acid Dipalmitate: The Key Ingredient for a Brighter Complexion
+£
+20.00
+–
+£
+36.00
+Price range: £20.00 through £36.00
+Select options
+This product has multiple variants. The options may be chosen on the product page
+Azelaic Acid: The Ultimate Ingredient for Smooth, Even Skin Tone
+Rated
+5.00
+out of 5
+£
+6.92
+–
+£
+11.48
+Price range: £6.92 through £11.48
+Select options
+This product has multiple variants. The options may be chosen on the product page
+
+VARIATION DATA
+[
+  {
+    "product_id": "607",
+    "variations": [
+      {
+        "attributes": {
+          "attribute_pa_weight": "30g"
+        },
+        "availability_html": "",
+        "backorders_allowed": false,
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "dimensions_html": "N/A",
+        "display_price": 25.92,
+        "display_regular_price": 25.92,
+        "gallery_image_ids": [],
+        "gallery_images_html": "",
+        "image": {
+          "title": "Tranexamic Acid",
+          "caption": "",
+          "url": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "alt": "Tranexamic Acid",
+          "src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg",
+          "srcset": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg 600w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x264.jpg 300w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg 631w",
+          "sizes": "(max-width: 600px) 100vw, 600px",
+          "full_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "full_src_w": 631,
+          "full_src_h": 555,
+          "gallery_thumbnail_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--100x100.jpg",
+          "gallery_thumbnail_src_w": 100,
+          "gallery_thumbnail_src_h": 100,
+          "thumb_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x300.jpg",
+          "thumb_src_w": 300,
+          "thumb_src_h": 300,
+          "src_w": 600,
+          "src_h": 528
+        },
+        "image_id": 499,
+        "is_downloadable": false,
+        "is_in_stock": true,
+        "is_purchasable": true,
+        "is_sold_individually": "no",
+        "is_virtual": false,
+        "max_qty": "",
+        "min_qty": 1,
+        "price_html": "<span class=\"price\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&pound;</span>25.92</bdi></span></span>",
+        "sku": "SHMH 013-30",
+        "variation_description": "",
+        "variation_id": 816,
+        "variation_is_active": true,
+        "variation_is_visible": true,
+        "weight": "30",
+        "weight_html": "30 kg"
+      },
+      {
+        "attributes": {
+          "attribute_pa_weight": "50g"
+        },
+        "availability_html": "",
+        "backorders_allowed": false,
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "dimensions_html": "N/A",
+        "display_price": 40.8,
+        "display_regular_price": 40.8,
+        "gallery_image_ids": [],
+        "gallery_images_html": "",
+        "image": {
+          "title": "Tranexamic Acid",
+          "caption": "",
+          "url": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "alt": "Tranexamic Acid",
+          "src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg",
+          "srcset": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg 600w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x264.jpg 300w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg 631w",
+          "sizes": "(max-width: 600px) 100vw, 600px",
+          "full_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "full_src_w": 631,
+          "full_src_h": 555,
+          "gallery_thumbnail_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--100x100.jpg",
+          "gallery_thumbnail_src_w": 100,
+          "gallery_thumbnail_src_h": 100,
+          "thumb_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x300.jpg",
+          "thumb_src_w": 300,
+          "thumb_src_h": 300,
+          "src_w": 600,
+          "src_h": 528
+        },
+        "image_id": 499,
+        "is_downloadable": false,
+        "is_in_stock": true,
+        "is_purchasable": true,
+        "is_sold_individually": "no",
+        "is_virtual": false,
+        "max_qty": "",
+        "min_qty": 1,
+        "price_html": "<span class=\"price\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&pound;</span>40.80</bdi></span></span>",
+        "sku": "SHMH 013-50",
+        "variation_description": "",
+        "variation_id": 817,
+        "variation_is_active": true,
+        "variation_is_visible": true,
+        "weight": "50",
+        "weight_html": "50 kg"
+      },
+      {
+        "attributes": {
+          "attribute_pa_weight": "100g"
+        },
+        "availability_html": "",
+        "backorders_allowed": false,
+        "dimensions": {
+          "length": "",
+          "width": "",
+          "height": ""
+        },
+        "dimensions_html": "N/A",
+        "display_price": 76.8,
+        "display_regular_price": 76.8,
+        "gallery_image_ids": [],
+        "gallery_images_html": "",
+        "image": {
+          "title": "Tranexamic Acid",
+          "caption": "",
+          "url": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "alt": "Tranexamic Acid",
+          "src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg",
+          "srcset": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--600x528.jpg 600w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x264.jpg 300w, https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg 631w",
+          "sizes": "(max-width: 600px) 100vw, 600px",
+          "full_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid-.jpg",
+          "full_src_w": 631,
+          "full_src_h": 555,
+          "gallery_thumbnail_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--100x100.jpg",
+          "gallery_thumbnail_src_w": 100,
+          "gallery_thumbnail_src_h": 100,
+          "thumb_src": "https://skinandhairmanufacturinghub.com/wp-content/uploads/2021/03/Tranexamic-acid--300x300.jpg",
+          "thumb_src_w": 300,
+          "thumb_src_h": 300,
+          "src_w": 600,
+          "src_h": 528
+        },
+        "image_id": 499,
+        "is_downloadable": false,
+        "is_in_stock": true,
+        "is_purchasable": true,
+        "is_sold_individually": "no",
+        "is_virtual": false,
+        "max_qty": "",
+        "min_qty": 1,
+        "price_html": "<span class=\"price\"><span class=\"woocommerce-Price-amount amount\"><bdi><span class=\"woocommerce-Price-currencySymbol\" translate=\"no\" dir=\"auto\">&pound;</span>76.80</bdi></span></span>",
+        "sku": "SHMH 013-100",
+        "variation_description": "",
+        "variation_id": 818,
+        "variation_is_active": true,
+        "variation_is_visible": true,
+        "weight": "100",
+        "weight_html": "100 kg"
+      }
+    ]
+  }
+]

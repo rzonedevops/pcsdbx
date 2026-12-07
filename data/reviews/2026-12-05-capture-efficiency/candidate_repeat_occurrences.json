@@ -1,0 +1,7 @@
+{
+  "input": "data/reviews/2026-12-05/listing_inventory.csv",
+  "distinct_repeated_candidate_ids": 238,
+  "occurrences_for_repeated_ids": 707,
+  "additional_listing_occurrences_beyond_one_per_repeated_id": 469,
+  "interpretation": "Opportunity for reuse, not measured wasted fetches or resolved legal supplier identities."
+}

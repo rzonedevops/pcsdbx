@@ -1,0 +1,65 @@
+{
+  "slug": "xclusive",
+  "name": "Xclusive Organics",
+  "candidate_id": "supplier_3bf6c19c967e30fafe4acbc3846084f387b4dc7ada549b73e4cf7cc18c1cce22",
+  "target_product": "DropCare SRF Saccharomyces/Rice Ferment Filtrate",
+  "category": "Raw_Materials/Probiotics_Ferments",
+  "source_path": "/home/ubuntu/pcsdbx-current/listings/Raw_Materials/Probiotics_Ferments/xclusive_organics_dropcare.json",
+  "baseline_numeric": false,
+  "public_price_status": "public_numeric_captured",
+  "observed_at_utc": "2026-12-07T04:54:52Z",
+  "price_observations": [
+    {
+      "amount": "125.00",
+      "currency": "USD",
+      "pack": null,
+      "sku_variant": null,
+      "availability": "Returned product-page text says 'Sale Sold out'; specific variant inventory unresolved. Conditional dispatch wording does not confirm availability.",
+      "source_url": "https://www.xclusivorganics.com/products/dropcare%C2%AE-srf-saccharomyces-rice-ferment-filtrate",
+      "currency_support": "Primary product-page extraction explicitly says 'Regular price $125.00 USD' and 'Regular price Sale price $125.00 USD', observed 2026-12-07T04:54:52Z. Not inferred from a lone dollar sign."
+    }
+  ],
+  "source_urls": [
+    "https://www.xclusivorganics.com/products/dropcare%C2%AE-srf-saccharomyces-rice-ferment-filtrate",
+    "https://www.xclusivorganics.com/robots.txt",
+    "https://www.xclusivorganics.com/agents.md"
+  ],
+  "identity_notes": "The held URL returns a cosmetic raw-material page under XCLUSIV ORGANICS, now titled Pure Saccharomyces/Rice Ferment Filtrate (SRF), Bulk | Cosmetic Raw Material. Legacy listing says Xclusive Organics, DropCare SRF and United States; current page says trademark XCLUSIV ORGANICS SRF and gives a Toronto, Canada footer address. Preserve rather than overwrite these attribution conflicts. Current full INCI is SACCHAROMYCES/RICE FERMENT FILTRATE, WATER, TREHALOSE, XANTHAN. Same URL and matching ferment description support source continuity but do not prove identical legacy DropCare grade or legal supplier identity. No efficacy/certificate verification performed. Compared Xclusive Organics, XCLUSIV ORGANICS and DropCare against all 35 frozen numeric-priced candidate names: no matching name or evident alias found. A separate frozen numeric-false row, supplier_c5a4e1de9bca37bc1de4a0b95bbe25d0e703f8148191967577a2421be28782bb, is named Xclusive Organics - DropCare SRF Saccharomyces/Rice Ferment and is a probable merchant/product duplicate, not a second supplier increment.",
+  "next_missing_field": "Exact purchasable SKU/variant and the pack to which USD 125.00 applies; page lists 1kg/bag and 15kg/barrel without mapping that price to either. Then resolve variant availability and legacy DropCare-to-current-SRF grade continuity. MOQ remains unknown.",
+  "counting_caution": "Frozen selected ID remains baseline_numeric=false and frozen 35/975 is unchanged. This is one public numeric observation, not a verified comparable pack offer, legal-supplier verification or automatic gain toward 49/975. Do not infer USD 125/kg, map the price to either listed pack, count the duplicate product-name row, or infer MOQ from pack size. No contact or quote request was made.",
+  "findings_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/xclusive/findings.md",
+  "packet_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/xclusive/packet.json",
+  "evidence_snapshot_path": "/home/ubuntu/pcsdbx-14-candidates-2026-12-07/xclusive/source_snapshot.md",
+  "source_observations": [
+    {
+      "url": "https://www.xclusivorganics.com/products/dropcare%C2%AE-srf-saccharomyces-rice-ferment-filtrate",
+      "observed_at_utc": "2026-12-07T04:54:52Z",
+      "method": "functions.fetch with max_age_seconds=0",
+      "status": "success",
+      "returned_length_chars": 3470,
+      "truncated": false
+    },
+    {
+      "url": "https://www.xclusivorganics.com/robots.txt",
+      "observed_at_utc": "2026-12-07T04:54:45Z",
+      "method": "functions.fetch",
+      "status": "success"
+    },
+    {
+      "url": "https://www.xclusivorganics.com/agents.md",
+      "observed_at_utc": "2026-12-07T04:54:51Z",
+      "method": "functions.fetch with max_age_seconds=0",
+      "status": "success"
+    }
+  ],
+  "access_limitation": "Robots allows public product HTML. Agent rules returned alongside the product require agent identification and Web Bot Auth for server-to-server requests. No supported Web Bot Auth credential/signing interface was exposed by fetch, so no further merchant requests were made and no workaround was attempted. The successfully returned public extraction is retained; pack/variant/inventory details were not resolved through additional feeds.",
+  "research_scope": "Exactly one held candidate. One targeted search, one primary product HTML page, and two access-rule documents. No shared browser, login, contact, form, cart or purchase. No repository edits, catalog commands, git or tests.",
+  "frozen_inputs": {
+    "candidate_csv": "/home/ubuntu/pcsdbx-current/data/reviews/2026-12-05-capture-efficiency/candidate_pricing_overlap.csv",
+    "selected_has_numeric_price_indication": false,
+    "selected_has_numeric_currency_text": false,
+    "selected_listing_files": 2,
+    "microbiome_dossier": "/home/ubuntu/pcsdbx-current/docs/research/research_microbiome_pilot_2026-12-04.md",
+    "dossier_relevance": "Read; no Xclusive-specific commercial verification and no field gap filled by its historical observations."
+  }
+}

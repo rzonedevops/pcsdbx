@@ -1,0 +1,1279 @@
+{
+  "proposal_only": true,
+  "revision": "b3cf34a1fa6b0a61efeea3dfade31b4034c73ca3",
+  "mapping_version": "proposal-1",
+  "legacy_records_modified": false,
+  "proposed_v2_source_type_enum": [
+    "website",
+    "manual_entry",
+    "api",
+    "scraper",
+    "web_search",
+    "research_document",
+    "industry_research",
+    "unknown"
+  ],
+  "unobserved_legacy_enum_values": [
+    "website",
+    "api",
+    "scraper"
+  ],
+  "policy": "A controlled source type classifies an assertion; it never supplies trust, identity, a verified URL, capture date, or a qualified offer. Keep raw labels and provenance pointers independently.",
+  "mapping": [
+    {
+      "observed_value": "manual_entry",
+      "observed_presence": "present",
+      "files": 158,
+      "invalid_v1_enum_files": 0,
+      "proposed_v2_source_type": "manual_entry",
+      "asserted_source_reference": null,
+      "raw_source_label": "manual_entry",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Retain the asserted entry label; it proves neither human review nor authenticity.",
+      "example_paths": [
+        "listings/Business_Services/Auditing/1790_1102249.json",
+        "listings/Business_Services/Contract_Manufacturing/1790_1102039.json",
+        "listings/Business_Services/Contract_Manufacturing/1790_colorlab_private_label.json"
+      ]
+    },
+    {
+      "observed_value": null,
+      "observed_presence": "missing",
+      "files": 91,
+      "invalid_v1_enum_files": 0,
+      "proposed_v2_source_type": "unknown",
+      "asserted_source_reference": null,
+      "raw_source_label": null,
+      "verification_status": "unverified",
+      "evidence_status": "missing",
+      "reason": "No top-level metadata.data_source present; do not infer it from directory, dates or nested corrupt content.",
+      "example_paths": [
+        "listings/Business_Services/Contract_Manufacturing/biomecentric_microbiome_manufacturing.json",
+        "listings/Business_Services/Contract_Manufacturing/xj_beauty_barrier_oem.json",
+        "listings/Business_Services/Contract_Manufacturing/zerun_cosmetic_barrier_oem.json"
+      ]
+    },
+    {
+      "observed_value": "research_category_expansion_2025-12-03.md",
+      "observed_presence": "present",
+      "files": 90,
+      "invalid_v1_enum_files": 90,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_category_expansion_2025-12-03.md",
+      "raw_source_label": "research_category_expansion_2025-12-03.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Compliance_and_Certification/1813_bureau_veritas_compliance.json",
+        "listings/Business_Services/Compliance_and_Certification/1813_ecocert.json",
+        "listings/Business_Services/Compliance_and_Certification/1813_eurofins_cosmetics.json"
+      ]
+    },
+    {
+      "observed_value": "research_microbiome_modulators_december_2025.md",
+      "observed_presence": "present",
+      "files": 76,
+      "invalid_v1_enum_files": 76,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_microbiome_modulators_december_2025.md",
+      "raw_source_label": "research_microbiome_modulators_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Actives/biomecentric_australia.json",
+        "listings/Raw_Materials/Actives/biotechbeauty_microbiome.json",
+        "listings/Raw_Materials/Actives/biotechbeauty_prebiotics_probiotics_postbiotics.json"
+      ]
+    },
+    {
+      "observed_value": "research_ceramides_adaptogens_2025-12-04.md",
+      "observed_presence": "present",
+      "files": 43,
+      "invalid_v1_enum_files": 43,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_ceramides_adaptogens_2025-12-04.md",
+      "raw_source_label": "research_ceramides_adaptogens_2025-12-04.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Adaptogens/9103_active_concepts_llc_adaptogens.json",
+        "listings/Raw_Materials/Adaptogens/9103_finzelberg_rhodiola.json",
+        "listings/Raw_Materials/Adaptogens/9103_garden_of_naturalsolution_ginseng.json"
+      ]
+    },
+    {
+      "observed_value": "research_labels_sleeves_2025-11-22.md",
+      "observed_presence": "present",
+      "files": 41,
+      "invalid_v1_enum_files": 41,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_labels_sleeves_2025-11-22.md",
+      "raw_source_label": "research_labels_sleeves_2025-11-22.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/avery_dennison.json",
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/avery_dennison_label.json",
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/brook_and_whittle.json"
+      ]
+    },
+    {
+      "observed_value": "high_value_actives_research_dec_9_2025.md",
+      "observed_presence": "present",
+      "files": 38,
+      "invalid_v1_enum_files": 38,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "high_value_actives_research_dec_9_2025.md",
+      "raw_source_label": "high_value_actives_research_dec_9_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Alpha_Arbutin/cosroma_alpha_arbutin.json",
+        "listings/Raw_Materials/Alpha_Arbutin/dsm_nutritional_alpha_arbutin.json",
+        "listings/Raw_Materials/Alpha_Arbutin/glico_nutrition_alpha_arbutin.json"
+      ]
+    },
+    {
+      "observed_value": "research_business_services_expansion_2025-11-29.md",
+      "observed_presence": "present",
+      "files": 38,
+      "invalid_v1_enum_files": 38,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_business_services_expansion_2025-11-29.md",
+      "raw_source_label": "research_business_services_expansion_2025-11-29.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Auditing/bureau_veritas.json",
+        "listings/Business_Services/Auditing/dnv.json",
+        "listings/Business_Services/Auditing/eas_consulting_auditing.json"
+      ]
+    },
+    {
+      "observed_value": "research_adaptogens_squalane_glycerin_2025-12-05.md",
+      "observed_presence": "present",
+      "files": 36,
+      "invalid_v1_enum_files": 36,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_adaptogens_squalane_glycerin_2025-12-05.md",
+      "raw_source_label": "research_adaptogens_squalane_glycerin_2025-12-05.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Adaptogens/active_concepts.json",
+        "listings/Raw_Materials/Adaptogens/artemis_international.json",
+        "listings/Raw_Materials/Adaptogens/croda_beauty_botanicals.json"
+      ]
+    },
+    {
+      "observed_value": "research_specialized_equipment_2025-11-29.md",
+      "observed_presence": "present",
+      "files": 35,
+      "invalid_v1_enum_files": 35,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_specialized_equipment_2025-11-29.md",
+      "raw_source_label": "research_specialized_equipment_2025-11-29.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Filtration_Equipment/ertel_alsop.json",
+        "listings/Equipment/Filtration_Equipment/filtration_systems.json",
+        "listings/Equipment/Filtration_Equipment/filtration_systems_inc.json"
+      ]
+    },
+    {
+      "observed_value": "web_search",
+      "observed_presence": "present",
+      "files": 33,
+      "invalid_v1_enum_files": 33,
+      "proposed_v2_source_type": "web_search",
+      "asserted_source_reference": null,
+      "raw_source_label": "web_search",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Search provenance label only. Keep the original date-bearing label; do not invent a source URL or verified capture date.",
+      "example_paths": [
+        "listings/Business_Services/Testing_and_Quality_Control/1803_alliance_technologies.json",
+        "listings/Business_Services/Testing_and_Quality_Control/1803_certified_laboratories.json",
+        "listings/Business_Services/Testing_and_Quality_Control/1803_cpt_labs.json"
+      ]
+    },
+    {
+      "observed_value": "research_ceramides_2025-11-11.md",
+      "observed_presence": "present",
+      "files": 32,
+      "invalid_v1_enum_files": 32,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_ceramides_2025-11-11.md",
+      "raw_source_label": "research_ceramides_2025-11-11.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Ceramides/9102_bettech_nano_ceramides.json",
+        "listings/Raw_Materials/Ceramides/9102_campo_research_ceramides.json",
+        "listings/Raw_Materials/Ceramides/9102_cobiosa_ceramides.json"
+      ]
+    },
+    {
+      "observed_value": "research_digital_age_protection_december_2025.md",
+      "observed_presence": "present",
+      "files": 30,
+      "invalid_v1_enum_files": 30,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_digital_age_protection_december_2025.md",
+      "raw_source_label": "research_digital_age_protection_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Actives/dsm_firmenich_total_protection.json",
+        "listings/Raw_Materials/Actives/lonza_combined_protection.json",
+        "listings/Raw_Materials/Actives/symrise_360_protection.json"
+      ]
+    },
+    {
+      "observed_value": "research_hyaluronic_acid_2025-12-04.md",
+      "observed_presence": "present",
+      "files": 28,
+      "invalid_v1_enum_files": 28,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_hyaluronic_acid_2025-12-04.md",
+      "raw_source_label": "research_hyaluronic_acid_2025-12-04.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_biohyaluronic_solutions_inc.json",
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_ecohyaluronic_industries.json",
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_htl_biotechnology.json"
+      ]
+    },
+    {
+      "observed_value": "research_hyaluronic_acid_2025-11-13.md",
+      "observed_presence": "present",
+      "files": 26,
+      "invalid_v1_enum_files": 26,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_hyaluronic_acid_2025-11-13.md",
+      "raw_source_label": "research_hyaluronic_acid_2025-11-13.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_alpha_aromatics_hyaluronic_acid.json",
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_bloomage_biotech_hyaluronic_acid.json",
+        "listings/Raw_Materials/Hyaluronic_Acid/9101_hyalogic_hyaluronic_acid.json"
+      ]
+    },
+    {
+      "observed_value": "research_advanced_delivery_systems_feb_2026.md",
+      "observed_presence": "present",
+      "files": 25,
+      "invalid_v1_enum_files": 25,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_advanced_delivery_systems_feb_2026.md",
+      "raw_source_label": "research_advanced_delivery_systems_feb_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Advanced_Delivery_Systems/ashland_delivery.json",
+        "listings/Raw_Materials/Advanced_Delivery_Systems/basf_delivery.json",
+        "listings/Raw_Materials/Advanced_Delivery_Systems/cabot_corporation_delivery.json"
+      ]
+    },
+    {
+      "observed_value": "research_elastin_firming_december_2025.md",
+      "observed_presence": "present",
+      "files": 24,
+      "invalid_v1_enum_files": 24,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_elastin_firming_december_2025.md",
+      "raw_source_label": "research_elastin_firming_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Elastin_Firming_Actives/active_concepts_elastin_firming.json",
+        "listings/Raw_Materials/Elastin_Firming_Actives/ashland.json",
+        "listings/Raw_Materials/Elastin_Firming_Actives/ashland_elastin_firming.json"
+      ]
+    },
+    {
+      "observed_value": "research_homogenizers_mixers_2025-11-14.md",
+      "observed_presence": "present",
+      "files": 24,
+      "invalid_v1_enum_files": 24,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_homogenizers_mixers_2025-11-14.md",
+      "raw_source_label": "research_homogenizers_mixers_2025-11-14.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Homogenizers_and_Mixers/charles_ross.json",
+        "listings/Equipment/Homogenizers_and_Mixers/equipment_charles_ross.json",
+        "listings/Equipment/Homogenizers_and_Mixers/equipment_ebara_mixers.json"
+      ]
+    },
+    {
+      "observed_value": "research_new_packaging_categories_2025-11-27.md",
+      "observed_presence": "present",
+      "files": 24,
+      "invalid_v1_enum_files": 24,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_new_packaging_categories_2025-11-27.md",
+      "raw_source_label": "research_new_packaging_categories_2025-11-27.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Packaging/Compacts/a_packaging_group_compacts.json",
+        "listings/Packaging/Compacts/albea_group.json",
+        "listings/Packaging/Compacts/beyaqi_packaging.json"
+      ]
+    },
+    {
+      "observed_value": "research_antioxidants_2025-11-10.md",
+      "observed_presence": "present",
+      "files": 23,
+      "invalid_v1_enum_files": 23,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_antioxidants_2025-11-10.md",
+      "raw_source_label": "research_antioxidants_2025-11-10.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Antioxidants/acme_hardesty.json",
+        "listings/Raw_Materials/Antioxidants/alkazone_better_health_lab.json",
+        "listings/Raw_Materials/Antioxidants/alpha_aromatics.json"
+      ]
+    },
+    {
+      "observed_value": "web_search_2025-12-06",
+      "observed_presence": "present",
+      "files": 23,
+      "invalid_v1_enum_files": 23,
+      "proposed_v2_source_type": "web_search",
+      "asserted_source_reference": null,
+      "raw_source_label": "web_search_2025-12-06",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Search provenance label only. Keep the original date-bearing label; do not invent a source URL or verified capture date.",
+      "example_paths": [
+        "listings/Raw_Materials/Botanical_Extracts/bio_botanica.json",
+        "listings/Raw_Materials/Botanical_Extracts/blue_sky_botanics.json",
+        "listings/Raw_Materials/Botanical_Extracts/carrubba_inc.json"
+      ]
+    },
+    {
+      "observed_value": "research_ph_adjusters_december_2025.md",
+      "observed_presence": "present",
+      "files": 22,
+      "invalid_v1_enum_files": 22,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_ph_adjusters_december_2025.md",
+      "raw_source_label": "research_ph_adjusters_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/pH_Adjusters/9005_adm_ph_adjusters.json",
+        "listings/Raw_Materials/pH_Adjusters/9005_alfa_aesar_ph_adjusters.json",
+        "listings/Raw_Materials/pH_Adjusters/9005_basf_care_creations_ph_adjusters.json"
+      ]
+    },
+    {
+      "observed_value": "research_airless_bottles_2025-11-15",
+      "observed_presence": "present",
+      "files": 20,
+      "invalid_v1_enum_files": 20,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_airless_bottles_2025-11-15",
+      "raw_source_label": "research_airless_bottles_2025-11-15",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Packaging/Airless_Bottles/1805_acospack.json",
+        "listings/Packaging/Airless_Bottles/1805_alameda_packaging_airless.json",
+        "listings/Packaging/Airless_Bottles/1805_allstar_packaging.json"
+      ]
+    },
+    {
+      "observed_value": "research_niacinamide_2025-11-13.md",
+      "observed_presence": "present",
+      "files": 20,
+      "invalid_v1_enum_files": 20,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_niacinamide_2025-11-13.md",
+      "raw_source_label": "research_niacinamide_2025-11-13.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Niacinamide/9100_bettech_nano_niacinamide.json",
+        "listings/Raw_Materials/Niacinamide/9100_carrubba_niacinamide.json",
+        "listings/Raw_Materials/Niacinamide/9100_dsm_firmenich_niacinamide.json"
+      ]
+    },
+    {
+      "observed_value": "research_peptides_2025-11-10.md",
+      "observed_presence": "present",
+      "files": 17,
+      "invalid_v1_enum_files": 17,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_peptides_2025-11-10.md",
+      "raw_source_label": "research_peptides_2025-11-10.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Peptides/active_peptide_company.json",
+        "listings/Raw_Materials/Peptides/ambiopharm.json",
+        "listings/Raw_Materials/Peptides/chemir_eag.json"
+      ]
+    },
+    {
+      "observed_value": "research_priority_categories_2025-12-06.md",
+      "observed_presence": "present",
+      "files": 16,
+      "invalid_v1_enum_files": 16,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_priority_categories_2025-12-06.md",
+      "raw_source_label": "research_priority_categories_2025-12-06.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Market_Research/1811_benchmarking_company.json",
+        "listings/Business_Services/Market_Research/1811_drive_research.json",
+        "listings/Business_Services/Market_Research/1811_rtl_research.json"
+      ]
+    },
+    {
+      "observed_value": "research_biotech_ingredients_feb_2026.md",
+      "observed_presence": "present",
+      "files": 15,
+      "invalid_v1_enum_files": 15,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_biotech_ingredients_feb_2026.md",
+      "raw_source_label": "research_biotech_ingredients_feb_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Biotech_Ingredients/anteage.json",
+        "listings/Raw_Materials/Biotech_Ingredients/benev_exosome.json",
+        "listings/Raw_Materials/Biotech_Ingredients/codex_beauty_labs.json"
+      ]
+    },
+    {
+      "observed_value": "research_collagen_december_2025.md",
+      "observed_presence": "present",
+      "files": 15,
+      "invalid_v1_enum_files": 15,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_collagen_december_2025.md",
+      "raw_source_label": "research_collagen_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Collagen_Collagen_Boosters/ashland.json",
+        "listings/Raw_Materials/Collagen_Collagen_Boosters/bachem.json",
+        "listings/Raw_Materials/Collagen_Collagen_Boosters/dermafactors.json"
+      ]
+    },
+    {
+      "observed_value": "research_niacinamide_2025-11-12.md",
+      "observed_presence": "present",
+      "files": 15,
+      "invalid_v1_enum_files": 15,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_niacinamide_2025-11-12.md",
+      "raw_source_label": "research_niacinamide_2025-11-12.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Niacinamide/absolute_new_york.json",
+        "listings/Raw_Materials/Niacinamide/amitys_professional.json",
+        "listings/Raw_Materials/Niacinamide/bettech_nano_solutions.json"
+      ]
+    },
+    {
+      "observed_value": "research_chelating_agents_2025-11-09.md",
+      "observed_presence": "present",
+      "files": 14,
+      "invalid_v1_enum_files": 14,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_chelating_agents_2025-11-09.md",
+      "raw_source_label": "research_chelating_agents_2025-11-09.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Chelating_Agents/aquapharm_chemicals.json",
+        "listings/Raw_Materials/Chelating_Agents/chelating_aquapharm_chemicals.json",
+        "listings/Raw_Materials/Chelating_Agents/chelating_at7_technologies.json"
+      ]
+    },
+    {
+      "observed_value": "research_critical_gaps_2025-11-28.md",
+      "observed_presence": "present",
+      "files": 14,
+      "invalid_v1_enum_files": 14,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_critical_gaps_2025-11-28.md",
+      "raw_source_label": "research_critical_gaps_2025-11-28.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Vacuum_Emulsifiers/chasing_machine.json",
+        "listings/Equipment/Vacuum_Emulsifiers/ginhong.json",
+        "listings/Equipment/Vacuum_Emulsifiers/guangzhou_lianmeng.json"
+      ]
+    },
+    {
+      "observed_value": "research_humectants_december_2025.md",
+      "observed_presence": "present",
+      "files": 13,
+      "invalid_v1_enum_files": 13,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_humectants_december_2025.md",
+      "raw_source_label": "research_humectants_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Humectants/9004_bulk_apothecary_humectants.json",
+        "listings/Raw_Materials/Humectants/9004_essential_depot_humectants.json",
+        "listings/Raw_Materials/Humectants/9004_making_cosmetics_humectants.json"
+      ]
+    },
+    {
+      "observed_value": "research_adaptogens_suppliers_2025-12-07.md",
+      "observed_presence": "present",
+      "files": 12,
+      "invalid_v1_enum_files": 12,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_adaptogens_suppliers_2025-12-07.md",
+      "raw_source_label": "research_adaptogens_suppliers_2025-12-07.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Adaptogens/basf_personal_care_adaptogens.json",
+        "listings/Raw_Materials/Adaptogens/bio_botanica.json",
+        "listings/Raw_Materials/Adaptogens/bulk_naturals_wholesale.json"
+      ]
+    },
+    {
+      "observed_value": "research_additional_biotech_hair_april_2026.md",
+      "observed_presence": "present",
+      "files": 12,
+      "invalid_v1_enum_files": 12,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_additional_biotech_hair_april_2026.md",
+      "raw_source_label": "research_additional_biotech_hair_april_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Biotech_Ingredients/algenics_microalgae_biotech.json",
+        "listings/Raw_Materials/Biotech_Ingredients/amyris_biotech.json",
+        "listings/Raw_Materials/Biotech_Ingredients/basf_biotech_ingredients.json"
+      ]
+    },
+    {
+      "observed_value": "research_barrier_repair_actives_december_2025.md",
+      "observed_presence": "present",
+      "files": 12,
+      "invalid_v1_enum_files": 12,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_barrier_repair_actives_december_2025.md",
+      "raw_source_label": "research_barrier_repair_actives_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Barrier_Repair_Actives/acme_synthetic_linoleic_acid.json",
+        "listings/Raw_Materials/Barrier_Repair_Actives/alfa_chemistry_cholesterol.json",
+        "listings/Raw_Materials/Barrier_Repair_Actives/carbogen_amcis_cholesterol_nf.json"
+      ]
+    },
+    {
+      "observed_value": "research_vitamin_c_2025-11-16.md",
+      "observed_presence": "present",
+      "files": 12,
+      "invalid_v1_enum_files": 12,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_vitamin_c_2025-11-16.md",
+      "raw_source_label": "research_vitamin_c_2025-11-16.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Vitamin_C/basf_vitamin_c.json",
+        "listings/Raw_Materials/Vitamin_C/corum_inc_vitamin_c.json",
+        "listings/Raw_Materials/Vitamin_C/cosroma_vitamin_c.json"
+      ]
+    },
+    {
+      "observed_value": "research_hair_care_actives_march_2026_v2.md",
+      "observed_presence": "present",
+      "files": 11,
+      "invalid_v1_enum_files": 11,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_hair_care_actives_march_2026_v2.md",
+      "raw_source_label": "research_hair_care_actives_march_2026_v2.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Hair_Care_Actives/basf_hair_care_actives.json",
+        "listings/Raw_Materials/Hair_Care_Actives/croda_hair_actives.json",
+        "listings/Raw_Materials/Hair_Care_Actives/croda_hair_care_actives.json"
+      ]
+    },
+    {
+      "observed_value": "research_squalane_suppliers_2025-12-07.md",
+      "observed_presence": "present",
+      "files": 11,
+      "invalid_v1_enum_files": 11,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_squalane_suppliers_2025-12-07.md",
+      "raw_source_label": "research_squalane_suppliers_2025-12-07.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Squalane/alfa_chemistry_cosmetics.json",
+        "listings/Raw_Materials/Squalane/biossance.json",
+        "listings/Raw_Materials/Squalane/bulk_natural_oils.json"
+      ]
+    },
+    {
+      "observed_value": "research_uv_filters_march_2026.md",
+      "observed_presence": "present",
+      "files": 11,
+      "invalid_v1_enum_files": 11,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_uv_filters_march_2026.md",
+      "raw_source_label": "research_uv_filters_march_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/UV_Filters_Sunscreen/9006_ashland_uv_filters.json",
+        "listings/Raw_Materials/UV_Filters_Sunscreen/basf_tinosorb.json",
+        "listings/Raw_Materials/UV_Filters_Sunscreen/clariant_uv_filters.json"
+      ]
+    },
+    {
+      "observed_value": "research_brightening_actives_december_2025.md",
+      "observed_presence": "present",
+      "files": 10,
+      "invalid_v1_enum_files": 10,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_brightening_actives_december_2025.md",
+      "raw_source_label": "research_brightening_actives_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Azelaic_Acid/acme_hardesty_azelaic_acid.json",
+        "listings/Raw_Materials/Azelaic_Acid/azeco_cosmeceuticals_azelaic_acid.json",
+        "listings/Raw_Materials/Azelaic_Acid/azelaic_products_azepur99.json"
+      ]
+    },
+    {
+      "observed_value": "research_dropper_bottles_2025-11-16.md",
+      "observed_presence": "present",
+      "files": 10,
+      "invalid_v1_enum_files": 10,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_dropper_bottles_2025-11-16.md",
+      "raw_source_label": "research_dropper_bottles_2025-11-16.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Packaging/Dropper_Bottles/2900_apc_packaging.json",
+        "listings/Packaging/Dropper_Bottles/2900_apg_packaging.json",
+        "listings/Packaging/Dropper_Bottles/2900_brad_pak_enterprises.json"
+      ]
+    },
+    {
+      "observed_value": "research_retinoids_2025-11-16.md",
+      "observed_presence": "present",
+      "files": 10,
+      "invalid_v1_enum_files": 10,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_retinoids_2025-11-16.md",
+      "raw_source_label": "research_retinoids_2025-11-16.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Retinoids/ataliene_private_label_retinoids.json",
+        "listings/Raw_Materials/Retinoids/bettech_nano_retinoids.json",
+        "listings/Raw_Materials/Retinoids/cosrx_retinoids.json"
+      ]
+    },
+    {
+      "observed_value": "research_biotech_ingredients_march_2026.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_biotech_ingredients_march_2026.md",
+      "raw_source_label": "research_biotech_ingredients_march_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Biotech_Ingredients/active_concepts_biotech.json",
+        "listings/Raw_Materials/Biotech_Ingredients/arcaea_synthetic_biology.json",
+        "listings/Raw_Materials/Biotech_Ingredients/evonik_biotech.json"
+      ]
+    },
+    {
+      "observed_value": "research_exfoliants_aha_bha_2025-11-09.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_exfoliants_aha_bha_2025-11-09.md",
+      "raw_source_label": "research_exfoliants_aha_bha_2025-11-09.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Exfoliants_AHA_BHA/exfoliants_acme_hardesty.json",
+        "listings/Raw_Materials/Exfoliants_AHA_BHA/exfoliants_amb_wellness.json",
+        "listings/Raw_Materials/Exfoliants_AHA_BHA/exfoliants_cargill_beauty.json"
+      ]
+    },
+    {
+      "observed_value": "research_labels_sleeves_2025-11-27.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_labels_sleeves_2025-11-27.md",
+      "raw_source_label": "research_labels_sleeves_2025-11-27.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/blue_label_packaging.json",
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/printrunner.json",
+        "listings/Labels__Sleeves/Pressure_Sensitive_Labels/saq_labels.json"
+      ]
+    },
+    {
+      "observed_value": "research_new_categories_2025-11-04.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_new_categories_2025-11-04.md",
+      "raw_source_label": "research_new_categories_2025-11-04.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Botanical_Extracts/1828_o_and_3.json",
+        "listings/Raw_Materials/Emollients_Moisturizers/1828_3v_sigma_usa.json",
+        "listings/Raw_Materials/Emollients_Moisturizers/1828_bulk_apothecary.json"
+      ]
+    },
+    {
+      "observed_value": "research_postbiotics_expansion_december_2025.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_postbiotics_expansion_december_2025.md",
+      "raw_source_label": "research_postbiotics_expansion_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Postbiotics/basf_ross_organic_postbiolift.json",
+        "listings/Raw_Materials/Postbiotics/bloomage_biotech_postbiotics.json",
+        "listings/Raw_Materials/Postbiotics/dksh_lactobio.json"
+      ]
+    },
+    {
+      "observed_value": "research_probiotics_ferments_2025-11-11.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_probiotics_ferments_2025-11-11.md",
+      "raw_source_label": "research_probiotics_ferments_2025-11-11.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Probiotics_Ferments/9200_atlantia_clinical_trials.json",
+        "listings/Raw_Materials/Probiotics_Ferments/9200_bcr_bio_component_research.json",
+        "listings/Raw_Materials/Probiotics_Ferments/9200_japan_fermentation_laboratory.json"
+      ]
+    },
+    {
+      "observed_value": "research_tubes_expansion_2025-11-29.md",
+      "observed_presence": "present",
+      "files": 9,
+      "invalid_v1_enum_files": 9,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_tubes_expansion_2025-11-29.md",
+      "raw_source_label": "research_tubes_expansion_2025-11-29.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Packaging/Tubes/a_packaging_group.json",
+        "listings/Packaging/Tubes/a_packaging_group_tubes.json",
+        "listings/Packaging/Tubes/albea_group.json"
+      ]
+    },
+    {
+      "observed_value": "research_carrier_peptides_feb_2026.md",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_carrier_peptides_feb_2026.md",
+      "raw_source_label": "research_carrier_peptides_feb_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Peptides/bulk_naturals_peptides.json",
+        "listings/Raw_Materials/Peptides/caregen_peptides.json",
+        "listings/Raw_Materials/Peptides/creative_enzymes_peptides.json"
+      ]
+    },
+    {
+      "observed_value": "research_filling_packaging_lines_2025-11-20.md",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_filling_packaging_lines_2025-11-20.md",
+      "raw_source_label": "research_filling_packaging_lines_2025-11-20.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Filling_and_Packaging_Lines/accutek_packaging.json",
+        "listings/Equipment/Filling_and_Packaging_Lines/bellatrx.json",
+        "listings/Equipment/Filling_and_Packaging_Lines/cda_usa.json"
+      ]
+    },
+    {
+      "observed_value": "research_labeling_equipment_2025-11-20",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_labeling_equipment_2025-11-20",
+      "raw_source_label": "research_labeling_equipment_2025-11-20",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Labeling_Equipment/accraply_barry_wehmiller.json",
+        "listings/Equipment/Labeling_Equipment/autolabe_axon.json",
+        "listings/Equipment/Labeling_Equipment/ctm_labeling_systems.json"
+      ]
+    },
+    {
+      "observed_value": "research_postbiotics_2025-11-20",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_postbiotics_2025-11-20",
+      "raw_source_label": "research_postbiotics_2025-11-20",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Postbiotics/codif_probiotics_complex.json",
+        "listings/Raw_Materials/Postbiotics/dsm_firmenich_pentavitin.json",
+        "listings/Raw_Materials/Postbiotics/evonik_prorenew.json"
+      ]
+    },
+    {
+      "observed_value": "research_quality_control_equipment_2025-11-18",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_quality_control_equipment_2025-11-18",
+      "raw_source_label": "research_quality_control_equipment_2025-11-18",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Quality_Control_Equipment/anton_paar.json",
+        "listings/Equipment/Quality_Control_Equipment/charles_river_laboratories.json",
+        "listings/Equipment/Quality_Control_Equipment/hanna_instruments.json"
+      ]
+    },
+    {
+      "observed_value": "research_regulatory_consulting_2025-11-20",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_regulatory_consulting_2025-11-20",
+      "raw_source_label": "research_regulatory_consulting_2025-11-20",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Regulatory_Consulting/ccsmg.json",
+        "listings/Business_Services/Regulatory_Consulting/cosmetech_laboratories.json",
+        "listings/Business_Services/Regulatory_Consulting/csra_uk.json"
+      ]
+    },
+    {
+      "observed_value": "research_regulatory_consulting_2025-11-20.md",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_regulatory_consulting_2025-11-20.md",
+      "raw_source_label": "research_regulatory_consulting_2025-11-20.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Regulatory_Consulting/beauty_cluster_barcelona.json",
+        "listings/Business_Services/Regulatory_Consulting/chemwatch.json",
+        "listings/Business_Services/Regulatory_Consulting/cosmetic_regulatory_consulting.json"
+      ]
+    },
+    {
+      "observed_value": "research_sterilization_equipment_2025-11-20",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_sterilization_equipment_2025-11-20",
+      "raw_source_label": "research_sterilization_equipment_2025-11-20",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Equipment/Sterilization_Equipment/astell_scientific.json",
+        "listings/Equipment/Sterilization_Equipment/benchmark_scientific.json",
+        "listings/Equipment/Sterilization_Equipment/getinge.json"
+      ]
+    },
+    {
+      "observed_value": "research_testing_laboratories_2025-11-20",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_testing_laboratories_2025-11-20",
+      "raw_source_label": "research_testing_laboratories_2025-11-20",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Testing_and_Quality_Control/als_cosmetics.json",
+        "listings/Business_Services/Testing_and_Quality_Control/labcorp_drug_development_cosmetics.json",
+        "listings/Business_Services/Testing_and_Quality_Control/merieux_nutrisciences.json"
+      ]
+    },
+    {
+      "observed_value": "research_texture_modifiers_march_2026.md",
+      "observed_presence": "present",
+      "files": 8,
+      "invalid_v1_enum_files": 8,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_texture_modifiers_march_2026.md",
+      "raw_source_label": "research_texture_modifiers_march_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Texture_Modifiers/applechem_oleoflex.json",
+        "listings/Raw_Materials/Texture_Modifiers/clariant_aristoflex.json",
+        "listings/Raw_Materials/Texture_Modifiers/micro_powders.json"
+      ]
+    },
+    {
+      "observed_value": "research_emerging_actives_january_2026.md",
+      "observed_presence": "present",
+      "files": 7,
+      "invalid_v1_enum_files": 7,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_emerging_actives_january_2026.md",
+      "raw_source_label": "research_emerging_actives_january_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Infrared_Protection_Actives/dsm_firmenich.json",
+        "listings/Raw_Materials/Infrared_Protection_Actives/lucas_meyer_cosmetics.json",
+        "listings/Raw_Materials/Infrared_Protection_Actives/provital.json"
+      ]
+    },
+    {
+      "observed_value": "research_formulation_development_2025-11-20.md",
+      "observed_presence": "present",
+      "files": 7,
+      "invalid_v1_enum_files": 7,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_formulation_development_2025-11-20.md",
+      "raw_source_label": "research_formulation_development_2025-11-20.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Formulation_Development/adesso_advanced.json",
+        "listings/Business_Services/Formulation_Development/ashland_formulation.json",
+        "listings/Business_Services/Formulation_Development/barnet_products.json"
+      ]
+    },
+    {
+      "observed_value": "research_texture_modifiers_march_2026_v2.md",
+      "observed_presence": "present",
+      "files": 7,
+      "invalid_v1_enum_files": 7,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_texture_modifiers_march_2026_v2.md",
+      "raw_source_label": "research_texture_modifiers_march_2026_v2.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Texture_Modifiers/ashland_texture_division.json",
+        "listings/Raw_Materials/Texture_Modifiers/clariant_aristoflex_polymers.json",
+        "listings/Raw_Materials/Texture_Modifiers/jrs_personal_care_silicone_free.json"
+      ]
+    },
+    {
+      "observed_value": "research_chelating_agents_expansion_december_2025.md",
+      "observed_presence": "present",
+      "files": 6,
+      "invalid_v1_enum_files": 6,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_chelating_agents_expansion_december_2025.md",
+      "raw_source_label": "research_chelating_agents_expansion_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Chelating_Agents/akzo_nobel_chelating.json",
+        "listings/Raw_Materials/Chelating_Agents/basf_chelating.json",
+        "listings/Raw_Materials/Chelating_Agents/cargill_chelating.json"
+      ]
+    },
+    {
+      "observed_value": "research_postbiotics_2025-11-20.md",
+      "observed_presence": "present",
+      "files": 6,
+      "invalid_v1_enum_files": 6,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_postbiotics_2025-11-20.md",
+      "raw_source_label": "research_postbiotics_2025-11-20.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Postbiotics/bioactor_dsm.json",
+        "listings/Raw_Materials/Postbiotics/clr_berlin.json",
+        "listings/Raw_Materials/Postbiotics/codif_marine.json"
+      ]
+    },
+    {
+      "observed_value": "research_prebiotics_december_2025.md",
+      "observed_presence": "present",
+      "files": 6,
+      "invalid_v1_enum_files": 6,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_prebiotics_december_2025.md",
+      "raw_source_label": "research_prebiotics_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Prebiotics/bulksupplements_prebiotics.json",
+        "listings/Raw_Materials/Prebiotics/gobiotics_ingredients.json",
+        "listings/Raw_Materials/Prebiotics/heiq_synbio.json"
+      ]
+    },
+    {
+      "observed_value": "research_probiotics_ferments_2025-11-10.md",
+      "observed_presence": "present",
+      "files": 6,
+      "invalid_v1_enum_files": 6,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_probiotics_ferments_2025-11-10.md",
+      "raw_source_label": "research_probiotics_ferments_2025-11-10.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Probiotics_Ferments/9200_boc_sciences_bio_fermen.json",
+        "listings/Raw_Materials/Probiotics_Ferments/9200_draco_natural_products.json",
+        "listings/Raw_Materials/Probiotics_Ferments/9200_heiq_synbio.json"
+      ]
+    },
+    {
+      "observed_value": "research_packaging_bottles_jars_2025-11-04.md",
+      "observed_presence": "present",
+      "files": 5,
+      "invalid_v1_enum_files": 5,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_packaging_bottles_jars_2025-11-04.md",
+      "raw_source_label": "research_packaging_bottles_jars_2025-11-04.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Business_Services/Packaging_Consulting/1803_andrea_mandel_associates.json",
+        "listings/Business_Services/Recycling_and_Waste_Management/1804_dynamic_recycling.json",
+        "listings/Packaging/Bottles_and_Jars/1800_albert_paper_products.json"
+      ]
+    },
+    {
+      "observed_value": "research_hair_care_actives_march_2026.md",
+      "observed_presence": "present",
+      "files": 4,
+      "invalid_v1_enum_files": 4,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_hair_care_actives_march_2026.md",
+      "raw_source_label": "research_hair_care_actives_march_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Hair_Care_Actives/active_concepts_hair.json",
+        "listings/Raw_Materials/Hair_Care_Actives/ashland_hair_actives.json",
+        "listings/Raw_Materials/Hair_Care_Actives/evonik_hair_actives.json"
+      ]
+    },
+    {
+      "observed_value": "research_surfactants_2025-11-04.md",
+      "observed_presence": "present",
+      "files": 4,
+      "invalid_v1_enum_files": 4,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_surfactants_2025-11-04.md",
+      "raw_source_label": "research_surfactants_2025-11-04.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Surfactants/1828_elementis.json",
+        "listings/Raw_Materials/Surfactants/1828_inolex.json",
+        "listings/Raw_Materials/Surfactants/1828_mccullough_associates.json"
+      ]
+    },
+    {
+      "observed_value": "research_uv_filters_feb_2026.md",
+      "observed_presence": "present",
+      "files": 4,
+      "invalid_v1_enum_files": 4,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_uv_filters_feb_2026.md",
+      "raw_source_label": "research_uv_filters_feb_2026.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/UV_Filters_Sunscreen/adeline_chemicals_uv.json",
+        "listings/Raw_Materials/UV_Filters_Sunscreen/balaji_fine_chem_uv.json",
+        "listings/Raw_Materials/UV_Filters_Sunscreen/catalynt_uv.json"
+      ]
+    },
+    {
+      "observed_value": "research_adaptogens_december_2025.md",
+      "observed_presence": "present",
+      "files": 3,
+      "invalid_v1_enum_files": 3,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_adaptogens_december_2025.md",
+      "raw_source_label": "research_adaptogens_december_2025.md",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Adaptogens/hamiltons_mushrooms.json",
+        "listings/Raw_Materials/Adaptogens/mushroom_mountain.json",
+        "listings/Raw_Materials/Adaptogens/nammex_mushrooms.json"
+      ]
+    },
+    {
+      "observed_value": "research_packaging_bottles_jars_2025-11-04",
+      "observed_presence": "present",
+      "files": 3,
+      "invalid_v1_enum_files": 3,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_packaging_bottles_jars_2025-11-04",
+      "raw_source_label": "research_packaging_bottles_jars_2025-11-04",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Packaging/Bottles_and_Jars/1805_alameda_packaging.json",
+        "listings/Packaging/Bottles_and_Jars/1805_cosmeticpack.json",
+        "listings/Packaging/Bottles_and_Jars/1805_intrapac_plattsburgh.json"
+      ]
+    },
+    {
+      "observed_value": "industry_research",
+      "observed_presence": "present",
+      "files": 2,
+      "invalid_v1_enum_files": 2,
+      "proposed_v2_source_type": "industry_research",
+      "asserted_source_reference": null,
+      "raw_source_label": "industry_research",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Unspecified research assertion, not a supplier-issued commercial document.",
+      "example_paths": [
+        "listings/Packaging/Tubes/1811_montebello_packaging.json",
+        "listings/Packaging/Tubes/1811_world_wide_packaging.json"
+      ]
+    },
+    {
+      "observed_value": "research_surfactants_2025-11-04",
+      "observed_presence": "present",
+      "files": 1,
+      "invalid_v1_enum_files": 1,
+      "proposed_v2_source_type": "research_document",
+      "asserted_source_reference": "research_surfactants_2025-11-04",
+      "raw_source_label": "research_surfactants_2025-11-04",
+      "verification_status": "unverified",
+      "evidence_status": "asserted",
+      "reason": "Document-like filename or research label; preserve exact raw reference, resolve separately and hash only if found. No claim of file existence or reliability.",
+      "example_paths": [
+        "listings/Raw_Materials/Surfactants/1828_alnor_oil.json"
+      ]
+    }
+  ]
+}
